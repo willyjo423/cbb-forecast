@@ -1,0 +1,50 @@
+name: Daily
+
+# Forecasts today's and tomorrow's games (Pacific time) and publishes
+# docs/index.html. Four passes a day so the page tracks the lines as they
+# move and each game's last pre-tip snapshot is close to the closing line.
+#
+# NOT ON THE HOUR, on purpose: scheduled runs are best-effort and the fleet is
+# busiest at :00 and :30.
+on:
+  schedule:
+    - cron: "17 15 * * *"    # ~7:17am PT  - the morning board
+    - cron: "47 19 * * *"    # ~11:47am PT - before the first Saturday tips
+    - cron: "37 23 * * *"    # ~3:37pm PT  - before the 4pm PT / 7pm ET wave
+    - cron: "7 2 * * *"      # ~6:07pm PT  - West Coast late games
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Offline checks
+        # No network. A failure here is a code bug; never publish on top of one.
+        run: python tests/test_offline.py
+      - name: Forecast
+        run: |
+          set -o pipefail
+          python run.py 2>&1 | grep -v "^INFO" | tail -40
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f docs/ data/
+          git diff --staged --quiet && echo "nothing changed" && exit 0
+          git commit -m "Forecasts: $(TZ=America/Los_Angeles date +%Y-%m-%d\ %H:%M) PT"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash origin main && git push && exit 0; sleep 8; done
+          exit 1

@@ -1,0 +1,27 @@
+name: Probe
+
+# One live run that prints what ESPN, sportsdataverse and the sportslines feed
+# actually return: game counts, line coverage, and the spread sign check.
+# Run this first.
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python tests/test_offline.py
+      - run: python probe.py | tee probe.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe-output
+          path: probe.txt
+          retention-days: 30
