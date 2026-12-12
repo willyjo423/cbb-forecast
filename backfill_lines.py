@@ -53,12 +53,13 @@ def _line_from(obj):
     """A spread/total from the many shapes ESPN uses for open/close blocks."""
     if not isinstance(obj, dict):
         return None, None
-    sp = obj.get("spread")
-    if isinstance(sp, dict):
-        sp = sp.get("value", sp.get("line", sp.get("american")))
-    tot = obj.get("overUnder", obj.get("total"))
-    if isinstance(tot, dict):
-        tot = tot.get("value", tot.get("line", tot.get("american")))
+    def pick(v):
+        # 'value' in these blocks is often the decimal price (1.909), not the line
+        if isinstance(v, dict):
+            return v.get("alternateDisplayValue", v.get("american", v.get("line")))
+        return v
+    sp = pick(obj.get("pointSpread", obj.get("spread")))
+    tot = pick(obj.get("overUnder", obj.get("total")))
     return _num(sp), _num(tot)
 
 
@@ -78,6 +79,8 @@ def parse_core(js):
             ps = blk.get("pointSpread") if isinstance(blk, dict) else None
             if isinstance(ps, dict):
                 row[f"home_{k}_spread"] = _num(ps.get("alternateDisplayValue", ps.get("american")))
+            else:
+                row[f"home_{k}_spread"] = None
         row["home_ml"] = _num(h.get("moneyLine"))
         out.append(row)
     return out
@@ -92,11 +95,16 @@ def parse_pickcenter(js):
     return out
 
 
+# Not books: in-game feeds and prediction sites ESPN lists alongside them.
+SKIP = ("live", "accuscore", "teamrankings", "numberfire", "consensus")
+
+
 def one(gid):
     core = get(CORE.format(g=gid))
     rows = parse_core(core)
     if not any(r.get("spread") is not None for r in rows):
         rows = parse_pickcenter(get(SUMMARY, {"event": gid}))
+    rows = [r for r in rows if not any(k in str(r.get("provider") or "").lower() for k in SKIP)]
     return [{"game_id": gid, **r} for r in rows]
 
 
