@@ -37,7 +37,8 @@ def pipeline(g, roster, transfers, margin_cfg, total_cfg, use_roster=True):
 def paired(a, b, col_pred, col_y):
     j = a[[col_pred, col_y]].join(b[[col_pred]], rsuffix="_b", how="inner").dropna()
     d = (j[col_y] - j[col_pred + "_b"]).abs() - (j[col_y] - j[col_pred]).abs()
-    return float(d.mean()), float(d.mean() / (d.std() / np.sqrt(len(d)))), len(d)
+    sd = float(d.std())
+    return float(d.mean()), (float(d.mean() / (sd / np.sqrt(len(d)))) if sd > 0 else 0.0), len(d)
 
 
 def main() -> int:

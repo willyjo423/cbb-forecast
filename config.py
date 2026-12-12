@@ -46,8 +46,8 @@ MIN_GAMES_TO_SOLVE = 50    # league games before the first in-season solve
 # returned, and the minutes transferred in, weighted by how good the old team
 # was. Fitted on end-of-season ratings; fit on 2017-21 and tested on 2022-27
 # (and the reverse) it cut the prior's error 4.65 -> 4.38 and 4.31 -> 4.10
-# pts/100. In the walk-forward game forecasts it is worth 0.01-0.03 MAE,
-# mostly in November - small, because a dozen games swamp any prior.
+# pts/100. In the walk-forward game forecasts (build.py, 44,881 D1 games
+# 2019-27) it is worth 0.059 pts of margin MAE, t = 11.7; nothing for totals.
 # Coefficients: the average of the two half-sample fits.
 ROSTER_PRIOR = dict(n1=0.530, n2=0.163, n1ret=0.338, xv=0.611, ret=10.72, xfer=11.85, c=-6.45)
 UNKNOWN_TRANSFER_NET = -15.0   # a transfer from outside D1, in pts/100 vs average

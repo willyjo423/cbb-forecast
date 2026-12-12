@@ -161,7 +161,7 @@ Walk-forward, Division I games, paired against the alternative.
 | halve blowout margins past 20 (helped the NBA) | worse in college (+0.09) | no |
 | 30% three-point luck removal | margin −0.066, total −0.07 | yes |
 | 60% / 100% luck removal | 60% ≈ 30%; 100% worse than none | 30% |
-| roster prior (returning + transfer minutes) | prior error −6%; game MAE −0.01 to −0.03, mostly November | yes |
+| roster prior (returning + transfer minutes) | prior error −6%; game margin MAE −0.059 (t = 11.7) on the full data | yes |
 | separate total solve (ridge 10, carry 0.5) | calibration slope 0.86 → 0.98, total MAE −0.03 | yes |
 | tempo ridge 2 / 12 | no better / worse | 4 |
 | stage two over the ratings | margin −0.02, total −0.12 | yes |
@@ -178,7 +178,19 @@ total on average) is left in: the market prices it too.
 `python build.py` re-measures each piece on the full data, paired game by
 game, and writes `data/build_report.json`:
 
-<!-- BUILD_TABLE -->
+```
+production: margin MAE 8.975, total MAE 13.216, 44,881 Division I games 2019-2027
+variant                             margin d      t   total d      t   (d > 0: the variant is worse)
+no three-point luck adjustment        +0.041  +11.4    +0.007   +2.4
+no roster prior                       +0.059  +11.7    +0.000   +0.8
+total from the margin solve           +0.000      -    +0.019   +3.3
+ridge 30 (the first guess)            +0.319  +22.5    +0.000      -
+no prior carry-over                   +0.631  +35.6    +0.142  +12.6
+```
+
+Every piece is worth more than chance on the full data. The roster prior is
+worth more here (0.059, t = 11.7) than the smaller research sample suggested,
+and nothing for the total, which it was not built for.
 
 ---
 

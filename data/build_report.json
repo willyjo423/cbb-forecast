@@ -1,0 +1,57 @@
+{
+ "games": 44881,
+ "production": {
+  "margin_mae": 8.975,
+  "total_mae": 13.216
+ },
+ "no three-point luck adjustment": {
+  "margin": [
+   0.041,
+   11.4
+  ],
+  "total": [
+   0.007,
+   2.4
+  ]
+ },
+ "no roster prior": {
+  "margin": [
+   0.059,
+   11.7
+  ],
+  "total": [
+   0.0,
+   0.8
+  ]
+ },
+ "total from the margin solve": {
+  "margin": [
+   0.0,
+   0.0
+  ],
+  "total": [
+   0.019,
+   3.3
+  ]
+ },
+ "ridge 30 (the first guess)": {
+  "margin": [
+   0.319,
+   22.5
+  ],
+  "total": [
+   0.0,
+   0.0
+  ]
+ },
+ "no prior carry-over": {
+  "margin": [
+   0.631,
+   35.6
+  ],
+  "total": [
+   0.142,
+   12.6
+  ]
+ }
+}
