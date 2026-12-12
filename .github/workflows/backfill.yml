@@ -1,0 +1,50 @@
+name: Backfill lines
+
+# Historical closing lines from ESPN, one season per job, committed to
+# data/lines/espn_<season>.csv.gz. Re-running resumes where it stopped.
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: "Seasons (spring year), JSON list"
+        default: '["2022","2023","2024","2025","2026","2027"]'
+      probe:
+        description: "Probe only: print raw shapes for N games (0 = full run)"
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        season: ${{ fromJSON(inputs.seasons) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Backfill
+        run: |
+          if [ "${{ inputs.probe }}" != "0" ]; then
+            python backfill_lines.py --season ${{ matrix.season }} --probe ${{ inputs.probe }}
+          else
+            python backfill_lines.py --season ${{ matrix.season }}
+          fi
+      - name: Commit
+        if: inputs.probe == '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/lines/espn_${{ matrix.season }}.csv.gz
+          git diff --staged --quiet && exit 0
+          git commit -m "Backfill ESPN lines ${{ matrix.season }}"
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash origin main && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1
