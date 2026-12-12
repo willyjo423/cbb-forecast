@@ -192,6 +192,66 @@ Every piece is worth more than chance on the full data. The roster prior is
 worth more here (0.059, t = 11.7) than the smaller research sample suggested,
 and nothing for the total, which it was not built for.
 
+## The line model: team style against the closing line
+
+The ratings lose to the closing line on raw accuracy, so the second question
+is narrower: **given the line, where does it miss?** The ESPN backfill
+(`backfill_lines.py`, 48,567 games, 2016-2027) gives a closing line for nearly
+every game; for 2026-27 it equals the explicit close on every game and sits
+0.5 points from the 7-9 book sportslines consensus. Each team's style comes
+from its earlier games that season only (`cbb/style.py`): four factors for and
+against, three- and two-point shooting, three-point rate, free-throw rate,
+pace, offensive and defensive rating, last-four-game form, recent three-point
+luck and rest.
+
+Single factors against the closing-line residual, 2018-2026, about 39,600
+games. With 46 tests, |t| > 3.5 is the bar:
+
+```
+factor                              t     seasons same sign (of 9)
+offensive rebounding (difference)  +5.3   8    market underrates it
+3PT% allowed (sum, totals)         -5.1        totals too high on "bad" 3PT defence
+3PT% (difference)                  -4.8   9    market overrates hot shooting
+opp. free-throw rate (sum, totals) -4.6
+eFG% (sum, totals)                 -3.7
+opp. offensive rebounding (diff.)  -3.5
+offensive rating (sum, totals)     -3.5
+pace (difference / sum)            -3.0 / -1.3   nothing: the market prices tempo
+```
+
+The line model is a ridge (alpha 50, features centred on their season's
+mean) on the model's gap to the line plus every style difference, predicting
+y - line. It is refitted for each season on the seasons before it. As
+graded by `run.py`:
+
+```
+spread edge     2020-2026 W-L     hit     2026-27 so far
+0-1             11,907-11,560    50.7%    318-309
+1-1.5            2,442-2,217     52.4%     79-66
+1.5-2            1,032-867       54.3%     21-28
+2-3                475-401       54.2%     11-6
+3+                  72-40        64.3%      0-1
+edges of 2+ by season: 2020 50%, 2021 53%, 2022 58%, 2023 59%, 2024 61%, 2025 59%, 2026 67%
+```
+
+What the evidence supports, and what it does not:
+
+- **Edges of 2+ have won 55% over seven seasons** and improved over time,
+  above the 52.4% break-even. Under the page's flag rule (Wilson lower bound
+  with Bonferroni over every range) even the 2-3 range, 54.2% over 876
+  games, does not clear it: its lower bound is 50.1%. So nothing is flagged, and the cards show the
+  edge, its range's past record, and a WON/LOST grade.
+- **2026-27 has not confirmed it yet:** 32-35 at edges of 1.5+ through
+  mid-December, too few games to tell a decline from noise. Its early-season
+  inputs (five-game style samples) are the weakest of the year.
+- **Totals** reached 54% at edges of 2+ through 2024 but fell to 52%, then
+  under 50% this season. They are shown, labelled "shown only", and never
+  flagged.
+
+The page also keeps a **take-or-fade table**: every lean this season taken
+and faded at -110, for both the model and the line model. Fading pays the
+vig too: at a 50% hit rate both columns lose.
+
 ---
 
 ## Leakage
@@ -215,13 +275,14 @@ weaker.
 | `cbb/ratings.py` | the walk-forward tempo-free solve and the roster-aware prior |
 | `cbb/model.py` | stage two, the market layer, cover probabilities and their calibration |
 | `cbb/lines.py` | ESPN and sportslines lines, name matching, the snapshot archive, closing lines from the moves log |
-| `cbb/vs_line.py` | the record against the closing line by gap, and the flag rule |
+| `cbb/vs_line.py` | the record against the closing line by gap, the flag rule, take-or-fade units |
+| `cbb/style.py` | season-to-date team style and the line model (ridge on gap + style, walk-forward) |
 | `cbb/render.py` | the page (sorted by Pacific tip-off) and the ratings page |
 | `run.py` | the daily job |
 | `build.py` | the ablation report |
 | `probe.py` | the live probe |
-| `tests/test_offline.py` | 37 offline checks: parsing, line orientation, leakage, recovery, flag false-positive rate, Pacific ordering |
+| `tests/test_offline.py` | 47 offline checks: parsing, line orientation, leakage (ratings and style), recovery, the line model on planted and null edges, flag false-positive rate, Pacific ordering |
 | `data/cache/` | compact per-season game tables and player minutes (finished seasons never refetched) |
-| `data/lines/` | line snapshots, and this season's closing lines rebuilt from the sportslines moves log |
+| `data/lines/` | line snapshots, this season's closing lines rebuilt from the sportslines moves log, and `espn_{season}.csv.gz` closing lines per book back to 2016 |
 
 Forecasts, not betting advice.

@@ -75,7 +75,9 @@ def _parquet(url) -> pd.DataFrame:
 GAME_COLS = ["game_id", "season", "date", "start_utc", "home_id", "away_id", "home", "away",
              "home_name", "away_name", "home_conf", "away_conf", "neutral", "conf_game", "postseason",
              "done", "periods", "home_pts", "away_pts", "home_poss", "away_poss",
-             "home_3pm", "home_3pa", "away_3pm", "away_3pa"]
+             "home_3pm", "home_3pa", "away_3pm", "away_3pa"] + \
+            [f"{side}_{k}" for side in ("home", "away") for k in ("fgm", "fga", "ftm", "fta", "orb", "drb", "tov")]
+BOX = ["fgm", "fga", "ftm", "fta", "orb", "drb", "tov"]
 
 
 def possessions(fga, orb, tov, fta):
@@ -90,7 +92,10 @@ def from_sdv(box: pd.DataFrame, sched: pd.DataFrame, season: int) -> pd.DataFram
     b["poss"] = possessions(b["field_goals_attempted"], b["offensive_rebounds"], tov, b["free_throws_attempted"])
     keep = {"game_id": "game_id", "team_id": "id", "team_score": "pts", "poss": "poss",
             "three_point_field_goals_made": "3pm", "three_point_field_goals_attempted": "3pa",
-            "team_display_name": "name"}
+            "team_display_name": "name", "field_goals_made": "fgm", "field_goals_attempted": "fga",
+            "free_throws_made": "ftm", "free_throws_attempted": "fta", "offensive_rebounds": "orb",
+            "defensive_rebounds": "drb", "tov": "tov"}
+    b["tov"] = tov
     h = b[b["team_home_away"] == "home"][list(keep)].rename(columns={k: "home_" + v for k, v in keep.items() if k != "game_id"})
     a = b[b["team_home_away"] == "away"][list(keep)].rename(columns={k: "away_" + v for k, v in keep.items() if k != "game_id"})
     g = h.merge(a, on="game_id")
@@ -111,6 +116,7 @@ def from_sdv(box: pd.DataFrame, sched: pd.DataFrame, season: int) -> pd.DataFram
         "home_pts": g["home_pts"].astype(float), "away_pts": g["away_pts"].astype(float),
         "home_poss": g["home_poss"].astype(float), "away_poss": g["away_poss"].astype(float),
         "home_3pm": g["home_3pm"], "home_3pa": g["home_3pa"], "away_3pm": g["away_3pm"], "away_3pa": g["away_3pa"],
+        **{f"{side}_{k}": g[f"{side}_{k}"].astype(float) for side in ("home", "away") for k in BOX},
     })
     return _finish(out)
 
@@ -141,7 +147,9 @@ def sane(g: pd.DataFrame) -> pd.Series:
 def season_games(season: int, today: dt.date, offline: bool = False) -> pd.DataFrame:
     path = CACHE / f"games_{season}.csv.gz"
     if path.exists() and (offline or season_done(season, today)):
-        return pd.read_csv(path, dtype={"game_id": str, "home_id": str, "away_id": str, "home": str, "away": str})
+        g = pd.read_csv(path, dtype={"game_id": str, "home_id": str, "away_id": str, "home": str, "away": str})
+        if offline or "home_orb" in g:
+            return _finish(g)
     try:
         g = from_sdv(_parquet(SDV_BOX.format(s=season)), _parquet(SDV_SCHED.format(s=season)), season)
     except Exception as exc:                                   # noqa: BLE001
@@ -290,16 +298,19 @@ def summary_box(game_id: str) -> dict | None:
     for t in (js.get("boxscore") or {}).get("teams") or []:
         side = t.get("homeAway")
         st = t.get("statistics") or []
-        _, fga = _stat(st, "fieldGoalsMade-fieldGoalsAttempted", "FG")
+        fgm, fga = _stat(st, "fieldGoalsMade-fieldGoalsAttempted", "FG")
         tpm, tpa = _stat(st, "threePointFieldGoalsMade-threePointFieldGoalsAttempted", "3PT")
-        _, fta = _stat(st, "freeThrowsMade-freeThrowsAttempted", "FT")
+        ftm, fta = _stat(st, "freeThrowsMade-freeThrowsAttempted", "FT")
         orb, _ = _stat(st, "offensiveRebounds", "OR")
+        drb, _ = _stat(st, "defensiveRebounds", "DR")
         tov, _ = _stat(st, "totalTurnovers", "turnovers", "TO")
         if None in (fga, fta, orb, tov) or side not in ("home", "away"):
             return None
         out[f"{side}_poss"] = possessions(fga, orb, tov, fta)
         out[f"{side}_3pm"], out[f"{side}_3pa"] = tpm, tpa
-    return out if len(out) == 6 else None
+        out.update({f"{side}_fgm": fgm, f"{side}_fga": fga, f"{side}_ftm": ftm, f"{side}_fta": fta,
+                    f"{side}_orb": orb, f"{side}_drb": drb, f"{side}_tov": tov})
+    return out if "home_poss" in out and "away_poss" in out else None
 
 
 def live_games(days: list[dt.date], have_ids: set[str]) -> tuple[pd.DataFrame, pd.DataFrame]:

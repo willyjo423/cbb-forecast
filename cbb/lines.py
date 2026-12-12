@@ -82,7 +82,7 @@ def match_feed(slate: pd.DataFrame, feed: list[dict]) -> pd.DataFrame:
     out = pd.DataFrame(index=slate.index, columns=cols, dtype=object)
     if not len(slate) or not feed:
         return out
-    st = pd.to_datetime(slate["start_utc"], utc=True)
+    st = pd.to_datetime(slate["start_utc"], utc=True, format="ISO8601")
     for ev in feed:
         try:
             t0 = pd.Timestamp(ev["start"]).tz_convert("UTC")
@@ -145,13 +145,13 @@ SNAP_COLS = ["ts", "game_id", "start_utc", "mkt_margin", "mkt_total", "mkt_sourc
 def snapshot(slate: pd.DataFrame, now: dt.datetime) -> None:
     if not len(slate):
         return
-    s = slate[pd.to_datetime(slate["start_utc"], utc=True) > pd.Timestamp(now).tz_convert("UTC")]
+    s = slate[pd.to_datetime(slate["start_utc"], utc=True, format="ISO8601") > pd.Timestamp(now).tz_convert("UTC")]
     s = s[s["mkt_margin"].notna() | s["mkt_total"].notna()]
     if s.empty:
         return
     s = s.assign(ts=pd.Timestamp(now).tz_convert("UTC").isoformat())
     LINES.mkdir(parents=True, exist_ok=True)
-    for d, grp in s.groupby(pd.to_datetime(s["start_utc"], utc=True).dt.tz_convert("America/New_York").dt.date):
+    for d, grp in s.groupby(pd.to_datetime(s["start_utc"], utc=True, format="ISO8601").dt.tz_convert("America/New_York").dt.date):
         p = LINES / f"{d}.csv"
         grp[SNAP_COLS].to_csv(p, mode="a", header=not p.exists(), index=False)
 
@@ -162,7 +162,7 @@ def closing_lines() -> pd.DataFrame:
     if not fs:
         return pd.DataFrame(columns=["game_id", "line_margin", "line_total", "open_margin", "open_total"])
     a = pd.concat([pd.read_csv(f, dtype={"game_id": str}) for f in fs], ignore_index=True)
-    a = a[pd.to_datetime(a["ts"], utc=True) < pd.to_datetime(a["start_utc"], utc=True)].sort_values("ts")
+    a = a[pd.to_datetime(a["ts"], utc=True, format="ISO8601") < pd.to_datetime(a["start_utc"], utc=True, format="ISO8601")].sort_values("ts")
     g = a.groupby("game_id")
     last = g.last()
     out = pd.DataFrame({"line_margin": last["mkt_margin"], "line_total": last["mkt_total"]})
@@ -196,9 +196,9 @@ def closing_from_moves(moves: pd.DataFrame, games: pd.DataFrame) -> pd.DataFrame
     if moves.empty:
         return pd.DataFrame()
     M = moves.copy()
-    M["ts"] = pd.to_datetime(M["ts"], utc=True)
+    M["ts"] = pd.to_datetime(M["ts"], utc=True, format="ISO8601")
     names = Names(list(zip(games["home_id"], games["home_name"])) + list(zip(games["away_id"], games["away_name"])))
-    gs = games.assign(start=pd.to_datetime(games["start_utc"], utc=True))
+    gs = games.assign(start=pd.to_datetime(games["start_utc"], utc=True, format="ISO8601"))
     by_pair = {}
     for r in gs.itertuples():
         by_pair.setdefault(frozenset((str(r.home_id), str(r.away_id))), []).append(r)
@@ -229,3 +229,20 @@ def closing_from_moves(moves: pd.DataFrame, games: pd.DataFrame) -> pd.DataFrame
                      "open_margin": -med(first, "spreads", home_side), "open_total": med(first, "totals", "Over"),
                      "books": int(last["book"].nunique())})
     return pd.DataFrame(rows)
+
+
+def espn_history() -> pd.DataFrame:
+    """game_id, line_margin, line_total: the median closing line across books
+    from the ESPN backfill (data/lines/espn_{season}.csv.gz, home spread
+    negative when the home team is favoured)."""
+    import glob
+    files = sorted(glob.glob(str(LINES / "espn_*.csv.gz")))
+    if not files:
+        return pd.DataFrame(columns=["game_id", "line_margin", "line_total"])
+    raw = pd.concat([pd.read_csv(f, dtype={"game_id": str}, usecols=lambda c: c in ("game_id", "spread", "total"))
+                     for f in files], ignore_index=True)
+    c = raw.groupby("game_id").agg(sp=("spread", "median"), tt=("total", "median")).reset_index()
+    c["line_margin"], c["line_total"] = -c["sp"], c["tt"]
+    c.loc[c["line_margin"].abs() >= 45, "line_margin"] = np.nan
+    c.loc[~c["line_total"].between(90, 220), "line_total"] = np.nan
+    return c[["game_id", "line_margin", "line_total"]]

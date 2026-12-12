@@ -178,7 +178,22 @@ def payload(pred: pd.DataFrame, metrics: dict, now: dt.datetime) -> dict:
             g["edge"]["total"] = {"gap": round(gap, 1), "take": f"{'Over' if gap > 0 else 'Under'} {lt:g}",
                                   "cover": round(M.side_prob(cal_t, gap), 3),
                                   "model_cover": round(raw if gap > 0 else 1 - raw, 3)}
+        lmh = (metrics.get("line_model") or {}).get("history") or {}
+        lc, lo = _num(r.get("lm_cover")), _num(r.get("lm_over"))
+        if lm is not None and lc is not None:
+            g["edge"]["line_spread"] = {"gap": round(lc, 1), "margin": round(lm + lc, 1),
+                                        "take": at_line(home, lm) if lc > 0 else at_line(away, -lm),
+                                        "hist": _bucket(lmh.get("spread"), lc)}
+        if lt is not None and lo is not None:
+            g["edge"]["line_total"] = {"gap": round(lo, 1), "total": round(lt + lo, 1),
+                                       "take": f"{'Over' if lo > 0 else 'Under'} {lt:g}",
+                                       "hist": _bucket(lmh.get("total"), lo)}
         g["flags"] = []
+        e = g["edge"].get("line_spread")
+        row = V.flag_for((metrics.get("line_model") or {}).get("flags") or {}, "spread", e["gap"]) if e else None
+        if row and row["flag"] == "model":
+            g["flags"].append({"market": "Spread, line model", "take": e["take"], "why": "model", "hit": row["hit"],
+                               "n": row["n"], "gap": row["gap"]})
         for key, mkt in (("spread", "Spread"), ("total", "Total")):
             e = g["edge"].get(key)
             row = V.flag_for(flags_tbl, key, e["gap"]) if e else None
@@ -190,6 +205,14 @@ def payload(pred: pd.DataFrame, metrics: dict, now: dt.datetime) -> dict:
                 g["flags"].append({"market": mkt, "take": take, "why": row["flag"], "hit": row["hit"], "n": row["n"], "gap": row["gap"]})
         games.append(g)
     return clean({"generated_at": now.isoformat(), "games": games, "metrics": metrics})
+
+
+def _bucket(rows, gap):
+    """The walk-forward record of the line model's side at this size of edge."""
+    for r in rows or []:
+        if r["lo"] <= abs(gap) < r["hi"] and r["n"]:
+            return {"pct": r["pct"], "n": r["n"], "gap": r["gap"]}
+    return None
 
 
 def clean(x):
@@ -211,7 +234,7 @@ def _grade(g, key):
     res, e = g.get("result"), g["edge"].get(key)
     if not res or not e or res["home"] is None:
         return ""
-    if key == "spread":
+    if key in ("spread", "line_spread"):
         diff = (res["home"] - res["away"]) - g["line"]["margin"]
         side = 1 if e["gap"] > 0 else -1
     else:
@@ -220,6 +243,15 @@ def _grade(g, key):
     if diff == 0:
         return '<span class="final p">PUSH</span>'
     return '<span class="final w">WON</span>' if np.sign(diff) == side else '<span class="final l">LOST</span>'
+
+
+def _line_lean(e, shown_only=False):
+    if abs(e["gap"]) < 1.0:
+        return f'<span>no real edge ({abs(e["gap"]):.1f}): under 1 pt has been a coin flip</span>'
+    h = e.get("hist")
+    hist = f' &middot; {h["pct"] * 100:.0f}% over {h["n"]:,} past games at this edge' if h else ""
+    note = " &middot; shown only" if shown_only else ""
+    return f'<b>{_e(e["take"])}</b> <span>edge {abs(e["gap"]):.1f}{hist}{note}</span>'
 
 
 def _team(name, rank, rec):
@@ -257,6 +289,10 @@ def card(g: dict) -> str:
     else:
         line_s, lean = "&mdash;", "<span>no line yet</span>"
     rows.append(("Spread", model_s, line_s, lean))
+    e = g["edge"].get("line_spread")
+    if e:
+        rows.append(("Line model", _e(spread_text(home, away, e["margin"])), "",
+                     _line_lean(e) + _grade(g, "line_spread")))
     # total
     if ln["total"] is not None:
         line_t = f'{ln["total"]:g}'
@@ -269,6 +305,9 @@ def card(g: dict) -> str:
     else:
         line_t, lean = "&mdash;", "<span>no line yet</span>"
     rows.append(("Total", f'{m["total"]:.1f}', line_t, lean))
+    e = g["edge"].get("line_total")
+    if e:
+        rows.append(("Line model", f'{e["total"]:.1f}', "", _line_lean(e, shown_only=True) + _grade(g, "line_total")))
     tbl = ('<table class="mvl"><tr><th></th><th>Model</th><th>Line</th><th>Model&#39;s lean</th></tr>'
            + "".join(f'<tr><td class="k">{k}</td><td class="m">{a}</td><td class="l">{b}</td><td class="lean">{c}</td></tr>'
                      for k, a, b, c in rows) + "</table>")
@@ -326,6 +365,57 @@ def _record(rep: dict, title: str) -> str:
             'Break-even at -110 is 52.4%.</div></details>')
 
 
+def _units(u):
+    return f'{u:+.1f}u'
+
+
+def lean_note(m: dict) -> str:
+    """Taking every lean vs fading every lean, this season, at -110."""
+    rows = []
+    for name, rec in (("Model (fair line), leans of 0.5+ pts", m.get("leans") or {}),
+                      ("Line model, edges of 1.5+ pts", (m.get("line_model") or {}).get("leans") or {})):
+        for key in ("spread", "total"):
+            r = rec.get(key)
+            if not r or not (r["won"] + r["lost"]):
+                continue
+            pct = r["won"] / (r["won"] + r["lost"]) * 100
+            rows.append(f'<tr><td class="k">{_e(name)} &middot; {key}s</td><td class="m">{r["won"]}&ndash;{r["lost"]} '
+                        f'<span class="s">{pct:.1f}%</span></td><td class="l">{_units(r["units"])}</td>'
+                        f'<td class="l">{_units(r["fade_units"])}</td></tr>')
+    if not rows:
+        return ""
+    return ('<details class="card"><summary>Take or fade: this season&#39;s leans at -110</summary>'
+            '<table class="mvl"><tr><th></th><th>W&ndash;L</th><th>Take all</th><th>Fade all</th></tr>' + "".join(rows)
+            + '</table><div class="meta">Fading costs the vig too: at 50% both sides lose about 4.5% of what is staked. '
+            'Neither column is a strategy until one side beats 52.4% by more than chance.</div></details>')
+
+
+def line_model_note(lm: dict) -> str:
+    if not lm or not (lm.get("history") or {}).get("spread"):
+        return ""
+    def tbl(rows):
+        return ('<table class="mvl"><tr><th>Edge</th><th>W&ndash;L</th><th>Hit</th></tr>' + "".join(
+            f'<tr><td class="k">{_e(r["gap"])}</td><td class="m">{r["won"]:,}&ndash;{r["lost"]:,}</td>'
+            f'<td class="l">{(r["pct"] or 0) * 100:.1f}%</td></tr>' for r in rows) + "</table>")
+    h, s = lm["history"], lm.get("season") or {}
+    yrs = " ".join(f'{k}: {v["won"]}&ndash;{v["lost"]}' for k, v in (lm.get("by_season") or {}).items())
+    parts = [f'<div class="meta" style="margin-top:10px">Spreads, {_e(lm["seasons"])} (each season fitted on the ones before it)</div>'
+             + tbl(h["spread"]),
+             f'<div class="meta">Edges of 2+ by season &middot; {yrs}</div>']
+    if s.get("spread"):
+        parts.append('<div class="meta" style="margin-top:10px">Spreads, this season</div>' + tbl(s["spread"]))
+    if h.get("total"):
+        parts.append(f'<div class="meta" style="margin-top:10px">Totals, {_e(lm["seasons"])} (shown only, never flagged: it has not held up in 2026-27)</div>' + tbl(h["total"]))
+    if s.get("total"):
+        parts.append('<div class="meta" style="margin-top:10px">Totals, this season</div>' + tbl(s["total"]))
+    return ('<details class="card"><summary>Line model: the model&#39;s gap plus team style, graded against the closing line</summary>'
+            '<div class="meta">It predicts how far the closing line will miss, from the model&#39;s gap to it and the two '
+            'teams&#39; season-to-date style: four factors, three-point and two-point shooting, free-throw rate, pace, last-four form and '
+            'three-point luck. The market tends to overrate three-point shooting (mostly luck) and underrate offensive rebounding; pace '
+            'adds nothing. Its spread picks are flagged only when their range clears the same test as the model&#39;s.</div>'
+            + "".join(parts) + "</details>")
+
+
 def flag_note(games, table) -> str:
     flagged = [(g, x) for g in games for x in g["flags"]]
     if flagged:
@@ -379,6 +469,7 @@ def page(payload: dict) -> str:
             f"{tabs()}<h1>College basketball forecasts</h1><p class=\"sub\">{sub}</p>{strip}"
             f"{flag_note(games, m.get('flags'))}{_record(vl, 'This season vs the closing line')}"
             f"{_record(m.get('vs_line_fair') or {}, 'Fair line (model + market layer) vs the closing line')}"
+            f"{line_model_note(m.get('line_model') or {})}{lean_note(m)}"
             f"{ctl}{body}<footer>Forecasts, not betting advice. Data: ESPN via sportsdataverse; lines: ESPN and the "
             f"sportslines consensus.</footer></div>{JS}</body></html>")
 

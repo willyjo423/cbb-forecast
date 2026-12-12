@@ -18,6 +18,7 @@ from cbb import lines as L                                      # noqa: E402
 from cbb import model as M                                      # noqa: E402
 from cbb import ratings as R                                    # noqa: E402
 from cbb import render as P                                     # noqa: E402
+from cbb import style as S                                      # noqa: E402
 from cbb import vs_line as V                                    # noqa: E402
 
 PASSED = []
@@ -301,6 +302,80 @@ def test_page_sorted_pacific():
     check("page renders all games in order", html.index("9:00 AM PT") < html.index("1:30 PM PT") < html.index("7:00 PM PT"))
     e = pl["games"][0]["edge"]["spread"]
     check("lean is model's side: home by -2 vs line -1 -> away", e["take"].startswith("B"), e)
+
+
+# ------------------------------------------------------------- the line model
+def _boxed(g, seed=3):
+    rng = np.random.default_rng(seed)
+    g = g.copy()
+    for side in ("home", "away"):
+        n = len(g)
+        g[f"{side}_fga"] = rng.integers(50, 66, n).astype(float)
+        g[f"{side}_fgm"] = np.round(g[f"{side}_fga"] * rng.uniform(.38, .5, n))
+        g[f"{side}_3pa"] = rng.integers(16, 30, n).astype(float)
+        g[f"{side}_3pm"] = np.round(g[f"{side}_3pa"] * rng.uniform(.25, .42, n))
+        g[f"{side}_fta"] = rng.integers(10, 26, n).astype(float)
+        g[f"{side}_ftm"] = np.round(g[f"{side}_fta"] * .7)
+        g[f"{side}_orb"] = rng.integers(6, 15, n).astype(float)
+        g[f"{side}_drb"] = rng.integers(20, 30, n).astype(float)
+        g[f"{side}_tov"] = rng.integers(8, 16, n).astype(float)
+    return g
+
+
+def test_style_leak_free():
+    g, *_ = synthetic_league(n_teams=12, days=30, seasons=(2025,))
+    g = _boxed(g)
+    ok = np.ones(len(g), bool)
+    f = S.team_style(g, ok)
+    gid = g["game_id"].iloc[100]
+    g2 = g.copy()
+    g2.loc[g2["game_id"] == gid, ["home_orb", "home_3pm", "home_pts"]] = [40.0, 0.0, 200.0]
+    f2 = S.team_style(g2, ok)
+    same = f.set_index(["game_id", "side"]).loc[gid].equals(f2.set_index(["game_id", "side"]).loc[gid])
+    later = f.set_index(["game_id", "side"]).drop(index=gid, level=0)
+    later2 = f2.set_index(["game_id", "side"]).drop(index=gid, level=0)
+    check("style of a game ignores that game", same)
+    check("style of later games sees it", not np.allclose(later["orb"].fillna(0), later2["orb"].fillna(0)))
+    # first game: nothing known; second game: exactly the first game's numbers
+    t = g["home_key"].iloc[0]
+    mine = g[(g["home_key"] == t) | (g["away_key"] == t)].sort_values("date")
+    first, second = mine.iloc[0], mine.iloc[1]
+    side = "home" if first["home_key"] == t else "away"
+    want = (first[f"{side}_fgm"] + .5 * first[f"{side}_3pm"]) / first[f"{side}_fga"]
+    s2 = "home" if second["home_key"] == t else "away"
+    got = f[(f["game_id"] == second["game_id"]) & (f["side"] == s2)]
+    f1 = f[(f["game_id"] == first["game_id"]) & (f["side"] == side)]
+    check("style: no history before game one", f1["n"].iloc[0] == 0 and np.isnan(f1["efg"].iloc[0]))
+    check("style: game two sees game one's eFG%", abs(got["efg"].iloc[0] - want) < 1e-12, (got["efg"].iloc[0], want))
+
+
+def test_line_model_finds_planted_edge():
+    rng = np.random.default_rng(11)
+    n = 24000
+    z = pd.DataFrame({"season": np.repeat([2021, 2022, 2023, 2024], n // 4), "style_n": 10.0, "neu": 0.0,
+                      "gap": rng.normal(0, 3, n), "gap_t": rng.normal(0, 4, n)})
+    for c in S.STYLE:
+        z["D_" + c] = rng.normal(0, 1, n)
+        z["S_" + c] = rng.normal(0, 1, n)
+    z["ats"] = 1.2 * z["D_orb"] - 1.0 * z["D_tp"] + rng.normal(0, 11, n)
+    z["ou"] = rng.normal(0, 16, n)                                   # totals: nothing to find
+    tr, te = z[z["season"] < 2024], z[z["season"] == 2024]
+    p = S.LineModel(S.SPREAD_COLS, "ats").fit(tr).predict(te)
+    hit = (np.sign(p) == np.sign(te["ats"]))[np.abs(p) >= 1.0].mean()
+    check("line model finds a planted style edge", hit > 0.55, hit)
+    q = S.LineModel(S.TOTAL_COLS, "ou").fit(tr).predict(te)
+    check("line model finds nothing in noise", np.abs(q).mean() < 0.5, np.abs(q).mean())
+    w = S.walk_forward(z, 2023)
+    check("line model walk-forward fits on earlier seasons only", set(w["season"]) == {2023, 2024} and w["lm_cover"].notna().all())
+
+
+def test_lean_record():
+    g = pd.DataFrame({"m": [3.0, -3.0, 1.0, 0.2], "line_margin": [0.0] * 4, "y_margin": [5.0, 4.0, 2.0, 9.0],
+                      "t": [150.0] * 4, "line_total": [140.0] * 4, "y_total": [150.0, 130.0, 145.0, 140.0]})
+    r = V.lean_record(g, "m", "t")
+    check("lean record counts leans of 0.5+", r["spread"]["won"] == 2 and r["spread"]["lost"] == 1, r)
+    check("lean record units at -110", r["spread"]["units"] == 0.9 and r["spread"]["fade_units"] == -1.2, r)
+    check("lean record skips pushes", r["total"]["won"] + r["total"]["lost"] == 3, r)
 
 
 def main():

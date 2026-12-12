@@ -86,3 +86,8 @@ SPORTSLINES_RAW = "https://raw.githubusercontent.com/willyjo423/sportslines/main
 OTHER_PAGES = [("NFL", "https://willyjo423.github.io/nfl-forecast/index.html"),
                ("NBA", "https://willyjo423.github.io/nfl-forecast/nba.html"),
                ("NHL", "https://willyjo423.github.io/nfl-forecast/nhl.html")]
+
+# The line model (cbb/style.py): its edge is its predicted miss of the line, in points.
+LINE_MODEL_FROM = 2020         # first season it is graded on (fitted on the seasons before)
+LINE_GAPS = [(0, 1), (1, 1.5), (1.5, 2), (2, 3), (3, 99)]
+LINE_TOTAL_GAPS = [(0, 1), (1, 2), (2, 3), (3, 99)]

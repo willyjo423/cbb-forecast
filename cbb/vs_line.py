@@ -44,7 +44,8 @@ def _rows(gap, won, push, bins):
     return out
 
 
-def report(g: pd.DataFrame, margin_col: str = "pred_margin", total_col: str = "pred_total") -> dict:
+def report(g: pd.DataFrame, margin_col: str = "pred_margin", total_col: str = "pred_total",
+           spread_bins=None, total_bins=None) -> dict:
     """g: graded games with y_margin, y_total, line_margin, line_total."""
     res = {"games": int(len(g))}
     need = [margin_col, "line_margin", "y_margin"]
@@ -54,7 +55,7 @@ def report(g: pd.DataFrame, margin_col: str = "pred_margin", total_col: str = "p
         gap = (j[margin_col] - j["line_margin"]).to_numpy(float)
         rm = (j["y_margin"] - j["line_margin"]).to_numpy(float)
         won, push = np.sign(rm) == np.sign(gap), np.isclose(rm, 0) | np.isclose(gap, 0)
-        res["spread"] = _rows(gap, won, push, C.SPREAD_GAPS)
+        res["spread"] = _rows(gap, won, push, spread_bins or C.SPREAD_GAPS)
         res["spread_cal"] = side_calibration(gap[~push], won[~push])
         res["spread_mae"] = {"model": round(float(np.abs(j["y_margin"] - j[margin_col]).mean()), 3),
                              "line": round(float(np.abs(rm).mean()), 3)}
@@ -65,7 +66,7 @@ def report(g: pd.DataFrame, margin_col: str = "pred_margin", total_col: str = "p
         gap = (t[total_col] - t["line_total"]).to_numpy(float)
         rt = (t["y_total"] - t["line_total"]).to_numpy(float)
         won, push = np.sign(rt) == np.sign(gap), np.isclose(rt, 0) | np.isclose(gap, 0)
-        res["total"] = _rows(gap, won, push, C.TOTAL_GAPS)
+        res["total"] = _rows(gap, won, push, total_bins or C.TOTAL_GAPS)
         res["total_cal"] = side_calibration(gap[~push], won[~push])
         res["total_mae"] = {"model": round(float(np.abs(t["y_total"] - t[total_col]).mean()), 3),
                             "line": round(float(np.abs(rt).mean()), 3)}
@@ -97,3 +98,20 @@ def flag_for(table: dict, key: str, gap: float) -> dict | None:
         if r["lo"] <= abs(gap) < r["hi"]:
             return r if r.get("flag") else None
     return None
+
+
+def lean_record(g: pd.DataFrame, margin_col: str, total_col: str, min_gap: float = 0.5) -> dict:
+    """The model's leans (a gap of min_gap+ to the line) won-lost, and the
+    units at -110 for taking them and for fading them."""
+    out = {}
+    for key, col, line, y in (("spread", margin_col, "line_margin", "y_margin"), ("total", total_col, "line_total", "y_total")):
+        if not all(c in g for c in (col, line, y)):
+            continue
+        j = g.dropna(subset=[col, line, y])
+        gap, res = (j[col] - j[line]).to_numpy(float), (j[y] - j[line]).to_numpy(float)
+        k = (np.abs(gap) >= min_gap) & ~np.isclose(res, 0)
+        won = int((np.sign(gap[k]) == np.sign(res[k])).sum())
+        lost = int(k.sum()) - won
+        out[key] = {"won": won, "lost": lost, "units": round(won - 1.1 * lost, 1),
+                    "fade_units": round(lost - 1.1 * won, 1)}
+    return out
