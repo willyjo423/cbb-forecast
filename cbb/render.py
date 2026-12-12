@@ -77,7 +77,9 @@ JS = """
  let mode='time', only='all', q='';
  function apply(){
   const days=[...document.querySelectorAll('.daygrp')];
+  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles'}).format(new Date());
   days.forEach(d=>{
+   if(d.dataset.d && d.dataset.d<today){d.style.display='none';return;}
    const cs=[...d.querySelectorAll('.card[data-t]')];
    cs.sort((a,b)=> mode==='edge' ? (+b.dataset.e)-(+a.dataset.e) : (+a.dataset.t)-(+b.dataset.t));
    cs.forEach(c=>{
@@ -92,6 +94,7 @@ JS = """
  document.querySelectorAll('.ctl button[data-o]').forEach(b=>b.onclick=()=>{only=b.dataset.o;
    document.querySelectorAll('.ctl button[data-o]').forEach(x=>x.classList.toggle('on',x===b));apply();});
  const s=document.getElementById('q'); if(s) s.oninput=()=>{q=s.value.toLowerCase().trim();apply();};
+ apply();
 })();
 </script>
 """
@@ -453,7 +456,7 @@ def page(payload: dict) -> str:
     by_day: dict = {}
     for g in sorted(games, key=lambda g: g["ts"]):
         by_day.setdefault(g["date_pt"], []).append(g)
-    body = "".join(f'<section class="daygrp"><h2 class="day">{dt.date.fromisoformat(d).strftime("%A, %B %-d")} '
+    body = "".join(f'<section class="daygrp" data-d="{d}"><h2 class="day">{dt.date.fromisoformat(d).strftime("%A, %B %-d")} '
                    f'&middot; {len(gs)} games</h2><div class="list">' + "".join(card(g) for g in gs) + "</div></section>"
                    for d, gs in sorted(by_day.items())) or '<div class="card">No Division I games today or tomorrow.</div>'
     ctl = ('<div class="ctl"><button data-m="time" class="on">By tip-off</button><button data-m="edge">Biggest gap</button>'
