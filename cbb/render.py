@@ -185,6 +185,7 @@ def payload(pred: pd.DataFrame, metrics: dict, now: dt.datetime) -> dict:
         lc, lo = _num(r.get("lm_cover")), _num(r.get("lm_over"))
         if lm is not None and lc is not None:
             g["edge"]["line_spread"] = {"gap": round(lc, 1), "margin": round(lm + lc, 1),
+                                        "home_win_prob": round(M.cover_prob(lm + lc, 0.0, C.MARGIN_SD), 4),
                                         "take": at_line(home, lm) if lc > 0 else at_line(away, -lm),
                                         "hist": _bucket(lmh.get("spread"), lc)}
         if lt is not None and lo is not None:
@@ -246,6 +247,22 @@ def _grade(g, key):
     if diff == 0:
         return '<span class="final p">PUSH</span>'
     return '<span class="final w">WON</span>' if np.sign(diff) == side else '<span class="final l">LOST</span>'
+
+
+def _lm_win(g) -> str:
+    """The line model's fair line as a win chance: the market's number moved by
+    the line model. As accurate as the line itself on 2020-2026 games (Brier
+    .1832 for both; the ratings alone .1865); where it flips the market's
+    favourite, its side has won 49.6% (454 games), so it is not a moneyline edge."""
+    e = g["edge"].get("line_spread")
+    if not e or e.get("home_win_prob") is None:
+        return ""
+    p = e["home_win_prob"]
+    team, q = (g["home"], p) if p >= 0.5 else (g["away"], 1 - p)
+    by = abs(e["margin"])
+    lead = f"{_e(team)} by {by:.1f}" if by >= 0.5 else "a toss-up"
+    return (f'<div class="because" style="margin-top:2px">Line model: {lead} &mdash; <b>{min(99, round(100 * q))}%</b> '
+            f'<span style="color:var(--faint)">({american(q)})</span></div>')
 
 
 def _line_lean(e, shown_only=False):
@@ -345,7 +362,7 @@ def card(g: dict) -> str:
             f'{"vs" if g["neutral"] else "at"} {_team(home, g.get("home_rank"), g.get("home_record"))}</span>'
             f'<span class="when">{when}</span></div>'
             f'<div class="verdict">{lead}</div><div class="because">{_e(fav)} to win &mdash; <b>{min(99, round(100 * max(p, 1 - p)))}%</b>'
-            f'{" &middot; " + status if status else ""}</div>{bar}{tbl}{fl}'
+            f'{" &middot; " + status if status else ""}</div>{_lm_win(g)}{bar}{tbl}{fl}'
             f'<div class="meta">{" &middot; ".join(_e(b) for b in bits)}</div></div>')
 
 
@@ -415,7 +432,9 @@ def line_model_note(lm: dict) -> str:
             '<div class="meta">It predicts how far the closing line will miss, from the model&#39;s gap to it and the two '
             'teams&#39; season-to-date style: four factors, three-point and two-point shooting, free-throw rate, pace, last-four form and '
             'three-point luck. The market tends to overrate three-point shooting (mostly luck) and underrate offensive rebounding; pace '
-            'adds nothing. Its spread picks are flagged only when their range clears the same test as the model&#39;s.</div>'
+            'adds nothing. Its spread picks are flagged only when their range clears the same test as the model&#39;s. '
+            'The win chance on each card is its fair line as a probability: on 2020-2026 games as accurate as the market&#39;s '
+            'line (Brier 0.183 for both), but where it disagreed with the market on the winner its side won 49.6% of 454 games.</div>'
             + "".join(parts) + "</details>")
 
 

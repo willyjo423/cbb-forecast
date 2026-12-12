@@ -369,6 +369,15 @@ def test_line_model_finds_planted_edge():
     check("line model walk-forward fits on earlier seasons only", set(w["season"]) == {2023, 2024} and w["lm_cover"].notna().all())
 
 
+def test_line_model_win_on_card():
+    g = {"home": "UNH", "away": "Dartmouth", "edge": {"line_spread": {"gap": -1.8, "margin": -3.0, "home_win_prob": 0.383}}}
+    h = P._lm_win(g)
+    check("card shows line model winner and chance", "Dartmouth by 3.0" in h and "62%" in h, h)
+    check("no line model, no line", P._lm_win({"edge": {}}) == "")
+    p = M.cover_prob(-3.0, 0.0, C.MARGIN_SD)
+    check("line model win chance from its fair line", 0.35 < p < 0.42, p)
+
+
 def test_lean_record():
     g = pd.DataFrame({"m": [3.0, -3.0, 1.0, 0.2], "line_margin": [0.0] * 4, "y_margin": [5.0, 4.0, 2.0, 9.0],
                       "t": [150.0] * 4, "line_total": [140.0] * 4, "y_total": [150.0, 130.0, 145.0, 140.0]})
