@@ -1,4870 +1,6 @@
 {
- "generated_at": "2026-12-12T21:59:04.570285-08:00",
+ "generated_at": "2026-12-13T00:13:41.562753-08:00",
  "games": [
-  {
-   "game_id": "401920313",
-   "date_pt": "2026-12-12",
-   "ts": 1797094800,
-   "when": "9:00 AM PT",
-   "tv": "ESPNU",
-   "venue": "Kia Center",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Florida",
-   "away": "Georgia Tech",
-   "home_full": "Florida Gators",
-   "away_full": "Georgia Tech Yellow Jackets",
-   "home_rank": 9.0,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "7-5",
-   "model": {
-    "margin": 25.5,
-    "fair_margin": 23.0,
-    "total": 153.3,
-    "home_points": 89.4,
-    "away_points": 63.9,
-    "home_win_prob": 0.9809,
-    "possessions": 72.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 92.0,
-    "away": 77.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401916293",
-   "date_pt": "2026-12-12",
-   "ts": 1797094800,
-   "when": "9:00 AM PT",
-   "tv": "FS1",
-   "venue": "Simon Skjodt Assembly Hall",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Indiana",
-   "away": "UCF",
-   "home_full": "Indiana Hoosiers",
-   "away_full": "UCF Knights",
-   "home_rank": 15.0,
-   "away_rank": null,
-   "home_record": "12-0",
-   "away_record": "7-4",
-   "model": {
-    "margin": 12.7,
-    "fair_margin": 12.8,
-    "total": 158.4,
-    "home_points": 85.5,
-    "away_points": 72.9,
-    "home_win_prob": 0.8762,
-    "possessions": 70.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 5.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 82.0,
-    "away": 80.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920897",
-   "date_pt": "2026-12-12",
-   "ts": 1797094800,
-   "when": "9:00 AM PT",
-   "tv": "Fox",
-   "venue": "Xfinity Mobile Arena",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Villanova",
-   "away": "Wisconsin",
-   "home_full": "Villanova Wildcats",
-   "away_full": "Wisconsin Badgers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "6-5",
-   "model": {
-    "margin": -0.3,
-    "fair_margin": 1.6,
-    "total": 142.3,
-    "home_points": 71.0,
-    "away_points": 71.3,
-    "home_win_prob": 0.4879,
-    "possessions": 68.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 60.0,
-    "away": 52.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909559",
-   "date_pt": "2026-12-12",
-   "ts": 1797094800,
-   "when": "9:00 AM PT",
-   "tv": "ACC Network",
-   "venue": "Conte Forum",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Boston College",
-   "away": "G Washington",
-   "home_full": "Boston College Eagles",
-   "away_full": "George Washington Revolutionaries",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-3",
-   "away_record": "10-2",
-   "model": {
-    "margin": 4.5,
-    "fair_margin": 4.6,
-    "total": 139.5,
-    "home_points": 72.0,
-    "away_points": 67.5,
-    "home_win_prob": 0.6679,
-    "possessions": 65.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 74.0,
-    "away": 77.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909520",
-   "date_pt": "2026-12-12",
-   "ts": 1797094800,
-   "when": "9:00 AM PT",
-   "tv": "Peacock",
-   "venue": "Capital One Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Georgetown",
-   "away": "North Carolina",
-   "home_full": "Georgetown Hoyas",
-   "away_full": "North Carolina Tar Heels",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "7-3",
-   "model": {
-    "margin": -1.5,
-    "fair_margin": 0.7,
-    "total": 158.1,
-    "home_points": 78.3,
-    "away_points": 79.8,
-    "home_win_prob": 0.4426,
-    "possessions": 72.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 71.0,
-    "away": 79.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920080",
-   "date_pt": "2026-12-12",
-   "ts": 1797096600,
-   "when": "9:30 AM PT",
-   "tv": "USA Net",
-   "venue": "EagleBank Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "George Mason",
-   "away": "Old Dominion",
-   "home_full": "George Mason Patriots",
-   "away_full": "Old Dominion Monarchs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "8-3",
-   "model": {
-    "margin": 10.8,
-    "fair_margin": 12.9,
-    "total": 130.2,
-    "home_points": 70.5,
-    "away_points": 59.7,
-    "home_win_prob": 0.8406,
-    "possessions": 63.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 79.0,
-    "away": 70.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401928627",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "EECU Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Tarleton St",
-   "away": "Missouri St",
-   "home_full": "Tarleton State Texans",
-   "away_full": "Missouri State Bears",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "5-5",
-   "model": {
-    "margin": 5.7,
-    "fair_margin": 6.6,
-    "total": 138.8,
-    "home_points": 72.3,
-    "away_points": 66.6,
-    "home_win_prob": 0.7068,
-    "possessions": 68.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 66.0,
-    "away": 58.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401923309",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "ESPN+, Patriot League TV",
-   "venue": "Skip Chappelle Court in Memorial Gymnasium",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Maine",
-   "away": "Boston U",
-   "home_full": "Maine Black Bears",
-   "away_full": "Boston University Terriers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-9",
-   "away_record": "8-4",
-   "model": {
-    "margin": -3.3,
-    "fair_margin": -4.4,
-    "total": 141.8,
-    "home_points": 69.2,
-    "away_points": 72.6,
-    "home_win_prob": 0.3733,
-    "possessions": 68.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 49.0,
-    "away": 75.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921091",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "NEC Front Row",
-   "venue": "Spiro Sports Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Wagner",
-   "away": "UMBC",
-   "home_full": "Wagner Seahawks",
-   "away_full": "UMBC Retrievers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "3-8",
-   "away_record": "6-8",
-   "model": {
-    "margin": 5.8,
-    "fair_margin": 1.7,
-    "total": 136.2,
-    "home_points": 71.0,
-    "away_points": 65.2,
-    "home_win_prob": 0.7109,
-    "possessions": 69.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 62.0,
-    "away": 51.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920241",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Lundholm Gymnasium",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "New Hampshire",
-   "away": "Dartmouth",
-   "home_full": "New Hampshire Wildcats",
-   "away_full": "Dartmouth Big Green",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-7",
-   "away_record": "6-5",
-   "model": {
-    "margin": 0.4,
-    "fair_margin": -0.5,
-    "total": 147.0,
-    "home_points": 73.7,
-    "away_points": 73.3,
-    "home_win_prob": 0.5142,
-    "possessions": 71.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 75.0,
-    "away": 87.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401919813",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "NEC Front Row",
-   "venue": "Brooklyn Athletic Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "Long Island",
-   "away": "Princeton",
-   "home_full": "Long Island University Sharks",
-   "away_full": "Princeton Tigers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "2-10",
-   "away_record": "8-5",
-   "model": {
-    "margin": -5.2,
-    "fair_margin": -5.8,
-    "total": 143.8,
-    "home_points": 69.3,
-    "away_points": 74.5,
-    "home_win_prob": 0.3092,
-    "possessions": 69.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 84.0,
-    "away": 83.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911398",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Paul Porter Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Gardner-Webb",
-   "away": "Campbell",
-   "home_full": "Gardner-Webb Runnin' Bulldogs",
-   "away_full": "Campbell Fighting Camels",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "3-8",
-   "away_record": "5-6",
-   "model": {
-    "margin": -7.1,
-    "fair_margin": -7.1,
-    "total": 147.4,
-    "home_points": 70.2,
-    "away_points": 77.3,
-    "home_win_prob": 0.2491,
-    "possessions": 67.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 71.0,
-    "away": 75.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911052",
-   "date_pt": "2026-12-12",
-   "ts": 1797098400,
-   "when": "10:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Novant Health Fieldhouse",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "High Point",
-   "away": "Miami OH",
-   "home_full": "High Point Panthers",
-   "away_full": "Miami (OH) RedHawks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "12-0",
-   "away_record": "7-2",
-   "model": {
-    "margin": 13.2,
-    "fair_margin": 11.5,
-    "total": 153.6,
-    "home_points": 83.4,
-    "away_points": 70.2,
-    "home_win_prob": 0.885,
-    "possessions": 71.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 92.0,
-    "away": 69.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401916309",
-   "date_pt": "2026-12-12",
-   "ts": 1797100200,
-   "when": "10:30 AM PT",
-   "tv": "CW",
-   "venue": "Fifth Third Arena (TX)",
-   "neutral": true,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "SMU",
-   "away": "Minnesota",
-   "home_full": "SMU Mustangs",
-   "away_full": "Minnesota Golden Gophers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-2",
-   "away_record": "7-4",
-   "model": {
-    "margin": 0.5,
-    "fair_margin": -1.5,
-    "total": 145.0,
-    "home_points": 72.8,
-    "away_points": 72.3,
-    "home_win_prob": 0.519,
-    "possessions": 69.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 84.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921888",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "FS1",
-   "venue": "State Farm Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Illinois",
-   "away": "Penn State",
-   "home_full": "Illinois Fighting Illini",
-   "away_full": "Penn State Nittany Lions",
-   "home_rank": 2.0,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "7-4",
-   "model": {
-    "margin": 26.0,
-    "fair_margin": 29.0,
-    "total": 171.7,
-    "home_points": 98.8,
-    "away_points": 72.9,
-    "home_win_prob": 0.9823,
-    "possessions": 75.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 115.0,
-    "away": 63.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924813",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "BTN",
-   "venue": "Breslin Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Michigan St",
-   "away": "Merrimack",
-   "home_full": "Michigan State Spartans",
-   "away_full": "Merrimack Warriors",
-   "home_rank": 4.0,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "4-8",
-   "model": {
-    "margin": 22.7,
-    "fair_margin": 25.2,
-    "total": 133.7,
-    "home_points": 78.2,
-    "away_points": 55.5,
-    "home_win_prob": 0.9712,
-    "possessions": 64.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 2.0
-   },
-   "result": {
-    "home": 83.0,
-    "away": 55.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401917908",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "SEC Network",
-   "venue": "Memorial Gymnasium (TN)",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Vanderbilt",
-   "away": "West Georgia",
-   "home_full": "Vanderbilt Commodores",
-   "away_full": "West Georgia Wolves",
-   "home_rank": 10.0,
-   "away_rank": null,
-   "home_record": "11-0",
-   "away_record": "4-7",
-   "model": {
-    "margin": 39.5,
-    "fair_margin": 41.4,
-    "total": 154.0,
-    "home_points": 96.7,
-    "away_points": 57.3,
-    "home_win_prob": 0.9978,
-    "possessions": 72.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 109.0,
-    "away": 59.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401917986",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "SECN+",
-   "venue": "Landers Center",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Ole Miss",
-   "away": "UL Monroe",
-   "home_full": "Ole Miss Rebels",
-   "away_full": "UL Monroe Warhawks",
-   "home_rank": 21.0,
-   "away_rank": null,
-   "home_record": "9-1",
-   "away_record": "2-11",
-   "model": {
-    "margin": 31.3,
-    "fair_margin": 29.5,
-    "total": 150.2,
-    "home_points": 90.8,
-    "away_points": 59.5,
-    "home_win_prob": 0.9922,
-    "possessions": 72.1
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 5.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 58.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925860",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "PTB Live",
-   "venue": "The Palestra",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Temple",
-   "away": "St Bonaventure",
-   "home_full": "Temple Owls",
-   "away_full": "St. Bonaventure Bonnies",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-6",
-   "away_record": "8-3",
-   "model": {
-    "margin": -3.0,
-    "fair_margin": -3.3,
-    "total": 144.3,
-    "home_points": 70.7,
-    "away_points": 73.6,
-    "home_win_prob": 0.3855,
-    "possessions": 66.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 72.0,
-    "away": 68.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925816",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "SNY, FloSports",
-   "venue": "Stony Brook Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Stony Brook",
-   "away": "La Salle",
-   "home_full": "Stony Brook Seawolves",
-   "away_full": "La Salle Explorers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "7-5",
-   "model": {
-    "margin": 7.2,
-    "fair_margin": 5.3,
-    "total": 141.4,
-    "home_points": 74.3,
-    "away_points": 67.1,
-    "home_win_prob": 0.7516,
-    "possessions": 66.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 77.0,
-    "away": 51.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924861",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "M&T Bank Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Quinnipiac",
-   "away": "Hofstra",
-   "home_full": "Quinnipiac Bobcats",
-   "away_full": "Hofstra Pride",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-7",
-   "away_record": "4-8",
-   "model": {
-    "margin": -1.6,
-    "fair_margin": -2.0,
-    "total": 138.0,
-    "home_points": 68.2,
-    "away_points": 69.8,
-    "home_win_prob": 0.4361,
-    "possessions": 66.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 66.0,
-    "away": 63.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924781",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Draddy Gymnasium",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Manhattan",
-   "away": "City (NY)",
-   "home_full": "Manhattan Jaspers",
-   "away_full": "City College NY Beavers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-7",
-   "away_record": null,
-   "model": {
-    "margin": 35.8,
-    "fair_margin": 34.9,
-    "total": 158.3,
-    "home_points": 97.0,
-    "away_points": 61.3,
-    "home_win_prob": 0.9961,
-    "possessions": 75.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 102.0,
-    "away": 68.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401922227",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "Summit League Network, Midco Sports Plus",
-   "venue": "Sanford Coyote Sports Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "South Dakota",
-   "away": "North Florida",
-   "home_full": "South Dakota Coyotes",
-   "away_full": "North Florida Ospreys",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-8",
-   "away_record": "7-5",
-   "model": {
-    "margin": 8.5,
-    "fair_margin": 9.0,
-    "total": 159.7,
-    "home_points": 84.1,
-    "away_points": 75.6,
-    "home_win_prob": 0.7876,
-    "possessions": 74.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 82.0,
-    "away": 89.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401922051",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "MEAC Network",
-   "venue": "Memorial Hall (DE)",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Delaware St",
-   "away": "Longwood",
-   "home_full": "Delaware State Hornets",
-   "away_full": "Longwood Lancers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "7-5",
-   "model": {
-    "margin": -5.5,
-    "fair_margin": -6.1,
-    "total": 150.8,
-    "home_points": 72.6,
-    "away_points": 78.2,
-    "home_win_prob": 0.2973,
-    "possessions": 73.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 91.0,
-    "away": 80.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920918",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Hyland Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Lindenwood",
-   "away": "N Illinois",
-   "home_full": "Lindenwood Lions",
-   "away_full": "Northern Illinois Huskies",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "8-4",
-   "model": {
-    "margin": -0.6,
-    "fair_margin": -6.5,
-    "total": 146.5,
-    "home_points": 72.9,
-    "away_points": 73.6,
-    "home_win_prob": 0.4754,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 67.0,
-    "away": 61.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920465",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "Peacock",
-   "venue": "Amica Mutual Pavilion",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Providence",
-   "away": "Butler",
-   "home_full": "Providence Friars",
-   "away_full": "Butler Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "6-5",
-   "model": {
-    "margin": 7.1,
-    "fair_margin": 7.3,
-    "total": 153.0,
-    "home_points": 80.1,
-    "away_points": 73.0,
-    "home_win_prob": 0.75,
-    "possessions": 72.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 97.0,
-    "away": 67.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401919853",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Kennedy Family Athletic Complex",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "UMass Lowell",
-   "away": "Stonehill",
-   "home_full": "UMass Lowell River Hawks",
-   "away_full": "Stonehill Skyhawks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-6",
-   "away_record": "5-6",
-   "model": {
-    "margin": 10.3,
-    "fair_margin": 10.3,
-    "total": 141.7,
-    "home_points": 76.0,
-    "away_points": 65.7,
-    "home_win_prob": 0.8299,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 66.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401919011",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Tulane",
-   "away": "Rhode Island",
-   "home_full": "Tulane Green Wave",
-   "away_full": "Rhode Island Rams",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "9-2",
-   "model": {
-    "margin": -3.0,
-    "fair_margin": -4.2,
-    "total": 147.2,
-    "home_points": 72.1,
-    "away_points": 75.1,
-    "home_win_prob": 0.3835,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 79.0,
-    "away": 65.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911050",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "University Arena (MI)",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "W Michigan",
-   "away": "Toledo",
-   "home_full": "Western Michigan Broncos",
-   "away_full": "Toledo Rockets",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "5-6",
-   "model": {
-    "margin": 4.4,
-    "fair_margin": 4.3,
-    "total": 148.1,
-    "home_points": 76.2,
-    "away_points": 71.9,
-    "home_win_prob": 0.6615,
-    "possessions": 69.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 75.0,
-    "away": 66.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911049",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Gervin GameAbove Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "E Michigan",
-   "away": "C Michigan",
-   "home_full": "Eastern Michigan Eagles",
-   "away_full": "Central Michigan Chippewas",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "4-7",
-   "model": {
-    "margin": 5.9,
-    "fair_margin": 7.0,
-    "total": 148.1,
-    "home_points": 77.0,
-    "away_points": 71.1,
-    "home_win_prob": 0.7144,
-    "possessions": 69.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 67.0,
-    "away": 44.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911048",
-   "date_pt": "2026-12-12",
-   "ts": 1797102000,
-   "when": "11:00 AM PT",
-   "tv": "ESPN+",
-   "venue": "Broadview Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Buffalo",
-   "away": "Purdue FW",
-   "home_full": "Buffalo Bulls",
-   "away_full": "Purdue Fort Wayne Mastodons",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-5",
-   "away_record": "6-6",
-   "model": {
-    "margin": 7.3,
-    "fair_margin": 7.1,
-    "total": 149.0,
-    "home_points": 78.1,
-    "away_points": 70.9,
-    "home_win_prob": 0.7545,
-    "possessions": 69.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 73.0,
-    "away": 45.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909746",
-   "date_pt": "2026-12-12",
-   "ts": 1797103800,
-   "when": "11:30 AM PT",
-   "tv": "CBSSN",
-   "venue": "McKale Center at ALKEME Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Arizona",
-   "away": "Tennessee Tech",
-   "home_full": "Arizona Wildcats",
-   "away_full": "Tennessee Tech Golden Eagles",
-   "home_rank": 13.0,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "10-3",
-   "model": {
-    "margin": 22.4,
-    "fair_margin": 23.8,
-    "total": 172.4,
-    "home_points": 97.4,
-    "away_points": 75.0,
-    "home_win_prob": 0.9695,
-    "possessions": 79.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 5.0
-   },
-   "result": {
-    "home": 132.0,
-    "away": 101.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925101",
-   "date_pt": "2026-12-12",
-   "ts": 1797103800,
-   "when": "11:30 AM PT",
-   "tv": "USA Net",
-   "venue": "ExtraMile Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Boise St",
-   "away": "Texas A&M-CC",
-   "home_full": "Boise State Broncos",
-   "away_full": "Texas A&M-Corpus Christi Islanders",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "5-6",
-   "model": {
-    "margin": 14.0,
-    "fair_margin": 14.7,
-    "total": 156.6,
-    "home_points": 85.3,
-    "away_points": 71.3,
-    "home_win_prob": 0.8973,
-    "possessions": 73.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 5.0
-   },
-   "result": {
-    "home": 94.0,
-    "away": 62.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920205",
-   "date_pt": "2026-12-12",
-   "ts": 1797103800,
-   "when": "11:30 AM PT",
-   "tv": "ESPN+",
-   "venue": "Kia Center",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "FAU",
-   "away": "VCU",
-   "home_full": "Florida Atlantic Owls",
-   "away_full": "VCU Rams",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "8-2",
-   "model": {
-    "margin": -16.3,
-    "fair_margin": -15.7,
-    "total": 151.4,
-    "home_points": 67.6,
-    "away_points": 83.8,
-    "home_win_prob": 0.0742,
-    "possessions": 70.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 5.0
-   },
-   "result": {
-    "home": 71.0,
-    "away": 82.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401916321",
-   "date_pt": "2026-12-12",
-   "ts": 1797103800,
-   "when": "11:30 AM PT",
-   "tv": "ACC Network",
-   "venue": "Purcell Pavilion",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Notre Dame",
-   "away": "Ohio State",
-   "home_full": "Notre Dame Fighting Irish",
-   "away_full": "Ohio State Buckeyes",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-3",
-   "away_record": "6-5",
-   "model": {
-    "margin": 0.4,
-    "fair_margin": -0.4,
-    "total": 151.4,
-    "home_points": 75.9,
-    "away_points": 75.5,
-    "home_win_prob": 0.5143,
-    "possessions": 68.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 88.0,
-    "away": 85.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401906811",
-   "date_pt": "2026-12-12",
-   "ts": 1797103800,
-   "when": "11:30 AM PT",
-   "tv": "ESPN2",
-   "venue": "Paycom Center",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Oklahoma",
-   "away": "Oklahoma St",
-   "home_full": "Oklahoma Sooners",
-   "away_full": "Oklahoma State Cowboys",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "8-3",
-   "model": {
-    "margin": -6.4,
-    "fair_margin": -5.5,
-    "total": 147.7,
-    "home_points": 70.6,
-    "away_points": 77.1,
-    "home_win_prob": 0.2695,
-    "possessions": 69.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 5.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 79.0,
-    "away": 75.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401929401",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "Summit League Network, Midco Sports Plus",
-   "venue": "Mabee Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "Oral Roberts",
-   "away": "Louisiana",
-   "home_full": "Oral Roberts Golden Eagles",
-   "away_full": "Louisiana Ragin' Cajuns",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-4",
-   "away_record": "3-7",
-   "model": {
-    "margin": 6.9,
-    "fair_margin": 5.0,
-    "total": 134.2,
-    "home_points": 70.6,
-    "away_points": 63.6,
-    "home_win_prob": 0.7449,
-    "possessions": 64.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 68.0,
-    "away": 67.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401926871",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "UW-Milwaukee Panther Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Milwaukee",
-   "away": "UIC",
-   "home_full": "Milwaukee Panthers",
-   "away_full": "UIC Flames",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "2-10",
-   "away_record": "8-3",
-   "model": {
-    "margin": -3.2,
-    "fair_margin": -4.2,
-    "total": 143.0,
-    "home_points": 69.9,
-    "away_points": 73.1,
-    "home_win_prob": 0.3771,
-    "possessions": 66.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 68.0,
-    "away": 74.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401926071",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Groniger Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "E Illinois",
-   "away": "AR-Pine Bluff",
-   "home_full": "Eastern Illinois Panthers",
-   "away_full": "Arkansas-Pine Bluff Golden Lions",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "3-10",
-   "away_record": "0-12",
-   "model": {
-    "margin": 13.0,
-    "fair_margin": 12.8,
-    "total": 148.7,
-    "home_points": 80.8,
-    "away_points": 67.8,
-    "home_win_prob": 0.8821,
-    "possessions": 69.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 68.0,
-    "away": 47.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925869",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Reynolds Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Tulsa",
-   "away": "Florida A&M",
-   "home_full": "Tulsa Golden Hurricane",
-   "away_full": "Florida A&M Rattlers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "0-11",
-   "model": {
-    "margin": 31.5,
-    "fair_margin": 30.8,
-    "total": 143.1,
-    "home_points": 87.3,
-    "away_points": 55.8,
-    "home_win_prob": 0.9924,
-    "possessions": 70.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 64.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920853",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "Summit League Network, Midco Sports Plus",
-   "venue": "Lee & Penny Anderson Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "St Thomas",
-   "away": "Arkansas St",
-   "home_full": "St. Thomas Tommies",
-   "away_full": "Arkansas State Red Wolves",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-7",
-   "away_record": "9-3",
-   "model": {
-    "margin": 4.5,
-    "fair_margin": 3.3,
-    "total": 165.7,
-    "home_points": 85.1,
-    "away_points": 80.6,
-    "home_win_prob": 0.6672,
-    "possessions": 74.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 96.0,
-    "away": 84.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401919740",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Athletics-Recreation Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Valparaiso",
-   "away": "Chicago St",
-   "home_full": "Valparaiso Beacons",
-   "away_full": "Chicago State Cougars",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "4-9",
-   "model": {
-    "margin": 13.0,
-    "fair_margin": 15.7,
-    "total": 144.0,
-    "home_points": 78.5,
-    "away_points": 65.5,
-    "home_win_prob": 0.8821,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 87.0,
-    "away": 57.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401918061",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ACCNX",
-   "venue": "Haas Pavilion",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "California",
-   "away": "UC Riverside",
-   "home_full": "California Golden Bears",
-   "away_full": "UC Riverside Highlanders",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-3",
-   "away_record": "4-6",
-   "model": {
-    "margin": 13.7,
-    "fair_margin": 17.2,
-    "total": 152.1,
-    "home_points": 82.9,
-    "away_points": 69.2,
-    "home_win_prob": 0.8933,
-    "possessions": 72.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 90.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909701",
-   "date_pt": "2026-12-12",
-   "ts": 1797105600,
-   "when": "12:00 PM PT",
-   "tv": "ESPNU",
-   "venue": "Toyota Center (Houston)",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Texas A&M",
-   "away": "Florida St",
-   "home_full": "Texas A&M Aggies",
-   "away_full": "Florida State Seminoles",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "8-3",
-   "model": {
-    "margin": 4.0,
-    "fair_margin": 2.4,
-    "total": 168.2,
-    "home_points": 86.1,
-    "away_points": 82.1,
-    "home_win_prob": 0.6493,
-    "possessions": 78.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 95.0,
-    "away": 90.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401929415",
-   "date_pt": "2026-12-12",
-   "ts": 1797107100,
-   "when": "12:25 PM PT",
-   "tv": "ESPN+",
-   "venue": "GSU Convocation Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Georgia St",
-   "away": "Texas Southern",
-   "home_full": "Georgia State Panthers",
-   "away_full": "Texas Southern Tigers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "1-9",
-   "model": {
-    "margin": 13.2,
-    "fair_margin": 14.5,
-    "total": 155.3,
-    "home_points": 84.2,
-    "away_points": 71.1,
-    "home_win_prob": 0.8847,
-    "possessions": 72.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 80.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401906765",
-   "date_pt": "2026-12-12",
-   "ts": 1797107400,
-   "when": "12:30 PM PT",
-   "tv": "ESPN",
-   "venue": "Legacy Arena at BJCC",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Alabama",
-   "away": "St John's",
-   "home_full": "Alabama Crimson Tide",
-   "away_full": "St. John's Red Storm",
-   "home_rank": null,
-   "away_rank": 7.0,
-   "home_record": "7-4",
-   "away_record": "10-2",
-   "model": {
-    "margin": -6.6,
-    "fair_margin": -5.0,
-    "total": 168.5,
-    "home_points": 81.0,
-    "away_points": 87.6,
-    "home_win_prob": 0.2629,
-    "possessions": 78.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 90.0,
-    "away": 83.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924915",
-   "date_pt": "2026-12-12",
-   "ts": 1797108300,
-   "when": "12:45 PM PT",
-   "tv": "CW",
-   "venue": "Lee's Family Forum",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "UNLV",
-   "away": "Washington St",
-   "home_full": "UNLV Rebels",
-   "away_full": "Washington State Cougars",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-5",
-   "away_record": "5-8",
-   "model": {
-    "margin": 5.6,
-    "fair_margin": 5.1,
-    "total": 154.7,
-    "home_points": 80.1,
-    "away_points": 74.5,
-    "home_win_prob": 0.703,
-    "possessions": 72.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 66.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401918952",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "ABC",
-   "venue": "Rupp Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Kentucky",
-   "away": "Louisville",
-   "home_full": "Kentucky Wildcats",
-   "away_full": "Louisville Cardinals",
-   "home_rank": null,
-   "away_rank": 18.0,
-   "home_record": "8-3",
-   "away_record": "7-4",
-   "model": {
-    "margin": -1.5,
-    "fair_margin": -3.2,
-    "total": 153.9,
-    "home_points": 76.2,
-    "away_points": 77.7,
-    "home_win_prob": 0.4424,
-    "possessions": 69.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 68.0,
-    "away": 66.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401926074",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "BTN",
-   "venue": "Matthew Knight Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Oregon",
-   "away": "Indiana St",
-   "home_full": "Oregon Ducks",
-   "away_full": "Indiana State Sycamores",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-5",
-   "away_record": "5-6",
-   "model": {
-    "margin": 20.1,
-    "fair_margin": 18.4,
-    "total": 147.2,
-    "home_points": 83.6,
-    "away_points": 63.5,
-    "home_win_prob": 0.9571,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 79.0,
-    "away": 65.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925901",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "FloSports",
-   "venue": "Convocation Center (VA)",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Hampton",
-   "away": "Norfolk St",
-   "home_full": "Hampton Pirates",
-   "away_full": "Norfolk State Spartans",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "2-9",
-   "away_record": "4-10",
-   "model": {
-    "margin": 2.4,
-    "fair_margin": 3.0,
-    "total": 135.3,
-    "home_points": 68.9,
-    "away_points": 66.4,
-    "home_win_prob": 0.5926,
-    "possessions": 65.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 86.0,
-    "away": 73.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925091",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Thomas Assembly Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Louisiana Tech",
-   "away": "SF Austin",
-   "home_full": "Louisiana Tech Bulldogs",
-   "away_full": "Stephen F. Austin Lumberjacks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "8-3",
-   "model": {
-    "margin": 0.1,
-    "fair_margin": -1.0,
-    "total": 142.2,
-    "home_points": 71.1,
-    "away_points": 71.1,
-    "home_win_prob": 0.502,
-    "possessions": 67.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 64.0,
-    "away": 61.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401922287",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "John M. Belk Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Davidson",
-   "away": "SC Upstate",
-   "home_full": "Davidson Wildcats",
-   "away_full": "South Carolina Upstate Spartans",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-2",
-   "away_record": "5-8",
-   "model": {
-    "margin": 20.0,
-    "fair_margin": 21.9,
-    "total": 137.8,
-    "home_points": 78.9,
-    "away_points": 58.9,
-    "home_win_prob": 0.9567,
-    "possessions": 67.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 69.0,
-    "away": 62.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921162",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Timmons Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Furman",
-   "away": "NC A&T",
-   "home_full": "Furman Paladins",
-   "away_full": "North Carolina A&T Aggies",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-2",
-   "away_record": "7-4",
-   "model": {
-    "margin": 11.6,
-    "fair_margin": 10.9,
-    "total": 149.5,
-    "home_points": 80.6,
-    "away_points": 68.9,
-    "home_win_prob": 0.8574,
-    "possessions": 70.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 91.0,
-    "away": 76.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920757",
-   "date_pt": "2026-12-12",
-   "ts": 1797109200,
-   "when": "1:00 PM PT",
-   "tv": "SECN+",
-   "venue": "Colonial Life Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "South Carolina",
-   "away": "Youngstown St",
-   "home_full": "South Carolina Gamecocks",
-   "away_full": "Youngstown State Penguins",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-1",
-   "away_record": "6-5",
-   "model": {
-    "margin": 17.5,
-    "fair_margin": 19.4,
-    "total": 143.5,
-    "home_points": 80.5,
-    "away_points": 63.0,
-    "home_win_prob": 0.9376,
-    "possessions": 69.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 76.0,
-    "away": 67.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920162",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "CBSSN",
-   "venue": "Marriott Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "BYU",
-   "away": "Fullerton",
-   "home_full": "BYU Cougars",
-   "away_full": "Cal State Fullerton Titans",
-   "home_rank": 19.0,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "6-4",
-   "model": {
-    "margin": 25.3,
-    "fair_margin": 24.6,
-    "total": 168.4,
-    "home_points": 96.9,
-    "away_points": 71.5,
-    "home_win_prob": 0.9805,
-    "possessions": 76.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 2.0
-   },
-   "result": {
-    "home": 98.0,
-    "away": 57.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401929437",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "ESPN+, BallerTV",
-   "venue": "Trojan Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Troy",
-   "away": "MS for Women",
-   "home_full": "Troy Trojans",
-   "away_full": "Mississippi U for Women Owls",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-6",
-   "away_record": null,
-   "model": {
-    "margin": 40.0,
-    "fair_margin": 37.5,
-    "total": 152.5,
-    "home_points": 96.3,
-    "away_points": 56.2,
-    "home_win_prob": 0.998,
-    "possessions": 72.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 84.0,
-    "away": 74.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921889",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "Fox",
-   "venue": "Crisler Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Michigan",
-   "away": "Northwestern",
-   "home_full": "Michigan Wolverines",
-   "away_full": "Northwestern Wildcats",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-5",
-   "away_record": "5-6",
-   "model": {
-    "margin": 16.7,
-    "fair_margin": 17.3,
-    "total": 150.9,
-    "home_points": 83.8,
-    "away_points": 67.1,
-    "home_win_prob": 0.9292,
-    "possessions": 70.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 90.0,
-    "away": 74.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921068",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "USA Net",
-   "venue": "Save Mart Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Fresno St",
-   "away": "San Francisco",
-   "home_full": "Fresno State Bulldogs",
-   "away_full": "San Francisco Dons",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "8-4",
-   "model": {
-    "margin": -1.1,
-    "fair_margin": 0.7,
-    "total": 148.4,
-    "home_points": 73.6,
-    "away_points": 74.7,
-    "home_win_prob": 0.4566,
-    "possessions": 69.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 52.0,
-    "away": 64.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921014",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "ESPN+",
-   "venue": "Show Me Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "SE Missouri",
-   "away": "Kansas City",
-   "home_full": "Southeast Missouri State Redhawks",
-   "away_full": "Kansas City Roos",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-8",
-   "away_record": "7-7",
-   "model": {
-    "margin": 2.6,
-    "fair_margin": 2.1,
-    "total": 150.2,
-    "home_points": 76.4,
-    "away_points": 73.8,
-    "home_win_prob": 0.5982,
-    "possessions": 69.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 67.0,
-    "away": 66.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920891",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "FS1",
-   "venue": "Jersey Mike\u2019s Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Rutgers",
-   "away": "Seton Hall",
-   "home_full": "Rutgers Scarlet Knights",
-   "away_full": "Seton Hall Pirates",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-4",
-   "away_record": "10-1",
-   "model": {
-    "margin": 3.0,
-    "fair_margin": 3.8,
-    "total": 145.6,
-    "home_points": 74.3,
-    "away_points": 71.3,
-    "home_win_prob": 0.6136,
-    "possessions": 69.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 64.0,
-    "away": 67.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401918079",
-   "date_pt": "2026-12-12",
-   "ts": 1797111000,
-   "when": "1:30 PM PT",
-   "tv": "ESPN2",
-   "venue": "Schollmaier Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "TCU",
-   "away": "Clemson",
-   "home_full": "TCU Horned Frogs",
-   "away_full": "Clemson Tigers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "5-6",
-   "model": {
-    "margin": 10.5,
-    "fair_margin": 9.8,
-    "total": 146.3,
-    "home_points": 78.4,
-    "away_points": 67.9,
-    "home_win_prob": 0.8353,
-    "possessions": 69.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 69.0,
-    "away": 53.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401926109",
-   "date_pt": "2026-12-12",
-   "ts": 1797112800,
-   "when": "2:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Pete Mathews Coliseum",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Jax State",
-   "away": "ETSU",
-   "home_full": "Jacksonville State Gamecocks",
-   "away_full": "East Tennessee State Buccaneers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "7-5",
-   "model": {
-    "margin": -1.5,
-    "fair_margin": -1.3,
-    "total": 142.7,
-    "home_points": 70.6,
-    "away_points": 72.1,
-    "home_win_prob": 0.44,
-    "possessions": 67.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 75.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925919",
-   "date_pt": "2026-12-12",
-   "ts": 1797112800,
-   "when": "2:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Viking Pavilion",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Portland St",
-   "away": "George Fox",
-   "home_full": "Portland State Vikings",
-   "away_full": "George Fox Bruins",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-4",
-   "away_record": null,
-   "model": {
-    "margin": 44.8,
-    "fair_margin": 44.5,
-    "total": 157.5,
-    "home_points": 101.2,
-    "away_points": 56.3,
-    "home_win_prob": 0.999,
-    "possessions": 76.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 104.0,
-    "away": 53.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921035",
-   "date_pt": "2026-12-12",
-   "ts": 1797112800,
-   "when": "2:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Jack and Ruth Ann Hill Convocation Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "GA Southern",
-   "away": "UNC Wilmington",
-   "home_full": "Georgia Southern Eagles",
-   "away_full": "UNC Wilmington Seahawks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-8",
-   "away_record": "11-1",
-   "model": {
-    "margin": -5.2,
-    "fair_margin": -8.2,
-    "total": 167.8,
-    "home_points": 81.3,
-    "away_points": 86.5,
-    "home_win_prob": 0.3077,
-    "possessions": 75.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 68.0,
-    "away": 78.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401917569",
-   "date_pt": "2026-12-12",
-   "ts": 1797112800,
-   "when": "2:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Alex G. Spanos Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Pacific",
-   "away": "Utah Valley",
-   "home_full": "Pacific Tigers",
-   "away_full": "Utah Valley Wolverines",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "6-4",
-   "model": {
-    "margin": 4.2,
-    "fair_margin": 3.2,
-    "total": 141.0,
-    "home_points": 72.6,
-    "away_points": 68.4,
-    "home_win_prob": 0.6546,
-    "possessions": 67.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 77.0,
-    "away": 57.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909722",
-   "date_pt": "2026-12-12",
-   "ts": 1797112800,
-   "when": "2:00 PM PT",
-   "tv": "ACC Network",
-   "venue": "JMA Wireless Dome",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Syracuse",
-   "away": "Mercyhurst",
-   "home_full": "Syracuse Orange",
-   "away_full": "Mercyhurst Lakers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-2",
-   "away_record": "6-7",
-   "model": {
-    "margin": 23.2,
-    "fair_margin": 23.9,
-    "total": 145.1,
-    "home_points": 84.1,
-    "away_points": 60.9,
-    "home_win_prob": 0.9732,
-    "possessions": 69.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 5.0
-   },
-   "result": {
-    "home": 91.0,
-    "away": 51.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401922266",
-   "date_pt": "2026-12-12",
-   "ts": 1797114600,
-   "when": "2:30 PM PT",
-   "tv": "Summit League Network, Midco Sports Plus",
-   "venue": "First Bank & Trust Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "S Dakota St",
-   "away": "Idaho",
-   "home_full": "South Dakota State Jackrabbits",
-   "away_full": "Idaho Vandals",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "5-7",
-   "model": {
-    "margin": 3.6,
-    "fair_margin": 5.3,
-    "total": 145.3,
-    "home_points": 74.5,
-    "away_points": 70.8,
-    "home_win_prob": 0.6356,
-    "possessions": 66.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 94.0,
-    "away": 87.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920126",
-   "date_pt": "2026-12-12",
-   "ts": 1797114600,
-   "when": "2:30 PM PT",
-   "tv": "ESPN+",
-   "venue": "Mott Athletics Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Cal Poly",
-   "away": "Montana",
-   "home_full": "Cal Poly Mustangs",
-   "away_full": "Montana Grizzlies",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "3-6",
-   "away_record": "5-6",
-   "model": {
-    "margin": 5.3,
-    "fair_margin": 6.2,
-    "total": 151.0,
-    "home_points": 78.1,
-    "away_points": 72.8,
-    "home_win_prob": 0.6935,
-    "possessions": 71.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 60.0,
-    "away": 61.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401906872",
-   "date_pt": "2026-12-12",
-   "ts": 1797115800,
-   "when": "2:50 PM PT",
-   "tv": "ESPN",
-   "venue": "Toyota Center (Houston)",
-   "neutral": true,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "Texas",
-   "away": "Miami",
-   "home_full": "Texas Longhorns",
-   "away_full": "Miami Hurricanes",
-   "home_rank": 3.0,
-   "away_rank": 16.0,
-   "home_record": "11-0",
-   "away_record": "9-3",
-   "model": {
-    "margin": -2.9,
-    "fair_margin": -0.6,
-    "total": 151.6,
-    "home_points": 74.3,
-    "away_points": 77.3,
-    "home_win_prob": 0.3881,
-    "possessions": 72.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 80.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401922025",
-   "date_pt": "2026-12-12",
-   "ts": 1797116400,
-   "when": "3:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Reed Gym",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Idaho St",
-   "away": "Justice",
-   "home_full": "Idaho State Bengals",
-   "away_full": "Justice Lions",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-7",
-   "away_record": null,
-   "model": {
-    "margin": 36.2,
-    "fair_margin": 34.9,
-    "total": 156.6,
-    "home_points": 96.4,
-    "away_points": 60.2,
-    "home_win_prob": 0.9963,
-    "possessions": 73.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 97.0,
-    "away": 81.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911245",
-   "date_pt": "2026-12-12",
-   "ts": 1797116400,
-   "when": "3:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Robins Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Richmond",
-   "away": "Elon",
-   "home_full": "Richmond Spiders",
-   "away_full": "Elon Phoenix",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "5-6",
-   "model": {
-    "margin": 8.6,
-    "fair_margin": 8.4,
-    "total": 150.5,
-    "home_points": 79.5,
-    "away_points": 70.9,
-    "home_win_prob": 0.7909,
-    "possessions": 68.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 87.0,
-    "away": 68.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909549",
-   "date_pt": "2026-12-12",
-   "ts": 1797116400,
-   "when": "3:00 PM PT",
-   "tv": "truTV",
-   "venue": "Cintas Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Xavier",
-   "away": "FIU",
-   "home_full": "Xavier Musketeers",
-   "away_full": "Florida International Panthers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-3",
-   "away_record": "6-4",
-   "model": {
-    "margin": 25.1,
-    "fair_margin": 24.8,
-    "total": 163.2,
-    "home_points": 94.1,
-    "away_points": 69.0,
-    "home_win_prob": 0.9798,
-    "possessions": 78.1
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 92.0,
-    "away": 73.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401917568",
-   "date_pt": "2026-12-12",
-   "ts": 1797118200,
-   "when": "3:30 PM PT",
-   "tv": "CBSSN",
-   "venue": "The Pit",
-   "neutral": false,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "New Mexico",
-   "away": "Saint Mary's",
-   "home_full": "New Mexico Lobos",
-   "away_full": "Saint Mary's Gaels",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-2",
-   "away_record": "9-4",
-   "model": {
-    "margin": 3.8,
-    "fair_margin": 4.9,
-    "total": 155.8,
-    "home_points": 79.8,
-    "away_points": 76.0,
-    "home_win_prob": 0.6424,
-    "possessions": 71.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 92.0,
-    "away": 91.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909510",
-   "date_pt": "2026-12-12",
-   "ts": 1797118200,
-   "when": "3:30 PM PT",
-   "tv": "USA Net",
-   "venue": "Chaifetz Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Saint Louis",
-   "away": "DePaul",
-   "home_full": "Saint Louis Billikens",
-   "away_full": "DePaul Blue Demons",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "8-3",
-   "model": {
-    "margin": 1.9,
-    "fair_margin": 3.4,
-    "total": 148.3,
-    "home_points": 75.1,
-    "away_points": 73.2,
-    "home_win_prob": 0.5737,
-    "possessions": 70.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 86.0,
-    "away": 84.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401906797",
-   "date_pt": "2026-12-12",
-   "ts": 1797118200,
-   "when": "3:30 PM PT",
-   "tv": "FS1",
-   "venue": "Fiserv Forum",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Marquette",
-   "away": "Mississippi St",
-   "home_full": "Marquette Golden Eagles",
-   "away_full": "Mississippi State Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "7-4",
-   "model": {
-    "margin": 7.4,
-    "fair_margin": 11.6,
-    "total": 142.0,
-    "home_points": 74.7,
-    "away_points": 67.3,
-    "home_win_prob": 0.7591,
-    "possessions": 67.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 5.0
-   },
-   "result": {
-    "home": 73.0,
-    "away": 59.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921690",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPNU",
-   "venue": "T-Mobile Center",
-   "neutral": true,
-   "state": "post",
-   "status": "Final/OT",
-   "home": "Nebraska",
-   "away": "Missouri",
-   "home_full": "Nebraska Cornhuskers",
-   "away_full": "Missouri Tigers",
-   "home_rank": 24.0,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "7-4",
-   "model": {
-    "margin": 6.4,
-    "fair_margin": 7.3,
-    "total": 147.6,
-    "home_points": 77.0,
-    "away_points": 70.6,
-    "home_win_prob": 0.73,
-    "possessions": 68.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 83.0,
-    "away": 75.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401926118",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Templeton Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Presbyterian",
-   "away": "Samford",
-   "home_full": "Presbyterian Blue Hose",
-   "away_full": "Samford Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-7",
-   "away_record": "6-4",
-   "model": {
-    "margin": 1.9,
-    "fair_margin": 0.5,
-    "total": 154.9,
-    "home_points": 78.4,
-    "away_points": 76.5,
-    "home_win_prob": 0.5715,
-    "possessions": 69.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 73.0,
-    "away": 57.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924798",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "McCann Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Marist",
-   "away": "SUNY Oneonta",
-   "home_full": "Marist Red Foxes",
-   "away_full": "SUNY Oneonta Red Dragons",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-6",
-   "away_record": null,
-   "model": {
-    "margin": 35.8,
-    "fair_margin": 35.9,
-    "total": 143.4,
-    "home_points": 89.6,
-    "away_points": 53.8,
-    "home_win_prob": 0.9961,
-    "possessions": 72.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 77.0,
-    "away": 49.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401923319",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Broadview Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "UAlbany",
-   "away": "Siena",
-   "home_full": "UAlbany Great Danes",
-   "away_full": "Siena Saints",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-9",
-   "away_record": "9-3",
-   "model": {
-    "margin": -9.6,
-    "fair_margin": -9.7,
-    "total": 166.3,
-    "home_points": 78.4,
-    "away_points": 88.0,
-    "home_win_prob": 0.1843,
-    "possessions": 76.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 72.0,
-    "away": 104.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920862",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Cam Henderson Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Marshall",
-   "away": "KCU",
-   "home_full": "Marshall Thundering Herd",
-   "away_full": "Kentucky Christian Knights",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-5",
-   "away_record": null,
-   "model": {
-    "margin": 47.7,
-    "fair_margin": 46.4,
-    "total": 158.4,
-    "home_points": 103.1,
-    "away_points": 55.4,
-    "home_win_prob": 0.9994,
-    "possessions": 77.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 115.0,
-    "away": 70.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920778",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Hynes Athletics Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Iona",
-   "away": "Colgate",
-   "home_full": "Iona Gaels",
-   "away_full": "Colgate Raiders",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "6-6",
-   "model": {
-    "margin": -1.7,
-    "fair_margin": -3.0,
-    "total": 137.6,
-    "home_points": 68.0,
-    "away_points": 69.7,
-    "home_win_prob": 0.4328,
-    "possessions": 65.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 69.0,
-    "away": 48.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401919025",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "E.A. Diddle Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Western KY",
-   "away": "UAB",
-   "home_full": "Western Kentucky Hilltoppers",
-   "away_full": "UAB Blazers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "6-6",
-   "model": {
-    "margin": 8.1,
-    "fair_margin": 8.7,
-    "total": 154.2,
-    "home_points": 81.2,
-    "away_points": 73.0,
-    "home_win_prob": 0.7787,
-    "possessions": 73.3
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 89.0,
-    "away": 68.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911191",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+, Spectrum News 1",
-   "venue": "UD Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Dayton",
-   "away": "South Florida",
-   "home_full": "Dayton Flyers",
-   "away_full": "South Florida Bulls",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-6",
-   "away_record": "8-3",
-   "model": {
-    "margin": -1.1,
-    "fair_margin": 1.9,
-    "total": 155.1,
-    "home_points": 77.0,
-    "away_points": 78.1,
-    "home_win_prob": 0.457,
-    "possessions": 72.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 77.0,
-    "away": 81.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911051",
-   "date_pt": "2026-12-12",
-   "ts": 1797120000,
-   "when": "4:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "M.A.C. Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Kent State",
-   "away": "UMass",
-   "home_full": "Kent State Golden Flashes",
-   "away_full": "Massachusetts Minutemen",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "5-5",
-   "model": {
-    "margin": 3.6,
-    "fair_margin": 4.9,
-    "total": 147.6,
-    "home_points": 75.6,
-    "away_points": 72.0,
-    "home_win_prob": 0.6345,
-    "possessions": 72.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 75.0,
-    "away": 71.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920283",
-   "date_pt": "2026-12-12",
-   "ts": 1797121800,
-   "when": "4:30 PM PT",
-   "tv": "ESPN+",
-   "venue": "UPMC Cooper Fieldhouse",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Duquesne",
-   "away": "Canisius",
-   "home_full": "Duquesne Dukes",
-   "away_full": "Canisius Golden Griffins",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "4-8",
-   "model": {
-    "margin": 17.7,
-    "fair_margin": 20.6,
-    "total": 136.7,
-    "home_points": 77.2,
-    "away_points": 59.5,
-    "home_win_prob": 0.9388,
-    "possessions": 65.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 67.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909792",
-   "date_pt": "2026-12-12",
-   "ts": 1797123600,
-   "when": "5:00 PM PT",
-   "tv": "Fox",
-   "venue": "M&T Bank Center at Gampel Pavilion",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "UConn",
-   "away": "Kansas",
-   "home_full": "UConn Huskies",
-   "away_full": "Kansas Jayhawks",
-   "home_rank": 20.0,
-   "away_rank": 5.0,
-   "home_record": "7-3",
-   "away_record": "9-2",
-   "model": {
-    "margin": 3.2,
-    "fair_margin": 3.9,
-    "total": 148.9,
-    "home_points": 76.1,
-    "away_points": 72.9,
-    "home_win_prob": 0.6195,
-    "possessions": 70.8
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 6.0
-   },
-   "result": {
-    "home": 84.0,
-    "away": 77.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401924747",
-   "date_pt": "2026-12-12",
-   "ts": 1797123600,
-   "when": "5:00 PM PT",
-   "tv": "BallerTV",
-   "venue": "Lee's Family Forum",
-   "neutral": true,
-   "state": "post",
-   "status": "Final",
-   "home": "Santa Barbara",
-   "away": "Yale",
-   "home_full": "UC Santa Barbara Gauchos",
-   "away_full": "Yale Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-1",
-   "away_record": "7-6",
-   "model": {
-    "margin": 5.6,
-    "fair_margin": 7.9,
-    "total": 133.3,
-    "home_points": 69.5,
-    "away_points": 63.8,
-    "home_win_prob": 0.7048,
-    "possessions": 63.1
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 60.0,
-    "away": 51.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401921178",
-   "date_pt": "2026-12-12",
-   "ts": 1797123600,
-   "when": "5:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Gentile Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Loyola Chicago",
-   "away": "IU Indy",
-   "home_full": "Loyola Chicago Ramblers",
-   "away_full": "IU Indianapolis Jaguars",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "6-6",
-   "model": {
-    "margin": 13.9,
-    "fair_margin": 13.2,
-    "total": 151.6,
-    "home_points": 82.8,
-    "away_points": 68.8,
-    "home_win_prob": 0.8956,
-    "possessions": 72.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 2.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 69.0,
-    "away": 66.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920957",
-   "date_pt": "2026-12-12",
-   "ts": 1797123600,
-   "when": "5:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Jack Stephens Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Little Rock",
-   "away": "S Illinois",
-   "home_full": "Little Rock Trojans",
-   "away_full": "Southern Illinois Salukis",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "4-7",
-   "away_record": "6-5",
-   "model": {
-    "margin": -3.8,
-    "fair_margin": -4.0,
-    "total": 147.8,
-    "home_points": 72.0,
-    "away_points": 75.8,
-    "home_win_prob": 0.3552,
-    "possessions": 69.4
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 6.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 93.0,
-    "away": 99.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401917567",
-   "date_pt": "2026-12-12",
-   "ts": 1797123600,
-   "when": "5:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Redhawk Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Seattle U",
-   "away": "Puget Sound",
-   "home_full": "Seattle U Redhawks",
-   "away_full": "Puget Sound Loggers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": null,
-   "model": {
-    "margin": 50.1,
-    "fair_margin": 50.1,
-    "total": 151.8,
-    "home_points": 101.0,
-    "away_points": 50.9,
-    "home_win_prob": 0.9996,
-    "possessions": 75.7
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 85.0,
-    "away": 48.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920374",
-   "date_pt": "2026-12-12",
-   "ts": 1797127200,
-   "when": "6:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "LionTree Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "UC San Diego",
-   "away": "Stanton",
-   "home_full": "UC San Diego Tritons",
-   "away_full": "Stanton Elks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-5",
-   "away_record": null,
-   "model": {
-    "margin": 40.9,
-    "fair_margin": 41.5,
-    "total": 161.0,
-    "home_points": 101.0,
-    "away_points": 60.1,
-    "home_win_prob": 0.9982,
-    "possessions": 75.9
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 91.0,
-    "away": 57.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401911476",
-   "date_pt": "2026-12-12",
-   "ts": 1797127200,
-   "when": "6:00 PM PT",
-   "tv": "MW+",
-   "venue": "Provident Credit Union Event Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "San Jos\u00e9 St",
-   "away": "Southern Utah",
-   "home_full": "San Jos\u00e9 State Spartans",
-   "away_full": "Southern Utah Thunderbirds",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "7-4",
-   "away_record": "3-10",
-   "model": {
-    "margin": 10.9,
-    "fair_margin": 13.2,
-    "total": 155.2,
-    "home_points": 83.0,
-    "away_points": 72.2,
-    "home_win_prob": 0.8431,
-    "possessions": 70.2
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 4.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 82.0,
-    "away": 71.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401909766",
-   "date_pt": "2026-12-12",
-   "ts": 1797127200,
-   "when": "6:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "CU Events Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Colorado",
-   "away": "C Arkansas",
-   "home_full": "Colorado Buffaloes",
-   "away_full": "Central Arkansas Bears",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-5",
-   "away_record": "7-4",
-   "model": {
-    "margin": 8.2,
-    "fair_margin": 9.1,
-    "total": 149.0,
-    "home_points": 78.6,
-    "away_points": 70.4,
-    "home_win_prob": 0.7801,
-    "possessions": 71.0
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 70.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920140",
-   "date_pt": "2026-12-12",
-   "ts": 1797129000,
-   "when": "6:30 PM PT",
-   "tv": "ESPN+",
-   "venue": "Icardo Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Bakersfield",
-   "away": "Whittier",
-   "home_full": "Cal State Bakersfield Roadrunners",
-   "away_full": "Whittier Poets",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-4",
-   "away_record": null,
-   "model": {
-    "margin": 40.7,
-    "fair_margin": 40.7,
-    "total": 160.5,
-    "home_points": 100.6,
-    "away_points": 59.9,
-    "home_win_prob": 0.9982,
-    "possessions": 78.6
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 7.0
-   },
-   "result": {
-    "home": 101.0,
-    "away": 70.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401925714",
-   "date_pt": "2026-12-12",
-   "ts": 1797130800,
-   "when": "7:00 PM PT",
-   "tv": "CW",
-   "venue": "Dee Glen Smith Spectrum",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Utah State",
-   "away": "Winthrop",
-   "home_full": "Utah State Aggies",
-   "away_full": "Winthrop Eagles",
-   "home_rank": 25.0,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "3-9",
-   "model": {
-    "margin": 32.0,
-    "fair_margin": 31.9,
-    "total": 171.2,
-    "home_points": 101.6,
-    "away_points": 69.6,
-    "home_win_prob": 0.9929,
-    "possessions": 75.5
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 4.0
-   },
-   "result": {
-    "home": 127.0,
-    "away": 72.0
-   },
-   "edge": {},
-   "flags": []
-  },
-  {
-   "game_id": "401920301",
-   "date_pt": "2026-12-12",
-   "ts": 1797130800,
-   "when": "7:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Premier America Credit Union Arena",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "CSU Northridge",
-   "away": "North Dakota",
-   "home_full": "Cal State Northridge Matadors",
-   "away_full": "North Dakota Fighting Hawks",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "5-5",
-   "away_record": "7-6",
-   "model": {
-    "margin": 10.0,
-    "fair_margin": 10.8,
-    "total": 167.5,
-    "home_points": 88.8,
-    "away_points": 78.7,
-    "home_win_prob": 0.8252,
-    "possessions": 78.3
-   },
-   "line": {
-    "margin": 9.5,
-    "total": 165.5,
-    "source": "consensus",
-    "first_margin": 9.5,
-    "first_total": 165.5,
-    "books": 7,
-    "steam": "3 books moved up on spreads (CSU Northridge Matadors); 3 books moved down on spreads (North Dakota Fighting Hawks)"
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 82.0,
-    "away": 72.0
-   },
-   "edge": {
-    "spread": {
-     "gap": 1.3,
-     "take": "CSU Northridge -9.5",
-     "cover": 0.502,
-     "model_cover": 0.552
-    },
-    "total": {
-     "gap": 2.0,
-     "take": "Over 165.5",
-     "cover": 0.506,
-     "model_cover": 0.557
-    },
-    "line_spread": {
-     "gap": 0.7,
-     "margin": 10.2,
-     "home_win_prob": 0.8374,
-     "take": "CSU Northridge -9.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -1.1,
-     "total": 164.4,
-     "take": "Under 165.5",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
-   },
-   "flags": []
-  },
-  {
-   "game_id": "401911462",
-   "date_pt": "2026-12-12",
-   "ts": 1797130800,
-   "when": "7:00 PM PT",
-   "tv": "MW+",
-   "venue": "Lawlor Events Center",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Nevada",
-   "away": "Sam Houston",
-   "home_full": "Nevada Wolf Pack",
-   "away_full": "Sam Houston Bearkats",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "5-6",
-   "model": {
-    "margin": 12.3,
-    "fair_margin": 13.1,
-    "total": 151.8,
-    "home_points": 82.1,
-    "away_points": 69.8,
-    "home_win_prob": 0.8706,
-    "possessions": 72.5
-   },
-   "line": {
-    "margin": 13.0,
-    "total": 152.5,
-    "source": "consensus",
-    "first_margin": 13.5,
-    "first_total": 152.5,
-    "books": 8,
-    "steam": "4 books moved down on spreads (Sam Houston St Bearkats); 4 books moved up on spreads (Nevada Wolf Pack)"
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 79.0,
-    "away": 64.0
-   },
-   "edge": {
-    "spread": {
-     "gap": 0.1,
-     "take": "Nevada -13",
-     "cover": 0.5,
-     "model_cover": 0.504
-    },
-    "total": {
-     "gap": -0.7,
-     "take": "Under 152.5",
-     "cover": 0.502,
-     "model_cover": 0.519
-    },
-    "line_spread": {
-     "gap": 0.9,
-     "margin": 13.9,
-     "home_win_prob": 0.9033,
-     "take": "Nevada -13",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.5,
-     "total": 153.0,
-     "take": "Over 152.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
-   },
-   "flags": []
-  },
-  {
-   "game_id": "401909498",
-   "date_pt": "2026-12-12",
-   "ts": 1797130800,
-   "when": "7:00 PM PT",
-   "tv": "Fox",
-   "venue": "CHI Health Center Omaha",
-   "neutral": false,
-   "state": "post",
-   "status": "Final",
-   "home": "Creighton",
-   "away": "Gonzaga",
-   "home_full": "Creighton Bluejays",
-   "away_full": "Gonzaga Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "7-4",
-   "model": {
-    "margin": -0.1,
-    "fair_margin": -0.0,
-    "total": 160.8,
-    "home_points": 80.4,
-    "away_points": 80.5,
-    "home_win_prob": 0.4965,
-    "possessions": 74.5
-   },
-   "line": {
-    "margin": 4.5,
-    "total": 159.5,
-    "source": "consensus",
-    "first_margin": -1.5,
-    "first_total": 159.5,
-    "books": 7,
-    "steam": "4 books moved down on spreads (Creighton Bluejays); 4 books moved up on spreads (Gonzaga Bulldogs)"
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 3.0
-   },
-   "result": {
-    "home": 73.0,
-    "away": 69.0
-   },
-   "edge": {
-    "spread": {
-     "gap": -4.5,
-     "take": "Gonzaga +4.5",
-     "cover": 0.508,
-     "model_cover": 0.673
-    },
-    "total": {
-     "gap": 1.3,
-     "take": "Over 159.5",
-     "cover": 0.504,
-     "model_cover": 0.538
-    },
-    "line_spread": {
-     "gap": -0.6,
-     "margin": 3.9,
-     "home_win_prob": 0.6499,
-     "take": "Gonzaga +4.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.5,
-     "total": 160.0,
-     "take": "Over 159.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
-   },
-   "flags": []
-  },
-  {
-   "game_id": "401929007",
-   "date_pt": "2026-12-12",
-   "ts": 1797137940,
-   "when": "8:59 PM PT",
-   "tv": "MW+",
-   "venue": "Stan Sheriff Center",
-   "neutral": false,
-   "state": "in",
-   "status": "0:57 - 1st",
-   "home": "Hawai'i",
-   "away": "SE Louisiana",
-   "home_full": "Hawai'i Rainbow Warriors",
-   "away_full": "SE Louisiana Lions",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-3",
-   "away_record": "5-6",
-   "model": {
-    "margin": 7.9,
-    "fair_margin": 8.2,
-    "total": 139.1,
-    "home_points": 73.5,
-    "away_points": 65.6,
-    "home_win_prob": 0.7708,
-    "possessions": 66.7
-   },
-   "line": {
-    "margin": 11.5,
-    "total": 132.5,
-    "source": "consensus",
-    "first_margin": 11.5,
-    "first_total": 136.5,
-    "books": 7,
-    "steam": "4 books moved down on totals (Under); 4 books moved down on totals (Over)"
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 2.0
-   },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -3.3,
-     "take": "SE Louisiana +11.5",
-     "cover": 0.506,
-     "model_cover": 0.63
-    },
-    "total": {
-     "gap": 6.6,
-     "take": "Over 132.5",
-     "cover": 0.521,
-     "model_cover": 0.679
-    },
-    "line_spread": {
-     "gap": -0.4,
-     "margin": 11.1,
-     "home_win_prob": 0.8556,
-     "take": "SE Louisiana +11.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 1.1,
-     "total": 133.6,
-     "take": "Over 132.5",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
-   },
-   "flags": []
-  },
-  {
-   "game_id": "401917570",
-   "date_pt": "2026-12-12",
-   "ts": 1797137940,
-   "when": "8:59 PM PT",
-   "tv": "CW",
-   "venue": "Lee's Family Forum",
-   "neutral": true,
-   "state": "in",
-   "status": "3:00 - 1st",
-   "home": "Murray St",
-   "away": "Santa Clara",
-   "home_full": "Murray State Racers",
-   "away_full": "Santa Clara Broncos",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "10-1",
-   "away_record": "8-3",
-   "model": {
-    "margin": 2.3,
-    "fair_margin": 5.4,
-    "total": 163.1,
-    "home_points": 82.7,
-    "away_points": 80.4,
-    "home_win_prob": 0.5863,
-    "possessions": 77.6
-   },
-   "line": {
-    "margin": 3.5,
-    "total": 167.5,
-    "source": "consensus",
-    "first_margin": 3.5,
-    "first_total": 166.5,
-    "books": 9,
-    "steam": "6 books moved up on totals (Under); 6 books moved up on totals (Over)"
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 1.9,
-     "take": "Murray St -3.5",
-     "cover": 0.503,
-     "model_cover": 0.576
-    },
-    "total": {
-     "gap": -4.4,
-     "take": "Under 167.5",
-     "cover": 0.514,
-     "model_cover": 0.623
-    },
-    "line_spread": {
-     "gap": 1.3,
-     "margin": 4.8,
-     "home_win_prob": 0.6821,
-     "take": "Murray St -3.5",
-     "hist": {
-      "pct": 0.524,
-      "n": 4659,
-      "gap": "1-1.5 pts"
-     }
-    },
-    "line_total": {
-     "gap": -1.2,
-     "total": 166.3,
-     "take": "Under 167.5",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
-   },
-   "flags": []
-  },
   {
    "game_id": "401920432",
    "date_pt": "2026-12-13",
@@ -4885,7 +21,7 @@
    "away_record": "6-5",
    "model": {
     "margin": 20.2,
-    "fair_margin": 24.5,
+    "fair_margin": 24.6,
     "total": 145.2,
     "home_points": 82.7,
     "away_points": 62.5,
@@ -4910,13 +46,13 @@
     "spread": {
      "gap": -2.7,
      "take": "W Carolina +27.25",
-     "cover": 0.505,
+     "cover": 0.504,
      "model_cover": 0.606
     },
     "total": {
      "gap": -3.3,
      "take": "Under 148.5",
-     "cover": 0.51,
+     "cover": 0.511,
      "model_cover": 0.593
     },
     "line_spread": {
@@ -4962,12 +98,12 @@
    "home_record": "4-7",
    "away_record": "0-10",
    "model": {
-    "margin": 17.0,
+    "margin": 16.9,
     "fair_margin": 18.3,
-    "total": 154.1,
+    "total": 154.2,
     "home_points": 85.6,
     "away_points": 68.6,
-    "home_win_prob": 0.9327,
+    "home_win_prob": 0.9321,
     "possessions": 72.4
    },
    "line": {
@@ -4989,17 +125,17 @@
      "gap": -2.2,
      "take": "Alcorn St +20.5",
      "cover": 0.504,
-     "model_cover": 0.587
+     "model_cover": 0.586
     },
     "total": {
-     "gap": 1.6,
+     "gap": 1.7,
      "take": "Over 152.5",
-     "cover": 0.505,
-     "model_cover": 0.547
+     "cover": 0.506,
+     "model_cover": 0.549
     },
     "line_spread": {
-     "gap": 0.5,
-     "margin": 21.0,
+     "gap": 0.4,
+     "margin": 20.9,
      "home_win_prob": 0.9669,
      "take": "FGCU -20.5",
      "hist": {
@@ -5045,7 +181,7 @@
     "total": 139.2,
     "home_points": 70.4,
     "away_points": 68.8,
-    "home_win_prob": 0.559,
+    "home_win_prob": 0.5596,
     "possessions": 66.1
    },
    "line": {
@@ -5067,7 +203,7 @@
      "gap": 1.1,
      "take": "West Florida -5",
      "cover": 0.502,
-     "model_cover": 0.542
+     "model_cover": 0.543
     },
     "total": {
      "gap": 4.7,
@@ -5078,7 +214,7 @@
     "line_spread": {
      "gap": -0.9,
      "margin": 4.1,
-     "home_win_prob": 0.6596,
+     "home_win_prob": 0.6597,
      "take": "Navy +5",
      "hist": {
       "pct": 0.507,
@@ -5150,7 +286,7 @@
     "total": {
      "gap": 2.3,
      "take": "Over 145.5",
-     "cover": 0.507,
+     "cover": 0.508,
      "model_cover": 0.566
     },
     "line_spread": {
@@ -5201,7 +337,7 @@
     "total": 139.3,
     "home_points": 74.0,
     "away_points": 65.2,
-    "home_win_prob": 0.795,
+    "home_win_prob": 0.7952,
     "possessions": 67.4
    },
    "line": {
@@ -5222,8 +358,8 @@
     "spread": {
      "gap": 3.7,
      "take": "App State -5.5",
-     "cover": 0.507,
-     "model_cover": 0.645
+     "cover": 0.506,
+     "model_cover": 0.646
     },
     "total": {
      "gap": -0.2,
@@ -5234,7 +370,7 @@
     "line_spread": {
      "gap": 0.3,
      "margin": 5.8,
-     "home_win_prob": 0.7184,
+     "home_win_prob": 0.7185,
      "take": "App State -5.5",
      "hist": {
       "pct": 0.507,
@@ -5279,7 +415,7 @@
     "total": 142.3,
     "home_points": 73.1,
     "away_points": 69.3,
-    "home_win_prob": 0.6416,
+    "home_win_prob": 0.6414,
     "possessions": 70.0
    },
    "line": {
@@ -5300,19 +436,19 @@
     "spread": {
      "gap": -2.0,
      "take": "USC +5.5",
-     "cover": 0.504,
-     "model_cover": 0.58
+     "cover": 0.503,
+     "model_cover": 0.581
     },
     "total": {
      "gap": -2.7,
      "take": "Under 145",
-     "cover": 0.508,
+     "cover": 0.509,
      "model_cover": 0.575
     },
     "line_spread": {
      "gap": 0.4,
      "margin": 5.9,
-     "home_win_prob": 0.7198,
+     "home_win_prob": 0.7199,
      "take": "Texas Tech -5.5",
      "hist": {
       "pct": 0.507,
@@ -5401,7 +537,7 @@
     "total": 140.1,
     "home_points": 69.6,
     "away_points": 70.4,
-    "home_win_prob": 0.4684,
+    "home_win_prob": 0.4688,
     "possessions": 69.8
    },
    "line": {
@@ -5423,7 +559,7 @@
      "gap": -0.1,
      "take": "Monmouth -1.25",
      "cover": 0.5,
-     "model_cover": 0.503
+     "model_cover": 0.502
     },
     "total": {
      "gap": 3.1,
@@ -5434,7 +570,7 @@
     "line_spread": {
      "gap": 0.1,
      "margin": -1.1,
-     "home_win_prob": 0.4557,
+     "home_win_prob": 0.4558,
      "take": "Robert Morris +1.25",
      "hist": {
       "pct": 0.507,
@@ -5562,12 +698,12 @@
    "home_record": "2-11",
    "away_record": "6-6",
    "model": {
-    "margin": -10.3,
+    "margin": -10.2,
     "fair_margin": -13.0,
     "total": 131.4,
     "home_points": 60.6,
     "away_points": 70.8,
-    "home_win_prob": 0.169,
+    "home_win_prob": 0.1695,
     "possessions": 63.5
    },
    "line": {
@@ -5589,7 +725,7 @@
      "gap": 0.5,
      "take": "MD Eastern +13.5",
      "cover": 0.501,
-     "model_cover": 0.519
+     "model_cover": 0.521
     },
     "total": {
      "gap": 0.9,
@@ -5600,7 +736,7 @@
     "line_spread": {
      "gap": 0.4,
      "margin": -13.1,
-     "home_win_prob": 0.1087,
+     "home_win_prob": 0.1088,
      "take": "MD Eastern +13.5",
      "hist": {
       "pct": 0.507,
@@ -5640,13 +776,13 @@
    "home_record": "7-3",
    "away_record": "5-4",
    "model": {
-    "margin": 25.2,
-    "fair_margin": 27.3,
+    "margin": 25.3,
+    "fair_margin": 27.4,
     "total": 152.7,
     "home_points": 89.0,
     "away_points": 63.7,
     "home_win_prob": 0.9803,
-    "possessions": 72.2
+    "possessions": 72.1
    },
    "line": {
     "margin": 27.5,
@@ -5664,7 +800,7 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.2,
+     "gap": -0.1,
      "take": "Alabama A&M +27.5",
      "cover": 0.5,
      "model_cover": 0.506
@@ -5766,7 +902,7 @@
     "fair_margin": 48.6,
     "total": 154.1,
     "home_points": 101.1,
-    "away_points": 52.9,
+    "away_points": 53.0,
     "home_win_prob": 0.9994,
     "possessions": 73.5
    },
@@ -5811,7 +947,7 @@
     "total": 153.0,
     "home_points": 82.2,
     "away_points": 70.8,
-    "home_win_prob": 0.8538,
+    "home_win_prob": 0.8541,
     "possessions": 74.3
    },
    "line": {
@@ -5833,18 +969,18 @@
      "gap": 6.9,
      "take": "Grambling -4.5",
      "cover": 0.512,
-     "model_cover": 0.752
+     "model_cover": 0.753
     },
     "total": {
      "gap": 6.5,
      "take": "Over 146.5",
-     "cover": 0.52,
+     "cover": 0.521,
      "model_cover": 0.676
     },
     "line_spread": {
      "gap": 1.6,
      "margin": 6.1,
-     "home_win_prob": 0.7251,
+     "home_win_prob": 0.7252,
      "take": "Grambling -4.5",
      "hist": {
       "pct": 0.543,
@@ -5910,13 +1046,13 @@
     "spread": {
      "gap": -3.8,
      "take": "Coppin St +40.5",
-     "cover": 0.507,
+     "cover": 0.506,
      "model_cover": 0.648
     },
     "total": {
      "gap": -0.8,
      "take": "Under 136",
-     "cover": 0.502,
+     "cover": 0.503,
      "model_cover": 0.522
     },
     "line_spread": {
@@ -5962,12 +1098,12 @@
    "home_record": "4-5",
    "away_record": "7-4",
    "model": {
-    "margin": 10.8,
+    "margin": 10.7,
     "fair_margin": 12.4,
     "total": 139.4,
     "home_points": 75.1,
     "away_points": 64.3,
-    "home_win_prob": 0.8404,
+    "home_win_prob": 0.8403,
     "possessions": 66.0
    },
    "line": {
@@ -6044,8 +1180,8 @@
     "fair_margin": 10.6,
     "total": 146.8,
     "home_points": 79.6,
-    "away_points": 67.2,
-    "home_win_prob": 0.8703,
+    "away_points": 67.3,
+    "home_win_prob": 0.87,
     "possessions": 70.4
    },
    "line": {
@@ -6067,13 +1203,13 @@
      "gap": -0.9,
      "take": "LSU +11.5",
      "cover": 0.501,
-     "model_cover": 0.534
+     "model_cover": 0.535
     },
     "total": {
      "gap": 2.3,
      "take": "Over 144.5",
      "cover": 0.507,
-     "model_cover": 0.566
+     "model_cover": 0.565
     },
     "line_spread": {
      "gap": 0.9,
@@ -6118,7 +1254,7 @@
    "home_record": "5-3",
    "away_record": null,
    "model": {
-    "margin": 45.0,
+    "margin": 44.9,
     "fair_margin": 45.8,
     "total": 163.4,
     "home_points": 104.2,
@@ -6211,7 +1347,7 @@
     "total": 146.0,
     "home_points": 91.0,
     "away_points": 55.1,
-    "home_win_prob": 0.9962,
+    "home_win_prob": 0.9961,
     "possessions": 73.2
    },
    "line": {
@@ -6254,8 +1390,8 @@
     "fair_margin": -0.4,
     "total": 139.1,
     "home_points": 68.3,
-    "away_points": 70.8,
-    "home_win_prob": 0.4063,
+    "away_points": 70.7,
+    "home_win_prob": 0.4067,
     "possessions": 67.8
    },
    "line": {
@@ -6288,7 +1424,7 @@
     "line_spread": {
      "gap": 1.0,
      "margin": -3.0,
-     "home_win_prob": 0.3827,
+     "home_win_prob": 0.3829,
      "take": "NJIT +4",
      "hist": {
       "pct": 0.524,
@@ -6328,8 +1464,8 @@
    "home_record": "6-3",
    "away_record": "3-7",
    "model": {
-    "margin": 37.5,
-    "fair_margin": 35.4,
+    "margin": 37.4,
+    "fair_margin": 35.2,
     "total": 142.5,
     "home_points": 90.0,
     "away_points": 52.5,
@@ -6352,10 +1488,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.1,
+     "gap": -1.3,
      "take": "Alabama St +36.5",
      "cover": 0.502,
-     "model_cover": 0.544
+     "model_cover": 0.55
     },
     "total": {
      "gap": -1.0,
@@ -6411,7 +1547,7 @@
     "total": 159.3,
     "home_points": 80.5,
     "away_points": 78.8,
-    "home_win_prob": 0.5639,
+    "home_win_prob": 0.5646,
     "possessions": 74.8
    },
    "line": {
@@ -6442,9 +1578,9 @@
      "model_cover": 0.58
     },
     "line_spread": {
-     "gap": 0.1,
-     "margin": 0.1,
-     "home_win_prob": 0.5059,
+     "gap": 0.2,
+     "margin": 0.2,
+     "home_win_prob": 0.5061,
      "take": "E Kentucky PK",
      "hist": {
       "pct": 0.507,
@@ -6486,10 +1622,10 @@
    "model": {
     "margin": 3.5,
     "fair_margin": 3.9,
-    "total": 149.5,
+    "total": 149.4,
     "home_points": 76.5,
     "away_points": 73.0,
-    "home_win_prob": 0.6318,
+    "home_win_prob": 0.6324,
     "possessions": 67.5
    },
    "line": {
@@ -6511,18 +1647,18 @@
      "gap": 0.4,
      "take": "Vermont -3.5",
      "cover": 0.501,
-     "model_cover": 0.517
+     "model_cover": 0.518
     },
     "total": {
-     "gap": -0.0,
+     "gap": -0.1,
      "take": "Under 149.5",
      "cover": 0.5,
-     "model_cover": 0.501
+     "model_cover": 0.502
     },
     "line_spread": {
      "gap": 1.3,
      "margin": 4.8,
-     "home_win_prob": 0.6839,
+     "home_win_prob": 0.684,
      "take": "Vermont -3.5",
      "hist": {
       "pct": 0.524,
@@ -6562,12 +1698,12 @@
    "home_record": "6-5",
    "away_record": "3-8",
    "model": {
-    "margin": 8.8,
-    "fair_margin": 7.5,
+    "margin": 8.9,
+    "fair_margin": 7.7,
     "total": 165.7,
     "home_points": 87.3,
     "away_points": 78.4,
-    "home_win_prob": 0.7967,
+    "home_win_prob": 0.799,
     "possessions": 77.8
    },
    "line": {
@@ -6586,21 +1722,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 3.5,
+     "gap": 3.7,
      "take": "Portland -4",
      "cover": 0.506,
-     "model_cover": 0.638
+     "model_cover": 0.645
     },
     "total": {
      "gap": 10.2,
      "take": "Over 155.5",
-     "cover": 0.532,
+     "cover": 0.533,
      "model_cover": 0.762
     },
     "line_spread": {
      "gap": 0.0,
      "margin": 4.0,
-     "home_win_prob": 0.6552,
+     "home_win_prob": 0.6558,
      "take": "Portland -4",
      "hist": {
       "pct": 0.507,
@@ -6640,12 +1776,12 @@
    "home_record": "7-3",
    "away_record": "12-1",
    "model": {
-    "margin": -2.6,
-    "fair_margin": -3.9,
-    "total": 136.9,
+    "margin": -2.7,
+    "fair_margin": -4.0,
+    "total": 137.0,
     "home_points": 67.2,
     "away_points": 69.8,
-    "home_win_prob": 0.4006,
+    "home_win_prob": 0.3975,
     "possessions": 66.9
    },
    "line": {
@@ -6667,18 +1803,18 @@
      "gap": -0.7,
      "take": "Texas St -3.25",
      "cover": 0.501,
-     "model_cover": 0.527
+     "model_cover": 0.528
     },
     "total": {
      "gap": 3.7,
      "take": "Over 133.25",
      "cover": 0.512,
-     "model_cover": 0.603
+     "model_cover": 0.605
     },
     "line_spread": {
-     "gap": 0.8,
+     "gap": 0.7,
      "margin": -2.5,
-     "home_win_prob": 0.4015,
+     "home_win_prob": 0.4009,
      "take": "North Texas +3.25",
      "hist": {
       "pct": 0.507,
@@ -6718,12 +1854,12 @@
    "home_record": "7-3",
    "away_record": "6-4",
    "model": {
-    "margin": 21.6,
-    "fair_margin": 24.8,
+    "margin": 21.5,
+    "fair_margin": 24.6,
     "total": 154.3,
     "home_points": 87.9,
     "away_points": 66.4,
-    "home_win_prob": 0.9656,
+    "home_win_prob": 0.9651,
     "possessions": 71.5
    },
    "line": {
@@ -6742,10 +1878,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.1,
+     "gap": 0.9,
      "take": "Arkansas -23.75",
-     "cover": 0.502,
-     "model_cover": 0.543
+     "cover": 0.501,
+     "model_cover": 0.535
     },
     "total": {
      "gap": -2.2,
@@ -6754,7 +1890,7 @@
      "model_cover": 0.563
     },
     "line_spread": {
-     "gap": -0.0,
+     "gap": -0.1,
      "margin": 23.7,
      "home_win_prob": 0.9783,
      "take": "UT Arlington +23.75",
@@ -6796,12 +1932,12 @@
    "home_record": "6-5",
    "away_record": "4-10",
    "model": {
-    "margin": 15.3,
-    "fair_margin": 13.0,
+    "margin": 15.2,
+    "fair_margin": 12.9,
     "total": 149.4,
     "home_points": 82.3,
-    "away_points": 67.0,
-    "home_win_prob": 0.9139,
+    "away_points": 67.1,
+    "home_win_prob": 0.9132,
     "possessions": 67.0
    },
    "line": {
@@ -6820,21 +1956,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.0,
+     "gap": 0.9,
      "take": "Illinois St -12",
      "cover": 0.502,
-     "model_cover": 0.539
+     "model_cover": 0.537
     },
     "total": {
      "gap": 1.9,
      "take": "Over 147.5",
      "cover": 0.506,
-     "model_cover": 0.553
+     "model_cover": 0.555
     },
     "line_spread": {
-     "gap": 1.0,
-     "margin": 13.0,
-     "home_win_prob": 0.8896,
+     "gap": 0.9,
+     "margin": 12.9,
+     "home_win_prob": 0.8895,
      "take": "Illinois St -12",
      "hist": {
       "pct": 0.507,
@@ -6879,7 +2015,7 @@
     "total": 133.9,
     "home_points": 65.1,
     "away_points": 68.8,
-    "home_win_prob": 0.3613,
+    "home_win_prob": 0.3615,
     "possessions": 65.2
    },
    "line": {
@@ -6912,7 +2048,7 @@
     "line_spread": {
      "gap": 0.2,
      "margin": -1.3,
-     "home_win_prob": 0.4486,
+     "home_win_prob": 0.4487,
      "take": "Loyola MD +1.5",
      "hist": {
       "pct": 0.507,
@@ -6952,12 +2088,12 @@
    "home_record": "2-6",
    "away_record": "8-4",
    "model": {
-    "margin": -0.8,
-    "fair_margin": -2.3,
-    "total": 156.6,
+    "margin": -0.9,
+    "fair_margin": -2.4,
+    "total": 156.7,
     "home_points": 77.9,
-    "away_points": 78.7,
-    "home_win_prob": 0.4675,
+    "away_points": 78.8,
+    "home_win_prob": 0.4645,
     "possessions": 73.9
    },
    "line": {
@@ -6976,21 +2112,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 2.2,
+     "gap": 2.1,
      "take": "Sacramento St +4.5",
      "cover": 0.504,
      "model_cover": 0.585
     },
     "total": {
-     "gap": 3.1,
+     "gap": 3.2,
      "take": "Over 153.5",
      "cover": 0.51,
-     "model_cover": 0.589
+     "model_cover": 0.591
     },
     "line_spread": {
      "gap": 0.6,
      "margin": -3.9,
-     "home_win_prob": 0.3497,
+     "home_win_prob": 0.3492,
      "take": "Sacramento St +4.5",
      "hist": {
       "pct": 0.507,
@@ -7035,7 +2171,7 @@
     "total": 142.3,
     "home_points": 75.9,
     "away_points": 66.4,
-    "home_win_prob": 0.8133,
+    "home_win_prob": 0.8136,
     "possessions": 69.5
    },
    "line": {
@@ -7057,7 +2193,7 @@
      "gap": 2.3,
      "take": "Fairfield -6.5",
      "cover": 0.504,
-     "model_cover": 0.592
+     "model_cover": 0.593
     },
     "total": {
      "gap": 1.3,
@@ -7068,7 +2204,7 @@
     "line_spread": {
      "gap": 0.5,
      "margin": 7.0,
-     "home_win_prob": 0.7545,
+     "home_win_prob": 0.7547,
      "take": "Fairfield -6.5",
      "hist": {
       "pct": 0.507,
@@ -7109,7 +2245,7 @@
    "away_record": "3-10",
    "model": {
     "margin": 29.5,
-    "fair_margin": 30.1,
+    "fair_margin": 30.2,
     "total": 136.7,
     "home_points": 83.1,
     "away_points": 53.6,
@@ -7132,16 +2268,16 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -2.9,
+     "gap": -2.8,
      "take": "W Illinois +33",
      "cover": 0.505,
-     "model_cover": 0.612
+     "model_cover": 0.611
     },
     "total": {
      "gap": 4.2,
      "take": "Over 132.5",
      "cover": 0.513,
-     "model_cover": 0.617
+     "model_cover": 0.616
     },
     "line_spread": {
      "gap": 0.2,
@@ -7213,7 +2349,7 @@
      "gap": -4.1,
      "take": "NC Central +41.5",
      "cover": 0.507,
-     "model_cover": 0.659
+     "model_cover": 0.658
     },
     "total": {
      "gap": 3.5,
@@ -7264,12 +2400,12 @@
    "home_record": "7-2",
    "away_record": "6-6",
    "model": {
-    "margin": 1.9,
-    "fair_margin": 4.6,
+    "margin": 1.8,
+    "fair_margin": 4.4,
     "total": 145.8,
-    "home_points": 73.9,
+    "home_points": 73.8,
     "away_points": 72.0,
-    "home_win_prob": 0.5738,
+    "home_win_prob": 0.5702,
     "possessions": 69.1
    },
    "line": {
@@ -7288,21 +2424,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 2.1,
+     "gap": 1.9,
      "take": "McNeese -2.5",
-     "cover": 0.504,
-     "model_cover": 0.583
+     "cover": 0.503,
+     "model_cover": 0.577
     },
     "total": {
      "gap": 1.3,
      "take": "Over 144.5",
      "cover": 0.504,
-     "model_cover": 0.538
+     "model_cover": 0.537
     },
     "line_spread": {
      "gap": -0.2,
      "margin": 2.3,
-     "home_win_prob": 0.5902,
+     "home_win_prob": 0.5895,
      "take": "LMU +2.5",
      "hist": {
       "pct": 0.507,
@@ -7347,7 +2483,7 @@
     "total": 147.5,
     "home_points": 69.5,
     "away_points": 78.0,
-    "home_win_prob": 0.2104,
+    "home_win_prob": 0.2105,
     "possessions": 68.1
    },
    "line": {
@@ -7374,7 +2510,7 @@
     "total": {
      "gap": 2.0,
      "take": "Over 145.5",
-     "cover": 0.506,
+     "cover": 0.507,
      "model_cover": 0.558
     },
     "line_spread": {
@@ -7400,30 +2536,734 @@
     }
    },
    "flags": []
+  },
+  {
+   "game_id": "401922235",
+   "date_pt": "2026-12-14",
+   "ts": 1797264000,
+   "when": "8:00 AM PT",
+   "tv": "ESPN+",
+   "venue": "William H. Pitt Center",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 11:00 AM EST",
+   "home": "Sacred Heart",
+   "away": "Queens",
+   "home_full": "Sacred Heart Pioneers",
+   "away_full": "Queens University Royals",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "4-6",
+   "away_record": "5-7",
+   "model": {
+    "margin": -2.2,
+    "fair_margin": -3.1,
+    "total": 167.5,
+    "home_points": 82.6,
+    "away_points": 84.9,
+    "home_win_prob": 0.4141,
+    "possessions": 73.2
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 5.0,
+    "away": 5.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401927869",
+   "date_pt": "2026-12-14",
+   "ts": 1797267600,
+   "when": "9:00 AM PT",
+   "tv": "ESPN+",
+   "venue": "Rolle Activity Center",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 12:00 PM EST",
+   "home": "N Arizona",
+   "away": "Justice",
+   "home_full": "Northern Arizona Lumberjacks",
+   "away_full": "Justice Lions",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "4-6",
+   "away_record": null,
+   "model": {
+    "margin": 33.7,
+    "fair_margin": 33.2,
+    "total": 151.9,
+    "home_points": 92.8,
+    "away_points": 59.1,
+    "home_win_prob": 0.9946,
+    "possessions": 71.4
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401919833",
+   "date_pt": "2026-12-14",
+   "ts": 1797267600,
+   "when": "9:00 AM PT",
+   "tv": "NEC Front Row",
+   "venue": "Mercyhurst Athletic Center",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 12:00 PM EST",
+   "home": "Mercyhurst",
+   "away": "Mt Aloysius",
+   "home_full": "Mercyhurst Lakers",
+   "away_full": "Mount Aloysius Mounties",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "6-7",
+   "away_record": null,
+   "model": {
+    "margin": 34.4,
+    "fair_margin": 34.2,
+    "total": 151.9,
+    "home_points": 93.1,
+    "away_points": 58.8,
+    "home_win_prob": 0.9951,
+    "possessions": 74.9
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401926860",
+   "date_pt": "2026-12-14",
+   "ts": 1797292800,
+   "when": "4:00 PM PT",
+   "tv": "",
+   "venue": "Burr Gymnasium",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 7:00 PM EST",
+   "home": "Howard",
+   "away": "Towson",
+   "home_full": "Howard Bison",
+   "away_full": "Towson Tigers",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "6-5",
+   "away_record": "6-4",
+   "model": {
+    "margin": 0.7,
+    "fair_margin": 1.2,
+    "total": 140.5,
+    "home_points": 70.6,
+    "away_points": 69.9,
+    "home_win_prob": 0.5246,
+    "possessions": 69.1
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401926737",
+   "date_pt": "2026-12-14",
+   "ts": 1797292800,
+   "when": "4:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "Kathleen and Tom Elam Center",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 7:00 PM EST",
+   "home": "UT Martin",
+   "away": "N'Western St",
+   "home_full": "UT Martin Skyhawks",
+   "away_full": "Northwestern State Demons",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "8-4",
+   "away_record": "4-6",
+   "model": {
+    "margin": 8.0,
+    "fair_margin": 9.6,
+    "total": 140.8,
+    "home_points": 74.4,
+    "away_points": 66.4,
+    "home_win_prob": 0.775,
+    "possessions": 67.8
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 5.0,
+    "away": 6.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401921750",
+   "date_pt": "2026-12-14",
+   "ts": 1797292800,
+   "when": "4:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "Fifth Third Arena (OH)",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 7:00 PM EST",
+   "home": "Cincinnati",
+   "away": "Stetson",
+   "home_full": "Cincinnati Bearcats",
+   "away_full": "Stetson Hatters",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "9-1",
+   "away_record": "3-7",
+   "model": {
+    "margin": 29.2,
+    "fair_margin": 26.8,
+    "total": 144.4,
+    "home_points": 86.8,
+    "away_points": 57.6,
+    "home_win_prob": 0.9893,
+    "possessions": 67.7
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401920764",
+   "date_pt": "2026-12-14",
+   "ts": 1797294600,
+   "when": "4:30 PM PT",
+   "tv": "ESPN+",
+   "venue": "Curb Event Center Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 7:30 PM EST",
+   "home": "Belmont",
+   "away": "Charleston",
+   "home_full": "Belmont Bruins",
+   "away_full": "Charleston Cougars",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "7-4",
+   "away_record": "7-4",
+   "model": {
+    "margin": -0.0,
+    "fair_margin": 0.6,
+    "total": 152.8,
+    "home_points": 76.4,
+    "away_points": 76.4,
+    "home_win_prob": 0.4972,
+    "possessions": 71.1
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 6.0,
+    "away": 5.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401919036",
+   "date_pt": "2026-12-14",
+   "ts": 1797294600,
+   "when": "4:30 PM PT",
+   "tv": "ESPN+",
+   "venue": "Charles Koch Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 7:30 PM EST",
+   "home": "Wichita St",
+   "away": "Cameron",
+   "home_full": "Wichita State Shockers",
+   "away_full": "Cameron Aggies",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "9-2",
+   "away_record": null,
+   "model": {
+    "margin": 57.9,
+    "fair_margin": 56.3,
+    "total": 157.5,
+    "home_points": 107.7,
+    "away_points": 49.8,
+    "home_win_prob": 0.9999,
+    "possessions": 75.8
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 3.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401929443",
+   "date_pt": "2026-12-14",
+   "ts": 1797296400,
+   "when": "5:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "Reed Green Coliseum",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 8:00 PM EST",
+   "home": "Southern Miss",
+   "away": "Tuskegee",
+   "home_full": "Southern Miss Golden Eagles",
+   "away_full": "Tuskegee Golden Tigers",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "5-7",
+   "away_record": null,
+   "model": {
+    "margin": 42.3,
+    "fair_margin": 42.4,
+    "total": 165.7,
+    "home_points": 104.0,
+    "away_points": 61.7,
+    "home_win_prob": 0.9986,
+    "possessions": 80.2
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401929435",
+   "date_pt": "2026-12-14",
+   "ts": 1797296400,
+   "when": "5:00 PM PT",
+   "tv": "Summit League Network, Midco Sports Plus",
+   "venue": "First Bank & Trust Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 8:00 PM EST",
+   "home": "S Dakota St",
+   "away": "Buena Vista",
+   "home_full": "South Dakota State Jackrabbits",
+   "away_full": "Buena Vista Beavers",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "8-4",
+   "away_record": null,
+   "model": {
+    "margin": 41.1,
+    "fair_margin": 42.7,
+    "total": 157.5,
+    "home_points": 99.3,
+    "away_points": 58.2,
+    "home_win_prob": 0.9983,
+    "possessions": 74.1
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 2.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401924924",
+   "date_pt": "2026-12-14",
+   "ts": 1797298200,
+   "when": "5:30 PM PT",
+   "tv": "MW+",
+   "venue": "Arena-Auditorium",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 8:30 PM EST",
+   "home": "Wyoming",
+   "away": "Winthrop",
+   "home_full": "Wyoming Cowboys",
+   "away_full": "Winthrop Eagles",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "8-3",
+   "away_record": "3-9",
+   "model": {
+    "margin": 18.4,
+    "fair_margin": 19.5,
+    "total": 161.6,
+    "home_points": 90.0,
+    "away_points": 71.6,
+    "home_win_prob": 0.9452,
+    "possessions": 72.4
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 3.0,
+    "away": 2.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401925945",
+   "date_pt": "2026-12-14",
+   "ts": 1797300000,
+   "when": "6:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "Burns Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 9:00 PM EST",
+   "home": "Utah Tech",
+   "away": "Denver",
+   "home_full": "Utah Tech Trailblazers",
+   "away_full": "Denver Pioneers",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "5-6",
+   "away_record": "4-8",
+   "model": {
+    "margin": 2.4,
+    "fair_margin": 1.1,
+    "total": 150.1,
+    "home_points": 76.2,
+    "away_points": 73.8,
+    "home_win_prob": 0.5906,
+    "possessions": 68.2
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 4.0,
+    "away": 3.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401917573",
+   "date_pt": "2026-12-14",
+   "ts": 1797300000,
+   "when": "6:00 PM PT",
+   "tv": "",
+   "venue": "Lee's Family Forum",
+   "neutral": true,
+   "state": "pre",
+   "status": "12/14 - 9:00 PM EST",
+   "home": "McNeese",
+   "away": "Santa Clara",
+   "home_full": "McNeese Cowboys",
+   "away_full": "Santa Clara Broncos",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "7-2",
+   "away_record": "8-4",
+   "model": {
+    "margin": -6.8,
+    "fair_margin": -2.9,
+    "total": 156.1,
+    "home_points": 74.6,
+    "away_points": 81.5,
+    "home_win_prob": 0.2573,
+    "possessions": 72.0
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 1.0,
+    "away": 2.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401911527",
+   "date_pt": "2026-12-14",
+   "ts": 1797300000,
+   "when": "6:00 PM PT",
+   "tv": "MW+",
+   "venue": "University Credit Union Center",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 9:00 PM EST",
+   "home": "UC Davis",
+   "away": "CA Baptist",
+   "home_full": "UC Davis Aggies",
+   "away_full": "California Baptist Lancers",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "6-4",
+   "away_record": "5-5",
+   "model": {
+    "margin": 2.3,
+    "fair_margin": 3.5,
+    "total": 140.2,
+    "home_points": 71.3,
+    "away_points": 68.9,
+    "home_win_prob": 0.5883,
+    "possessions": 68.0
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 5.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401921737",
+   "date_pt": "2026-12-14",
+   "ts": 1797303600,
+   "when": "7:00 PM PT",
+   "tv": "CBSSN",
+   "venue": "Gill Coliseum",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 10:00 PM EST",
+   "home": "Oregon St",
+   "away": "Arizona St",
+   "home_full": "Oregon State Beavers",
+   "away_full": "Arizona State Sun Devils",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "11-0",
+   "away_record": "8-2",
+   "model": {
+    "margin": -0.3,
+    "fair_margin": -0.4,
+    "total": 155.8,
+    "home_points": 77.8,
+    "away_points": 78.1,
+    "home_win_prob": 0.4869,
+    "possessions": 71.1
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 3.0,
+    "away": 6.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401921730",
+   "date_pt": "2026-12-14",
+   "ts": 1797303600,
+   "when": "7:00 PM PT",
+   "tv": "ACCNX",
+   "venue": "Maples Pavilion",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/14 - 10:00 PM EST",
+   "home": "Stanford",
+   "away": "N Colorado",
+   "home_full": "Stanford Cardinal",
+   "away_full": "Northern Colorado Bears",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "7-4",
+   "away_record": "6-5",
+   "model": {
+    "margin": 18.6,
+    "fair_margin": 21.1,
+    "total": 143.0,
+    "home_points": 80.8,
+    "away_points": 62.2,
+    "home_win_prob": 0.947,
+    "possessions": 68.6
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-12T21:59:04.570285-08:00",
+  "generated_at": "2026-12-13T00:13:41.562753-08:00",
   "season": 2027,
   "walk_forward": {
-   "games": 44984,
+   "games": 44986,
    "seasons": "2019-2027",
    "margin_mae": 8.974,
    "total_mae": 13.219,
    "winners": 0.7245
   },
   "vs_line": {
-   "games": 2204,
-   "games_with_line": 826,
+   "games": 2206,
+   "games_with_line": 828,
    "spread": [
     {
      "lo": 0,
      "hi": 1.5,
      "gap": "0-1.5 pts",
      "won": 156,
-     "lost": 163,
-     "n": 319,
-     "pct": 0.489
+     "lost": 164,
+     "n": 320,
+     "pct": 0.487
     },
     {
      "lo": 1.5,
@@ -7439,9 +3279,9 @@
      "hi": 5,
      "gap": "3-5 pts",
      "won": 92,
-     "lost": 87,
-     "n": 179,
-     "pct": 0.514
+     "lost": 88,
+     "n": 180,
+     "pct": 0.511
     },
     {
      "lo": 5,
@@ -7463,14 +3303,14 @@
     }
    ],
    "spread_cal": {
-    "b": -0.0337,
-    "n": 813
+    "b": -0.0386,
+    "n": 815
    },
    "spread_mae": {
-    "model": 9.229,
-    "line": 8.755
+    "model": 9.248,
+    "line": 8.769
    },
-   "games_with_total": 826,
+   "games_with_total": 828,
    "total": [
     {
      "lo": 0,
@@ -7485,9 +3325,9 @@
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 124,
-     "lost": 122,
-     "n": 246,
+     "won": 125,
+     "lost": 123,
+     "n": 248,
      "pct": 0.504
     },
     {
@@ -7519,17 +3359,17 @@
     }
    ],
    "total_cal": {
-    "b": 0.0634,
-    "n": 819
+    "b": 0.0643,
+    "n": 821
    },
    "total_mae": {
-    "model": 13.461,
-    "line": 12.932
+    "model": 13.45,
+    "line": 12.924
    }
   },
   "vs_line_fair": {
-   "games": 2204,
-   "games_with_line": 826,
+   "games": 2206,
+   "games_with_line": 828,
    "spread": [
     {
      "lo": 0,
@@ -7544,19 +3384,19 @@
      "lo": 1.5,
      "hi": 3,
      "gap": "1.5-3 pts",
-     "won": 110,
+     "won": 111,
      "lost": 117,
-     "n": 227,
-     "pct": 0.485
+     "n": 228,
+     "pct": 0.487
     },
     {
      "lo": 3,
      "hi": 5,
      "gap": "3-5 pts",
      "won": 90,
-     "lost": 85,
-     "n": 175,
-     "pct": 0.514
+     "lost": 86,
+     "n": 176,
+     "pct": 0.511
     },
     {
      "lo": 5,
@@ -7578,14 +3418,14 @@
     }
    ],
    "spread_cal": {
-    "b": 0.0349,
-    "n": 813
+    "b": 0.0332,
+    "n": 815
    },
    "spread_mae": {
-    "model": 9.096,
-    "line": 8.755
+    "model": 9.11,
+    "line": 8.769
    },
-   "games_with_total": 826,
+   "games_with_total": 828,
    "total": [
     {
      "lo": 0,
@@ -7600,9 +3440,9 @@
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 124,
-     "lost": 122,
-     "n": 246,
+     "won": 125,
+     "lost": 123,
+     "n": 248,
      "pct": 0.504
     },
     {
@@ -7634,12 +3474,12 @@
     }
    ],
    "total_cal": {
-    "b": 0.0634,
-    "n": 819
+    "b": 0.0643,
+    "n": 821
    },
    "total_mae": {
-    "model": 13.461,
-    "line": 12.932
+    "model": 13.45,
+    "line": 12.924
    }
   },
   "flags": {
@@ -7649,10 +3489,10 @@
      "hi": 1.5,
      "gap": "0-1.5 pts",
      "won": 156,
-     "lost": 163,
-     "n": 319,
-     "pct": 0.489,
-     "lower": 0.433,
+     "lost": 164,
+     "n": 320,
+     "pct": 0.487,
+     "lower": 0.435,
      "flag": null,
      "hit": null
     },
@@ -7673,10 +3513,10 @@
      "hi": 5,
      "gap": "3-5 pts",
      "won": 92,
-     "lost": 87,
-     "n": 179,
-     "pct": 0.514,
-     "lower": 0.411,
+     "lost": 88,
+     "n": 180,
+     "pct": 0.511,
+     "lower": 0.408,
      "flag": null,
      "hit": null
     },
@@ -7722,9 +3562,9 @@
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 124,
-     "lost": 122,
-     "n": 246,
+     "won": 125,
+     "lost": 123,
+     "n": 248,
      "pct": 0.504,
      "lower": 0.416,
      "flag": null,
@@ -7770,16 +3610,16 @@
   },
   "leans": {
    "spread": {
-    "won": 364,
-    "lost": 349,
-    "units": -19.9,
-    "fade_units": -51.4
+    "won": 365,
+    "lost": 350,
+    "units": -20.0,
+    "fade_units": -51.5
    },
    "total": {
-    "won": 360,
-    "lost": 363,
-    "units": -39.3,
-    "fade_units": -33.0
+    "won": 361,
+    "lost": 364,
+    "units": -39.4,
+    "fade_units": -33.1
    }
   },
   "line_model": {
@@ -7891,26 +3731,26 @@
     }
    },
    "season": {
-    "games": 1802,
-    "games_with_line": 941,
+    "games": 1804,
+    "games_with_line": 943,
     "spread": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 355,
-      "lost": 342,
-      "n": 697,
-      "pct": 0.509
+      "won": 354,
+      "lost": 344,
+      "n": 698,
+      "pct": 0.507
      },
      {
       "lo": 1,
       "hi": 1.5,
       "gap": "1-1.5 pts",
-      "won": 88,
+      "won": 89,
       "lost": 74,
-      "n": 162,
-      "pct": 0.543
+      "n": 163,
+      "pct": 0.546
      },
      {
       "lo": 1.5,
@@ -7941,41 +3781,41 @@
      }
     ],
     "spread_cal": {
-     "b": 0.2309,
-     "n": 937
+     "b": 0.2412,
+     "n": 939
     },
     "spread_mae": {
-     "model": 9.08,
-     "line": 9.065
+     "model": 9.09,
+     "line": 9.076
     },
-    "games_with_total": 942,
+    "games_with_total": 944,
     "total": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
       "won": 246,
-      "lost": 231,
-      "n": 477,
-      "pct": 0.516
+      "lost": 232,
+      "n": 478,
+      "pct": 0.515
      },
      {
       "lo": 1,
       "hi": 2,
       "gap": "1-2 pts",
-      "won": 139,
-      "lost": 163,
-      "n": 302,
-      "pct": 0.46
+      "won": 140,
+      "lost": 164,
+      "n": 304,
+      "pct": 0.461
      },
      {
       "lo": 2,
       "hi": 3,
       "gap": "2-3 pts",
       "won": 59,
-      "lost": 64,
-      "n": 123,
-      "pct": 0.48
+      "lost": 63,
+      "n": 122,
+      "pct": 0.484
      },
      {
       "lo": 3,
@@ -7988,34 +3828,34 @@
      }
     ],
     "total_cal": {
-     "b": -0.2221,
-     "n": 938
+     "b": -0.2182,
+     "n": 940
     },
     "total_mae": {
-     "model": 13.055,
-     "line": 12.953
+     "model": 13.047,
+     "line": 12.946
     }
    },
    "all": {
-    "games": 39396,
-    "games_with_line": 32268,
+    "games": 39398,
+    "games_with_line": 32270,
     "spread": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 12262,
-      "lost": 11902,
-      "n": 24164,
+      "won": 12261,
+      "lost": 11904,
+      "n": 24165,
       "pct": 0.507
      },
      {
       "lo": 1,
       "hi": 1.5,
       "gap": "1-1.5 pts",
-      "won": 2530,
+      "won": 2531,
       "lost": 2291,
-      "n": 4821,
+      "n": 4822,
       "pct": 0.525
      },
      {
@@ -8047,31 +3887,31 @@
      }
     ],
     "spread_cal": {
-     "b": 0.4137,
-     "n": 31950
+     "b": 0.414,
+     "n": 31952
     },
     "spread_mae": {
-     "model": 8.722,
+     "model": 8.723,
      "line": 8.726
     },
-    "games_with_total": 32271,
+    "games_with_total": 32273,
     "total": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
       "won": 8707,
-      "lost": 8486,
-      "n": 17193,
+      "lost": 8487,
+      "n": 17194,
       "pct": 0.506
      },
      {
       "lo": 1,
       "hi": 2,
       "gap": "1-2 pts",
-      "won": 5162,
-      "lost": 4852,
-      "n": 10014,
+      "won": 5163,
+      "lost": 4853,
+      "n": 10016,
       "pct": 0.515
      },
      {
@@ -8079,8 +3919,8 @@
       "hi": 3,
       "gap": "2-3 pts",
       "won": 2023,
-      "lost": 1703,
-      "n": 3726,
+      "lost": 1702,
+      "n": 3725,
       "pct": 0.543
      },
      {
@@ -8094,12 +3934,12 @@
      }
     ],
     "total_cal": {
-     "b": 0.2851,
-     "n": 32103
+     "b": 0.2852,
+     "n": 32105
     },
     "total_mae": {
      "model": 12.887,
-     "line": 12.898
+     "line": 12.897
     }
    },
    "by_season": {
@@ -8138,9 +3978,9 @@
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 12262,
-      "lost": 11902,
-      "n": 24164,
+      "won": 12261,
+      "lost": 11904,
+      "n": 24165,
       "pct": 0.507,
       "lower": 0.499,
       "flag": null,
@@ -8150,9 +3990,9 @@
       "lo": 1,
       "hi": 1.5,
       "gap": "1-1.5 pts",
-      "won": 2530,
+      "won": 2531,
       "lost": 2291,
-      "n": 4821,
+      "n": 4822,
       "pct": 0.525,
       "lower": 0.506,
       "flag": null,
