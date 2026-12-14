@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:59:08.794321-08:00",
+ "generated_at": "2026-12-14T09:16:32.745687-08:00",
  "games": [
   {
    "game_id": "401922235",
@@ -9,8 +9,8 @@
    "tv": "ESPN+",
    "venue": "William H. Pitt Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/14 - 11:00 AM EST",
+   "state": "in",
+   "status": "15:33 - 2nd",
    "home": "Sacred Heart",
    "away": "Queens",
    "home_full": "Sacred Heart Pioneers",
@@ -87,8 +87,8 @@
    "tv": "ESPN+",
    "venue": "Rolle Activity Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/14 - 12:00 PM EST",
+   "state": "in",
+   "status": "12:28 - 1st",
    "home": "N Arizona",
    "away": "Justice",
    "home_full": "Northern Arizona Lumberjacks",
@@ -131,8 +131,8 @@
    "tv": "NEC Front Row",
    "venue": "Mercyhurst Athletic Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/14 - 12:00 PM EST",
+   "state": "in",
+   "status": "14:06 - 1st",
    "home": "Mercyhurst",
    "away": "Mt Aloysius",
    "home_full": "Mercyhurst Lakers",
@@ -224,7 +224,7 @@
     "line_spread": {
      "gap": -0.5,
      "margin": -2.0,
-     "home_win_prob": 0.4215,
+     "home_win_prob": 0.4214,
      "take": "Towson -1.5",
      "hist": {
       "pct": 0.507,
@@ -746,7 +746,7 @@
     "line_spread": {
      "gap": 0.1,
      "margin": 2.6,
-     "home_win_prob": 0.6012,
+     "home_win_prob": 0.6011,
      "take": "Utah Tech -2.5",
      "hist": {
       "pct": 0.507,
@@ -873,7 +873,7 @@
     "possessions": 68.0
    },
    "line": {
-    "margin": 3.5,
+    "margin": 2.5,
     "total": 142.5,
     "source": "Draft Kings",
     "first_margin": null,
@@ -888,10 +888,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.1,
-     "take": "CA Baptist +3.5",
-     "cover": 0.5,
-     "model_cover": 0.504
+     "gap": 0.9,
+     "take": "UC Davis -2.5",
+     "cover": 0.501,
+     "model_cover": 0.536
     },
     "total": {
      "gap": -2.4,
@@ -900,10 +900,10 @@
      "model_cover": 0.567
     },
     "line_spread": {
-     "gap": -0.8,
-     "margin": 2.7,
-     "home_win_prob": 0.6051,
-     "take": "CA Baptist +3.5",
+     "gap": -0.6,
+     "margin": 1.9,
+     "home_win_prob": 0.5735,
+     "take": "CA Baptist +2.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -3061,7 +3061,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-14T02:59:08.794321-08:00",
+  "generated_at": "2026-12-14T09:16:32.745687-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45014,
