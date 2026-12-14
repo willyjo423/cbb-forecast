@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:47:38.027231-08:00",
+ "generated_at": "2026-12-14T02:59:08.794321-08:00",
  "games": [
   {
    "game_id": "401922235",
@@ -875,7 +875,7 @@
    "line": {
     "margin": 3.5,
     "total": 142.5,
-    "source": "DraftKings",
+    "source": "Draft Kings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -1031,7 +1031,7 @@
    "line": {
     "margin": 21.5,
     "total": 140.5,
-    "source": "DraftKings",
+    "source": "Draft Kings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -3061,7 +3061,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-14T00:47:38.027231-08:00",
+  "generated_at": "2026-12-14T02:59:08.794321-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45014,
