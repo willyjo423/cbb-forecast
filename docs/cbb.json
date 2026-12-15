@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:03:05.316477-08:00",
+ "generated_at": "2026-12-15T06:51:00.573930-08:00",
  "games": [
   {
    "game_id": "401919854",
@@ -1907,9 +1907,9 @@
     "possessions": 68.3
    },
    "line": {
-    "margin": 3.5,
-    "total": 150.5,
-    "source": "DraftKings",
+    "margin": 4.5,
+    "total": 151.5,
+    "source": "Draft Kings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -1922,22 +1922,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.0,
-     "take": "Milwaukee +3.5",
-     "cover": 0.501,
-     "model_cover": 0.541
+     "gap": -2.0,
+     "take": "Milwaukee +4.5",
+     "cover": 0.502,
+     "model_cover": 0.581
     },
     "total": {
-     "gap": -0.1,
-     "take": "Under 150.5",
-     "cover": 0.5,
-     "model_cover": 0.503
+     "gap": -1.1,
+     "take": "Under 151.5",
+     "cover": 0.504,
+     "model_cover": 0.531
     },
     "line_spread": {
-     "gap": 0.3,
-     "margin": 3.8,
-     "home_win_prob": 0.6481,
-     "take": "Little Rock -3.5",
+     "gap": 0.1,
+     "margin": 4.6,
+     "home_win_prob": 0.6773,
+     "take": "Little Rock -4.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -1945,13 +1945,13 @@
      }
     },
     "line_total": {
-     "gap": -1.0,
-     "total": 149.5,
-     "take": "Under 150.5",
+     "gap": -1.1,
+     "total": 150.4,
+     "take": "Under 151.5",
      "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
      }
     }
    },
@@ -5505,7 +5505,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-15T04:03:05.316477-08:00",
+  "generated_at": "2026-12-15T06:51:00.573930-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45014,
