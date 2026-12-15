@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:51:00.573930-08:00",
+ "generated_at": "2026-12-15T09:02:27.769997-08:00",
  "games": [
   {
    "game_id": "401919854",
@@ -9,8 +9,8 @@
    "tv": "NESN, NEC Front Row",
    "venue": "Merkert Gymnasium",
    "neutral": false,
-   "state": "pre",
-   "status": "12/15 - 11:00 AM EST",
+   "state": "in",
+   "status": "20:00 - 2nd",
    "home": "Stonehill",
    "away": "Regis College",
    "home_full": "Stonehill Skyhawks",
@@ -97,8 +97,8 @@
    "tv": "ESPN+",
    "venue": "Templeton Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/15 - 12:00 PM EST",
+   "state": "in",
+   "status": "19:58 - 1st",
    "home": "Presbyterian",
    "away": "Allen",
    "home_full": "Presbyterian Blue Hose",
@@ -141,8 +141,8 @@
    "tv": "ESPN+",
    "venue": "Pete Hanna Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/15 - 12:00 PM EST",
+   "state": "in",
+   "status": "19:56 - 1st",
    "home": "Samford",
    "away": "Bryan",
    "home_full": "Samford Bulldogs",
@@ -1606,7 +1606,7 @@
    "date_pt": "2026-12-15",
    "ts": 1797381000,
    "when": "4:30 PM PT",
-   "tv": "",
+   "tv": "ESPN+",
    "venue": "United Supermarkets Arena",
    "neutral": false,
    "state": "pre",
@@ -1908,8 +1908,8 @@
    },
    "line": {
     "margin": 4.5,
-    "total": 151.5,
-    "source": "Draft Kings",
+    "total": 152.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -1928,10 +1928,10 @@
      "model_cover": 0.581
     },
     "total": {
-     "gap": -1.1,
-     "take": "Under 151.5",
-     "cover": 0.504,
-     "model_cover": 0.531
+     "gap": -2.1,
+     "take": "Under 152.5",
+     "cover": 0.507,
+     "model_cover": 0.56
     },
     "line_spread": {
      "gap": 0.1,
@@ -1945,9 +1945,9 @@
      }
     },
     "line_total": {
-     "gap": -1.1,
-     "total": 150.4,
-     "take": "Under 151.5",
+     "gap": -1.3,
+     "total": 151.2,
+     "take": "Under 152.5",
      "hist": {
       "pct": 0.517,
       "n": 9712,
@@ -5505,7 +5505,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-15T06:51:00.573930-08:00",
+  "generated_at": "2026-12-15T09:02:27.769997-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45014,
