@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:00:10.768824-08:00",
+ "generated_at": "2026-12-16T02:18:19.735680-08:00",
  "games": [
   {
    "game_id": "401928400",
@@ -746,7 +746,7 @@
     "line_spread": {
      "gap": -1.0,
      "margin": -5.5,
-     "home_win_prob": 0.293,
+     "home_win_prob": 0.2931,
      "take": "Akron -4.5",
      "hist": {
       "pct": 0.507,
@@ -1353,7 +1353,7 @@
    "line": {
     "margin": 17.5,
     "total": 167.5,
-    "source": "Draft Kings",
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -3018,7 +3018,7 @@
     "line_spread": {
      "gap": -0.0,
      "margin": 9.0,
-     "home_win_prob": 0.8089,
+     "home_win_prob": 0.809,
      "take": "UL Monroe +9",
      "hist": {
       "pct": 0.507,
@@ -3623,9 +3623,9 @@
     "possessions": 72.3
    },
    "line": {
-    "margin": 32.5,
+    "margin": 34.5,
     "total": 151.5,
-    "source": "Draft Kings",
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -3638,10 +3638,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.6,
-     "take": "Louisville -32.5",
-     "cover": 0.502,
-     "model_cover": 0.562
+     "gap": -0.4,
+     "take": "Long Island +34.5",
+     "cover": 0.501,
+     "model_cover": 0.518
     },
     "total": {
      "gap": 1.3,
@@ -3650,10 +3650,10 @@
      "model_cover": 0.538
     },
     "line_spread": {
-     "gap": 1.0,
-     "margin": 33.5,
-     "home_win_prob": 0.9948,
-     "take": "Louisville -32.5",
+     "gap": 0.6,
+     "margin": 35.1,
+     "home_win_prob": 0.9959,
+     "take": "Louisville -34.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -4623,7 +4623,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-16T01:00:10.768824-08:00",
+  "generated_at": "2026-12-16T02:18:19.735680-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45060,
