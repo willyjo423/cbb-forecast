@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:21:22.038285-08:00",
+ "generated_at": "2026-12-17T11:46:58.279953-08:00",
  "games": [
   {
    "game_id": "401921179",
@@ -9,8 +9,8 @@
    "tv": "ESPN+",
    "venue": "James T. Morris Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/17 - 2:00 PM EST",
+   "state": "in",
+   "status": "1:43 - 1st",
    "home": "IU Indy",
    "away": "Judson",
    "home_full": "IU Indianapolis Jaguars",
@@ -74,12 +74,12 @@
    },
    "line": {
     "margin": 9.0,
-    "total": 151.5,
+    "total": 153.5,
     "source": "consensus",
     "first_margin": 9.0,
     "first_total": 151.5,
-    "books": 7,
-    "steam": null
+    "books": 9,
+    "steam": "9 books moved up on totals (Over); 9 books moved up on totals (Under)"
    },
    "rest": {
     "home": 5.0,
@@ -94,10 +94,10 @@
      "model_cover": 0.518
     },
     "total": {
-     "gap": 2.0,
-     "take": "Over 151.5",
-     "cover": 0.507,
-     "model_cover": 0.555
+     "gap": -0.0,
+     "take": "Under 153.5",
+     "cover": 0.5,
+     "model_cover": 0.501
     },
     "line_spread": {
      "gap": -0.1,
@@ -111,9 +111,9 @@
      }
     },
     "line_total": {
-     "gap": -0.6,
-     "total": 150.9,
-     "take": "Under 151.5",
+     "gap": -1.0,
+     "total": 152.5,
+     "take": "Under 153.5",
      "hist": {
       "pct": 0.506,
       "n": 16716,
@@ -151,13 +151,13 @@
     "possessions": 69.7
    },
    "line": {
-    "margin": 34.0,
-    "total": 145.0,
+    "margin": 34.5,
+    "total": 143.75,
     "source": "consensus",
     "first_margin": 34.0,
-    "first_total": 145.0,
-    "books": 6,
-    "steam": null
+    "first_total": 144.75,
+    "books": 8,
+    "steam": "5 books moved down on totals (Over); 5 books moved down on totals (Under)"
    },
    "rest": {
     "home": 5.0,
@@ -166,22 +166,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 2.5,
-     "take": "Nebraska -34",
+     "gap": 2.0,
+     "take": "Nebraska -34.5",
      "cover": 0.5,
-     "model_cover": 0.599
+     "model_cover": 0.579
     },
     "total": {
-     "gap": -2.6,
-     "take": "Under 145",
-     "cover": 0.51,
-     "model_cover": 0.574
+     "gap": -1.4,
+     "take": "Under 143.75",
+     "cover": 0.505,
+     "model_cover": 0.539
     },
     "line_spread": {
-     "gap": -0.4,
-     "margin": 33.6,
-     "home_win_prob": 0.9949,
-     "take": "Mount St Marys +34",
+     "gap": -0.5,
+     "margin": 34.0,
+     "home_win_prob": 0.9952,
+     "take": "Mount St Marys +34.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -189,9 +189,9 @@
      }
     },
     "line_total": {
-     "gap": 0.2,
-     "total": 145.2,
-     "take": "Over 145",
+     "gap": 0.4,
+     "total": 144.2,
+     "take": "Over 143.75",
      "hist": {
       "pct": 0.506,
       "n": 16716,
@@ -229,13 +229,13 @@
     "possessions": 78.8
    },
    "line": {
-    "margin": 41.5,
-    "total": 161.75,
+    "margin": 43.5,
+    "total": 163.5,
     "source": "consensus",
     "first_margin": 41.5,
     "first_total": 162.5,
-    "books": 6,
-    "steam": "3 books moved down on totals (Over); 3 books moved down on totals (Under)"
+    "books": 7,
+    "steam": "7 books moved up on totals (Over); 7 books moved up on totals (Under)"
    },
    "rest": {
     "home": 5.0,
@@ -244,32 +244,32 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.6,
-     "take": "Holy Cross +41.5",
-     "cover": 0.5,
-     "model_cover": 0.563
+     "gap": -3.6,
+     "take": "Holy Cross +43.5",
+     "cover": 0.499,
+     "model_cover": 0.639
     },
     "total": {
-     "gap": -1.9,
-     "take": "Under 161.75",
-     "cover": 0.507,
-     "model_cover": 0.555
+     "gap": -3.7,
+     "take": "Under 163.5",
+     "cover": 0.514,
+     "model_cover": 0.604
     },
     "line_spread": {
-     "gap": -0.9,
-     "margin": 40.6,
-     "home_win_prob": 0.998,
-     "take": "Holy Cross +41.5",
+     "gap": -1.3,
+     "margin": 42.2,
+     "home_win_prob": 0.9984,
+     "take": "Holy Cross +43.5",
      "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
      }
     },
     "line_total": {
-     "gap": 1.3,
-     "total": 163.0,
-     "take": "Over 161.75",
+     "gap": 1.0,
+     "total": 164.5,
+     "take": "Over 163.5",
      "hist": {
       "pct": 0.517,
       "n": 9712,
@@ -307,13 +307,13 @@
     "possessions": 67.7
    },
    "line": {
-    "margin": 21.0,
-    "total": 136.5,
+    "margin": 20.5,
+    "total": 135.5,
     "source": "consensus",
-    "first_margin": 21.0,
+    "first_margin": 21.5,
     "first_total": 135.5,
-    "books": 6,
-    "steam": "3 books moved up on totals (Over); 3 books moved up on totals (Under)"
+    "books": 7,
+    "steam": "5 books moved up on totals (Over); 5 books moved up on totals (Under)"
    },
    "rest": {
     "home": 6.0,
@@ -322,32 +322,32 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.8,
-     "take": "Liberty -21",
+     "gap": 2.3,
+     "take": "Liberty -20.5",
      "cover": 0.5,
-     "model_cover": 0.572
+     "model_cover": 0.591
     },
     "total": {
-     "gap": 4.6,
-     "take": "Over 136.5",
-     "cover": 0.517,
-     "model_cover": 0.628
+     "gap": 5.6,
+     "take": "Over 135.5",
+     "cover": 0.521,
+     "model_cover": 0.654
     },
     "line_spread": {
-     "gap": 0.9,
-     "margin": 21.9,
-     "home_win_prob": 0.9715,
-     "take": "Liberty -21",
+     "gap": 1.0,
+     "margin": 21.5,
+     "home_win_prob": 0.9697,
+     "take": "Liberty -20.5",
      "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
      }
     },
     "line_total": {
-     "gap": 1.5,
-     "total": 138.0,
-     "take": "Over 136.5",
+     "gap": 1.7,
+     "total": 137.2,
+     "take": "Over 135.5",
      "hist": {
       "pct": 0.517,
       "n": 9712,
@@ -385,13 +385,13 @@
     "possessions": 67.6
    },
    "line": {
-    "margin": 2.5,
-    "total": 137.0,
+    "margin": 2.0,
+    "total": 136.5,
     "source": "consensus",
     "first_margin": 2.5,
     "first_total": 137.0,
-    "books": 6,
-    "steam": null
+    "books": 7,
+    "steam": "7 books moved down on totals (Over); 7 books moved down on totals (Under)"
    },
    "rest": {
     "home": 5.0,
@@ -400,22 +400,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.6,
-     "take": "Wagner -2.5",
+     "gap": 1.1,
+     "take": "Wagner -2",
      "cover": 0.5,
-     "model_cover": 0.525
+     "model_cover": 0.545
     },
     "total": {
-     "gap": 2.2,
-     "take": "Over 137",
-     "cover": 0.508,
-     "model_cover": 0.563
+     "gap": 2.7,
+     "take": "Over 136.5",
+     "cover": 0.51,
+     "model_cover": 0.577
     },
     "line_spread": {
-     "gap": 0.3,
-     "margin": 2.8,
-     "home_win_prob": 0.6114,
-     "take": "Wagner -2.5",
+     "gap": 0.4,
+     "margin": 2.4,
+     "home_win_prob": 0.5958,
+     "take": "Wagner -2",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -423,9 +423,9 @@
      }
     },
     "line_total": {
-     "gap": 2.6,
-     "total": 139.6,
-     "take": "Over 137",
+     "gap": 2.7,
+     "total": 139.2,
+     "take": "Over 136.5",
      "hist": {
       "pct": 0.545,
       "n": 3603,
@@ -464,12 +464,12 @@
    },
    "line": {
     "margin": 5.0,
-    "total": 148.5,
+    "total": 149.0,
     "source": "consensus",
     "first_margin": 5.0,
     "first_total": 149.0,
-    "books": 7,
-    "steam": null
+    "books": 9,
+    "steam": "3 books moved down on spreads (Middle Tennessee Blue Raiders); 3 books moved up on spreads (UAB Blazers)"
    },
    "rest": {
     "home": 5.0,
@@ -484,10 +484,10 @@
      "model_cover": 0.51
     },
     "total": {
-     "gap": 2.5,
-     "take": "Over 148.5",
-     "cover": 0.51,
-     "model_cover": 0.571
+     "gap": 2.0,
+     "take": "Over 149",
+     "cover": 0.508,
+     "model_cover": 0.557
     },
     "line_spread": {
      "gap": -0.7,
@@ -501,9 +501,9 @@
      }
     },
     "line_total": {
-     "gap": 1.2,
-     "total": 149.7,
-     "take": "Over 148.5",
+     "gap": 1.1,
+     "total": 150.1,
+     "take": "Over 149",
      "hist": {
       "pct": 0.517,
       "n": 9712,
@@ -541,13 +541,13 @@
     "possessions": 72.7
    },
    "line": {
-    "margin": 34.5,
+    "margin": 35.5,
     "total": 147.5,
     "source": "consensus",
     "first_margin": 34.5,
     "first_total": 147.5,
-    "books": 6,
-    "steam": null
+    "books": 7,
+    "steam": "7 books moved down on spreads (Duke Blue Devils); 7 books moved up on spreads (Grambling St Tigers)"
    },
    "rest": {
     "home": 2.0,
@@ -556,10 +556,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.6,
-     "take": "Duke -34.5",
+     "gap": 0.6,
+     "take": "Duke -35.5",
      "cover": 0.5,
-     "model_cover": 0.564
+     "model_cover": 0.524
     },
     "total": {
      "gap": 0.7,
@@ -568,10 +568,10 @@
      "model_cover": 0.52
     },
     "line_spread": {
-     "gap": -0.4,
-     "margin": 34.1,
-     "home_win_prob": 0.9953,
-     "take": "Grambling +34.5",
+     "gap": -0.6,
+     "margin": 34.9,
+     "home_win_prob": 0.9958,
+     "take": "Grambling +35.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -619,13 +619,13 @@
     "possessions": 70.3
    },
    "line": {
-    "margin": -0.0,
+    "margin": 1.5,
     "total": 149.5,
     "source": "consensus",
     "first_margin": 1.5,
     "first_total": 149.0,
-    "books": 7,
-    "steam": null
+    "books": 9,
+    "steam": "7 books moved up on totals (Over); 7 books moved up on totals (Under)"
    },
    "rest": {
     "home": 5.0,
@@ -634,10 +634,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -3.0,
-     "take": "Green Bay PK",
-     "cover": 0.5,
-     "model_cover": 0.618
+     "gap": -4.5,
+     "take": "Green Bay +1.5",
+     "cover": 0.499,
+     "model_cover": 0.673
     },
     "total": {
      "gap": 0.7,
@@ -646,10 +646,10 @@
      "model_cover": 0.521
     },
     "line_spread": {
-     "gap": 0.2,
-     "margin": 0.2,
-     "home_win_prob": 0.5092,
-     "take": "North Dakota PK",
+     "gap": -0.0,
+     "margin": 1.5,
+     "home_win_prob": 0.5578,
+     "take": "Green Bay +1.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -697,13 +697,13 @@
     "possessions": 70.3
    },
    "line": {
-    "margin": 5.5,
-    "total": 145.5,
+    "margin": 6.5,
+    "total": 144.0,
     "source": "consensus",
     "first_margin": 5.5,
-    "first_total": 146.75,
-    "books": 6,
-    "steam": "3 books moved down on totals (Under); 3 books moved down on totals (Over)"
+    "first_total": 146.5,
+    "books": 7,
+    "steam": "7 books moved down on totals (Under); 7 books moved down on totals (Over)"
    },
    "rest": {
     "home": 3.0,
@@ -712,22 +712,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.4,
-     "take": "Howard -5.5",
+     "gap": -0.6,
+     "take": "NC A&T +6.5",
      "cover": 0.5,
-     "model_cover": 0.517
+     "model_cover": 0.523
     },
     "total": {
-     "gap": 0.0,
-     "take": "Over 145.5",
-     "cover": 0.5,
-     "model_cover": 0.5
+     "gap": 1.5,
+     "take": "Over 144",
+     "cover": 0.506,
+     "model_cover": 0.543
     },
     "line_spread": {
-     "gap": -1.1,
-     "margin": 4.4,
-     "home_win_prob": 0.6684,
-     "take": "NC A&T +5.5",
+     "gap": -1.3,
+     "margin": 5.2,
+     "home_win_prob": 0.6968,
+     "take": "NC A&T +6.5",
      "hist": {
       "pct": 0.524,
       "n": 4659,
@@ -735,9 +735,9 @@
      }
     },
     "line_total": {
-     "gap": 0.5,
-     "total": 146.0,
-     "take": "Over 145.5",
+     "gap": 0.8,
+     "total": 144.8,
+     "take": "Over 144",
      "hist": {
       "pct": 0.506,
       "n": 16716,
@@ -819,13 +819,13 @@
     "possessions": 69.6
    },
    "line": {
-    "margin": 8.5,
-    "total": 143.5,
+    "margin": 9.0,
+    "total": 144.0,
     "source": "consensus",
     "first_margin": 8.5,
-    "first_total": 143.75,
-    "books": 6,
-    "steam": null
+    "first_total": 143.5,
+    "books": 7,
+    "steam": "3 books moved up on totals (Over); 3 books moved up on totals (Under)"
    },
    "rest": {
     "home": 7.0,
@@ -834,22 +834,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.9,
-     "take": "Nicholls +8.5",
+     "gap": -2.4,
+     "take": "Nicholls +9",
      "cover": 0.5,
-     "model_cover": 0.577
+     "model_cover": 0.596
     },
     "total": {
-     "gap": 4.4,
-     "take": "Over 143.5",
-     "cover": 0.517,
-     "model_cover": 0.623
+     "gap": 3.9,
+     "take": "Over 144",
+     "cover": 0.515,
+     "model_cover": 0.609
     },
     "line_spread": {
-     "gap": -0.1,
-     "margin": 8.4,
-     "home_win_prob": 0.7926,
-     "take": "Nicholls +8.5",
+     "gap": -0.2,
+     "margin": 8.8,
+     "home_win_prob": 0.8032,
+     "take": "Nicholls +9",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -857,9 +857,9 @@
      }
     },
     "line_total": {
-     "gap": 0.3,
-     "total": 143.8,
-     "take": "Over 143.5",
+     "gap": 0.2,
+     "total": 144.2,
+     "take": "Over 144",
      "hist": {
       "pct": 0.506,
       "n": 16716,
@@ -941,13 +941,13 @@
     "possessions": 65.5
    },
    "line": {
-    "margin": 27.5,
+    "margin": 25.0,
     "total": 140.5,
     "source": "consensus",
     "first_margin": 25.5,
     "first_total": 140.5,
-    "books": 6,
-    "steam": "3 books moved up on spreads (Bethune-Cookman Wildcats); 3 books moved down on spreads (Iowa Hawkeyes)"
+    "books": 7,
+    "steam": "7 books moved up on spreads (Iowa Hawkeyes); 7 books moved down on spreads (Bethune-Cookman Wildcats)"
    },
    "rest": {
     "home": 4.0,
@@ -956,10 +956,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -5.0,
-     "take": "Bethune +27.5",
-     "cover": 0.499,
-     "model_cover": 0.691
+     "gap": -2.5,
+     "take": "Bethune +25",
+     "cover": 0.5,
+     "model_cover": 0.599
     },
     "total": {
      "gap": 2.9,
@@ -968,10 +968,10 @@
      "model_cover": 0.581
     },
     "line_spread": {
-     "gap": 0.4,
-     "margin": 27.9,
-     "home_win_prob": 0.9885,
-     "take": "Iowa -27.5",
+     "gap": 0.9,
+     "margin": 25.9,
+     "home_win_prob": 0.9844,
+     "take": "Iowa -25",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -1063,13 +1063,13 @@
     "possessions": 68.6
    },
    "line": {
-    "margin": 4.5,
+    "margin": 5.5,
     "total": 146.5,
     "source": "consensus",
     "first_margin": 5.5,
     "first_total": 146.5,
-    "books": 7,
-    "steam": "4 books moved down on spreads (Idaho State Bengals); 4 books moved up on spreads (UC Davis Aggies)"
+    "books": 9,
+    "steam": "5 books moved down on spreads (UC Davis Aggies); 5 books moved up on spreads (Idaho State Bengals)"
    },
    "rest": {
     "home": 3.0,
@@ -1078,10 +1078,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 2.6,
-     "take": "UC Davis -4.5",
+     "gap": 1.6,
+     "take": "UC Davis -5.5",
      "cover": 0.5,
-     "model_cover": 0.603
+     "model_cover": 0.564
     },
     "total": {
      "gap": -0.4,
@@ -1090,10 +1090,10 @@
      "model_cover": 0.511
     },
     "line_spread": {
-     "gap": -1.0,
-     "margin": 3.5,
-     "home_win_prob": 0.6356,
-     "take": "Idaho St +4.5",
+     "gap": -1.2,
+     "margin": 4.3,
+     "home_win_prob": 0.6653,
+     "take": "Idaho St +5.5",
      "hist": {
       "pct": 0.524,
       "n": 4659,
@@ -1141,13 +1141,13 @@
     "possessions": 70.3
    },
    "line": {
-    "margin": 27.25,
-    "total": 144.5,
+    "margin": 24.5,
+    "total": 143.5,
     "source": "consensus",
     "first_margin": 28.5,
-    "first_total": 144.0,
-    "books": 6,
-    "steam": "3 books moved up on spreads (Oklahoma Sooners); 3 books moved down on spreads (Jackson St Tigers)"
+    "first_total": 144.5,
+    "books": 7,
+    "steam": "6 books moved up on spreads (Oklahoma Sooners); 6 books moved down on spreads (Jackson St Tigers)"
    },
    "rest": {
     "home": 5.0,
@@ -1156,32 +1156,32 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.1,
-     "take": "Oklahoma -27.25",
+     "gap": 2.9,
+     "take": "Oklahoma -24.5",
      "cover": 0.5,
-     "model_cover": 0.505
+     "model_cover": 0.613
     },
     "total": {
-     "gap": 1.1,
-     "take": "Over 144.5",
-     "cover": 0.504,
-     "model_cover": 0.531
+     "gap": 2.1,
+     "take": "Over 143.5",
+     "cover": 0.508,
+     "model_cover": 0.559
     },
     "line_spread": {
-     "gap": 0.6,
-     "margin": 27.9,
-     "home_win_prob": 0.9884,
-     "take": "Oklahoma -27.25",
+     "gap": 1.1,
+     "margin": 25.6,
+     "home_win_prob": 0.9838,
+     "take": "Oklahoma -24.5",
      "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
      }
     },
     "line_total": {
-     "gap": 1.4,
-     "total": 145.9,
-     "take": "Over 144.5",
+     "gap": 1.5,
+     "total": 145.0,
+     "take": "Over 143.5",
      "hist": {
       "pct": 0.517,
       "n": 9712,
@@ -1219,13 +1219,13 @@
     "possessions": 70.1
    },
    "line": {
-    "margin": 22.25,
-    "total": 156.5,
+    "margin": 22.5,
+    "total": 158.25,
     "source": "consensus",
-    "first_margin": 23.0,
+    "first_margin": 22.75,
     "first_total": 156.5,
-    "books": 6,
-    "steam": "4 books moved up on spreads (Oregon St Beavers); 4 books moved down on spreads (Cleveland St Vikings)"
+    "books": 8,
+    "steam": "6 books moved down on spreads (Oregon St Beavers); 6 books moved up on spreads (Cleveland St Vikings)"
    },
    "rest": {
     "home": 3.0,
@@ -1234,22 +1234,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.3,
-     "take": "Oregon St -22.25",
+     "gap": 0.1,
+     "take": "Oregon St -22.5",
      "cover": 0.5,
-     "model_cover": 0.513
+     "model_cover": 0.504
     },
     "total": {
-     "gap": -0.6,
-     "take": "Under 156.5",
-     "cover": 0.502,
-     "model_cover": 0.518
+     "gap": -2.4,
+     "take": "Under 158.25",
+     "cover": 0.509,
+     "model_cover": 0.568
     },
     "line_spread": {
      "gap": -1.3,
-     "margin": 21.0,
-     "home_win_prob": 0.9671,
-     "take": "Cleveland St +22.25",
+     "margin": 21.2,
+     "home_win_prob": 0.9681,
+     "take": "Cleveland St +22.5",
      "hist": {
       "pct": 0.524,
       "n": 4659,
@@ -1257,9 +1257,9 @@
      }
     },
     "line_total": {
-     "gap": 0.9,
-     "total": 157.4,
-     "take": "Over 156.5",
+     "gap": 0.6,
+     "total": 158.9,
+     "take": "Over 158.25",
      "hist": {
       "pct": 0.506,
       "n": 16716,
@@ -1605,12 +1605,12 @@
     "possessions": 68.5
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
+    "margin": 9.5,
+    "total": 150.5,
+    "source": "consensus",
+    "first_margin": 9.5,
+    "first_total": 150.5,
+    "books": 1,
     "steam": null
    },
    "rest": {
@@ -1618,7 +1618,41 @@
     "away": 6.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 0.2,
+     "take": "Indiana -9.5",
+     "cover": 0.5,
+     "model_cover": 0.508
+    },
+    "total": {
+     "gap": 1.5,
+     "take": "Over 150.5",
+     "cover": 0.506,
+     "model_cover": 0.544
+    },
+    "line_spread": {
+     "gap": 0.4,
+     "margin": 9.9,
+     "home_win_prob": 0.8297,
+     "take": "Indiana -9.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -0.8,
+     "total": 149.7,
+     "take": "Under 150.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -1649,12 +1683,12 @@
     "possessions": 71.1
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
+    "margin": 11.5,
+    "total": 151.5,
+    "source": "consensus",
+    "first_margin": 11.5,
+    "first_total": 151.5,
+    "books": 1,
     "steam": null
    },
    "rest": {
@@ -1662,7 +1696,41 @@
     "away": 7.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": -0.8,
+     "take": "Grand Canyon +11.5",
+     "cover": 0.5,
+     "model_cover": 0.531
+    },
+    "total": {
+     "gap": 0.2,
+     "take": "Over 151.5",
+     "cover": 0.501,
+     "model_cover": 0.506
+    },
+    "line_spread": {
+     "gap": 0.8,
+     "margin": 12.3,
+     "home_win_prob": 0.8784,
+     "take": "Florida -11.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -1.5,
+     "total": 150.0,
+     "take": "Under 151.5",
+     "hist": {
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -2485,9 +2553,9 @@
     "possessions": 74.2
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": 9.5,
+    "total": 154.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -2498,7 +2566,41 @@
     "away": 3.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 2.2,
+     "take": "LSU -9.5",
+     "cover": 0.5,
+     "model_cover": 0.586
+    },
+    "total": {
+     "gap": 5.2,
+     "take": "Over 154.5",
+     "cover": 0.52,
+     "model_cover": 0.644
+    },
+    "line_spread": {
+     "gap": -1.5,
+     "margin": 8.0,
+     "home_win_prob": 0.7832,
+     "take": "High Point +9.5",
+     "hist": {
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
+     }
+    },
+    "line_total": {
+     "gap": 1.6,
+     "total": 156.1,
+     "take": "Over 154.5",
+     "hist": {
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -3075,7 +3177,7 @@
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-17T00:21:22.038285-08:00",
+  "generated_at": "2026-12-17T11:46:58.279953-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45103,
