@@ -1,52 +1,52 @@
 {
- "generated_at": "2026-12-16T17:08:30.443946-08:00",
+ "generated_at": "2026-12-16T19:30:33.869056-08:00",
  "season": 2027,
  "walk_forward": {
-  "games": 45061,
+  "games": 45096,
   "seasons": "2019-2027",
-  "margin_mae": 8.974,
-  "total_mae": 13.218,
-  "winners": 0.7247
+  "margin_mae": 8.975,
+  "total_mae": 13.219,
+  "winners": 0.7248
  },
  "vs_line": {
-  "games": 2307,
-  "games_with_line": 904,
+  "games": 2344,
+  "games_with_line": 939,
   "spread": [
    {
     "lo": 0,
     "hi": 1.5,
     "gap": "0-1.5 pts",
-    "won": 167,
-    "lost": 178,
-    "n": 345,
-    "pct": 0.484
+    "won": 174,
+    "lost": 189,
+    "n": 363,
+    "pct": 0.479
    },
    {
     "lo": 1.5,
     "hi": 3,
     "gap": "1.5-3 pts",
-    "won": 113,
-    "lost": 117,
-    "n": 230,
-    "pct": 0.491
+    "won": 115,
+    "lost": 124,
+    "n": 239,
+    "pct": 0.481
    },
    {
     "lo": 3,
     "hi": 5,
     "gap": "3-5 pts",
-    "won": 108,
-    "lost": 95,
-    "n": 203,
-    "pct": 0.532
+    "won": 109,
+    "lost": 100,
+    "n": 209,
+    "pct": 0.522
    },
    {
     "lo": 5,
     "hi": 8,
     "gap": "5-8 pts",
     "won": 34,
-    "lost": 53,
-    "n": 87,
-    "pct": 0.391
+    "lost": 54,
+    "n": 88,
+    "pct": 0.386
    },
    {
     "lo": 8,
@@ -59,50 +59,50 @@
    }
   ],
   "spread_cal": {
-   "b": -0.0662,
-   "n": 890
+   "b": -0.0993,
+   "n": 924
   },
   "spread_mae": {
-   "model": 9.221,
-   "line": 8.734
+   "model": 9.239,
+   "line": 8.728
   },
-  "games_with_total": 904,
+  "games_with_total": 939,
   "total": [
    {
     "lo": 0,
     "hi": 2,
     "gap": "0-2 pts",
-    "won": 173,
-    "lost": 188,
-    "n": 361,
-    "pct": 0.479
+    "won": 180,
+    "lost": 195,
+    "n": 375,
+    "pct": 0.48
    },
    {
     "lo": 2,
     "hi": 4,
     "gap": "2-4 pts",
-    "won": 127,
-    "lost": 132,
-    "n": 259,
-    "pct": 0.49
+    "won": 132,
+    "lost": 140,
+    "n": 272,
+    "pct": 0.485
    },
    {
     "lo": 4,
     "hi": 7,
     "gap": "4-7 pts",
-    "won": 108,
-    "lost": 94,
-    "n": 202,
-    "pct": 0.535
+    "won": 111,
+    "lost": 98,
+    "n": 209,
+    "pct": 0.531
    },
    {
     "lo": 7,
     "hi": 11,
     "gap": "7-11 pts",
     "won": 34,
-    "lost": 28,
-    "n": 62,
-    "pct": 0.548
+    "lost": 29,
+    "n": 63,
+    "pct": 0.54
    },
    {
     "lo": 11,
@@ -115,44 +115,44 @@
    }
   ],
   "total_cal": {
-   "b": 0.1026,
-   "n": 896
+   "b": 0.0857,
+   "n": 931
   },
   "total_mae": {
-   "model": 13.384,
-   "line": 12.933
+   "model": 13.429,
+   "line": 12.972
   }
  },
  "vs_line_fair": {
-  "games": 2307,
-  "games_with_line": 904,
+  "games": 2344,
+  "games_with_line": 939,
   "spread": [
    {
     "lo": 0,
     "hi": 1.5,
     "gap": "0-1.5 pts",
-    "won": 185,
-    "lost": 168,
-    "n": 353,
-    "pct": 0.524
+    "won": 195,
+    "lost": 180,
+    "n": 375,
+    "pct": 0.52
    },
    {
     "lo": 1.5,
     "hi": 3,
     "gap": "1.5-3 pts",
-    "won": 126,
-    "lost": 135,
-    "n": 261,
-    "pct": 0.483
+    "won": 130,
+    "lost": 138,
+    "n": 268,
+    "pct": 0.485
    },
    {
     "lo": 3,
     "hi": 5,
     "gap": "3-5 pts",
     "won": 96,
-    "lost": 92,
-    "n": 188,
-    "pct": 0.511
+    "lost": 97,
+    "n": 193,
+    "pct": 0.497
    },
    {
     "lo": 5,
@@ -174,50 +174,50 @@
    }
   ],
   "spread_cal": {
-   "b": 0.0166,
-   "n": 890
+   "b": -0.0055,
+   "n": 924
   },
   "spread_mae": {
-   "model": 9.076,
-   "line": 8.734
+   "model": 9.081,
+   "line": 8.728
   },
-  "games_with_total": 904,
+  "games_with_total": 939,
   "total": [
    {
     "lo": 0,
     "hi": 2,
     "gap": "0-2 pts",
-    "won": 173,
-    "lost": 188,
-    "n": 361,
-    "pct": 0.479
+    "won": 180,
+    "lost": 195,
+    "n": 375,
+    "pct": 0.48
    },
    {
     "lo": 2,
     "hi": 4,
     "gap": "2-4 pts",
-    "won": 127,
-    "lost": 132,
-    "n": 259,
-    "pct": 0.49
+    "won": 132,
+    "lost": 140,
+    "n": 272,
+    "pct": 0.485
    },
    {
     "lo": 4,
     "hi": 7,
     "gap": "4-7 pts",
-    "won": 108,
-    "lost": 94,
-    "n": 202,
-    "pct": 0.535
+    "won": 111,
+    "lost": 98,
+    "n": 209,
+    "pct": 0.531
    },
    {
     "lo": 7,
     "hi": 11,
     "gap": "7-11 pts",
     "won": 34,
-    "lost": 28,
-    "n": 62,
-    "pct": 0.548
+    "lost": 29,
+    "n": 63,
+    "pct": 0.54
    },
    {
     "lo": 11,
@@ -230,12 +230,12 @@
    }
   ],
   "total_cal": {
-   "b": 0.1026,
-   "n": 896
+   "b": 0.0857,
+   "n": 931
   },
   "total_mae": {
-   "model": 13.384,
-   "line": 12.933
+   "model": 13.429,
+   "line": 12.972
   }
  },
  "flags": {
@@ -244,11 +244,11 @@
     "lo": 0,
     "hi": 1.5,
     "gap": "0-1.5 pts",
-    "won": 167,
-    "lost": 178,
-    "n": 345,
-    "pct": 0.484,
-    "lower": 0.441,
+    "won": 174,
+    "lost": 189,
+    "n": 363,
+    "pct": 0.479,
+    "lower": 0.447,
     "flag": null,
     "hit": null
    },
@@ -256,11 +256,11 @@
     "lo": 1.5,
     "hi": 3,
     "gap": "1.5-3 pts",
-    "won": 113,
-    "lost": 117,
-    "n": 230,
-    "pct": 0.491,
-    "lower": 0.417,
+    "won": 115,
+    "lost": 124,
+    "n": 239,
+    "pct": 0.481,
+    "lower": 0.429,
     "flag": null,
     "hit": null
    },
@@ -268,11 +268,11 @@
     "lo": 3,
     "hi": 5,
     "gap": "3-5 pts",
-    "won": 108,
-    "lost": 95,
-    "n": 203,
-    "pct": 0.532,
-    "lower": 0.434,
+    "won": 109,
+    "lost": 100,
+    "n": 209,
+    "pct": 0.522,
+    "lower": 0.426,
     "flag": null,
     "hit": null
    },
@@ -281,10 +281,10 @@
     "hi": 8,
     "gap": "5-8 pts",
     "won": 34,
-    "lost": 53,
-    "n": 87,
-    "pct": 0.391,
-    "lower": 0.459,
+    "lost": 54,
+    "n": 88,
+    "pct": 0.386,
+    "lower": 0.464,
     "flag": null,
     "hit": null
    },
@@ -306,11 +306,11 @@
     "lo": 0,
     "hi": 2,
     "gap": "0-2 pts",
-    "won": 173,
-    "lost": 188,
-    "n": 361,
-    "pct": 0.479,
-    "lower": 0.447,
+    "won": 180,
+    "lost": 195,
+    "n": 375,
+    "pct": 0.48,
+    "lower": 0.448,
     "flag": null,
     "hit": null
    },
@@ -318,11 +318,11 @@
     "lo": 2,
     "hi": 4,
     "gap": "2-4 pts",
-    "won": 127,
-    "lost": 132,
-    "n": 259,
-    "pct": 0.49,
-    "lower": 0.423,
+    "won": 132,
+    "lost": 140,
+    "n": 272,
+    "pct": 0.485,
+    "lower": 0.43,
     "flag": null,
     "hit": null
    },
@@ -330,11 +330,11 @@
     "lo": 4,
     "hi": 7,
     "gap": "4-7 pts",
-    "won": 108,
-    "lost": 94,
-    "n": 202,
-    "pct": 0.535,
-    "lower": 0.437,
+    "won": 111,
+    "lost": 98,
+    "n": 209,
+    "pct": 0.531,
+    "lower": 0.435,
     "flag": null,
     "hit": null
    },
@@ -343,10 +343,10 @@
     "hi": 11,
     "gap": "7-11 pts",
     "won": 34,
-    "lost": 28,
-    "n": 62,
-    "pct": 0.548,
-    "lower": 0.376,
+    "lost": 29,
+    "n": 63,
+    "pct": 0.54,
+    "lower": 0.369,
     "flag": null,
     "hit": null
    },
@@ -366,16 +366,16 @@
  },
  "leans": {
   "spread": {
-   "won": 393,
-   "lost": 382,
-   "units": -27.2,
-   "fade_units": -50.3
+   "won": 404,
+   "lost": 401,
+   "units": -37.1,
+   "fade_units": -43.4
   },
   "total": {
-   "won": 401,
-   "lost": 391,
-   "units": -29.1,
-   "fade_units": -50.1
+   "won": 414,
+   "lost": 411,
+   "units": -38.1,
+   "fade_units": -44.4
   }
  },
  "line_model": {
@@ -487,44 +487,44 @@
    }
   },
   "season": {
-   "games": 1879,
-   "games_with_line": 1018,
+   "games": 1914,
+   "games_with_line": 1053,
    "spread": [
     {
      "lo": 0,
      "hi": 1,
      "gap": "0-1 pts",
-     "won": 383,
-     "lost": 383,
-     "n": 766,
-     "pct": 0.5
+     "won": 403,
+     "lost": 392,
+     "n": 795,
+     "pct": 0.507
     },
     {
      "lo": 1,
      "hi": 1.5,
      "gap": "1-1.5 pts",
-     "won": 92,
-     "lost": 74,
-     "n": 166,
-     "pct": 0.554
+     "won": 91,
+     "lost": 76,
+     "n": 167,
+     "pct": 0.545
     },
     {
      "lo": 1.5,
      "hi": 2,
      "gap": "1.5-2 pts",
-     "won": 27,
-     "lost": 36,
-     "n": 63,
-     "pct": 0.429
+     "won": 28,
+     "lost": 38,
+     "n": 66,
+     "pct": 0.424
     },
     {
      "lo": 2,
      "hi": 3,
      "gap": "2-3 pts",
      "won": 11,
-     "lost": 6,
-     "n": 17,
-     "pct": 0.647
+     "lost": 7,
+     "n": 18,
+     "pct": 0.611
     },
     {
      "lo": 3,
@@ -537,41 +537,41 @@
     }
    ],
    "spread_cal": {
-    "b": 0.1876,
-    "n": 1013
+    "b": 0.1835,
+    "n": 1047
    },
    "spread_mae": {
-    "model": 9.044,
-    "line": 9.026
+    "model": 9.029,
+    "line": 9.011
    },
-   "games_with_total": 1019,
+   "games_with_total": 1054,
    "total": [
     {
      "lo": 0,
      "hi": 1,
      "gap": "0-1 pts",
-     "won": 273,
-     "lost": 246,
-     "n": 519,
-     "pct": 0.526
+     "won": 283,
+     "lost": 257,
+     "n": 540,
+     "pct": 0.524
     },
     {
      "lo": 1,
      "hi": 2,
      "gap": "1-2 pts",
-     "won": 152,
-     "lost": 177,
-     "n": 329,
-     "pct": 0.462
+     "won": 162,
+     "lost": 179,
+     "n": 341,
+     "pct": 0.475
     },
     {
      "lo": 2,
      "hi": 3,
      "gap": "2-3 pts",
-     "won": 62,
-     "lost": 66,
-     "n": 128,
-     "pct": 0.484
+     "won": 63,
+     "lost": 67,
+     "n": 130,
+     "pct": 0.485
     },
     {
      "lo": 3,
@@ -584,52 +584,52 @@
     }
    ],
    "total_cal": {
-    "b": -0.21,
-    "n": 1014
+    "b": -0.1504,
+    "n": 1049
    },
    "total_mae": {
-    "model": 13.052,
-    "line": 12.957
+    "model": 13.072,
+    "line": 12.992
    }
   },
   "all": {
-   "games": 39473,
-   "games_with_line": 32345,
+   "games": 39508,
+   "games_with_line": 32380,
    "spread": [
     {
      "lo": 0,
      "hi": 1,
      "gap": "0-1 pts",
-     "won": 12290,
-     "lost": 11943,
-     "n": 24233,
+     "won": 12310,
+     "lost": 11952,
+     "n": 24262,
      "pct": 0.507
     },
     {
      "lo": 1,
      "hi": 1.5,
      "gap": "1-1.5 pts",
-     "won": 2534,
-     "lost": 2291,
-     "n": 4825,
+     "won": 2533,
+     "lost": 2293,
+     "n": 4826,
      "pct": 0.525
     },
     {
      "lo": 1.5,
      "hi": 2,
      "gap": "1.5-2 pts",
-     "won": 1059,
-     "lost": 903,
-     "n": 1962,
-     "pct": 0.54
+     "won": 1060,
+     "lost": 905,
+     "n": 1965,
+     "pct": 0.539
     },
     {
      "lo": 2,
      "hi": 3,
      "gap": "2-3 pts",
      "won": 486,
-     "lost": 407,
-     "n": 893,
+     "lost": 408,
+     "n": 894,
      "pct": 0.544
     },
     {
@@ -643,40 +643,40 @@
     }
    ],
    "spread_cal": {
-    "b": 0.4119,
-    "n": 32026
+    "b": 0.4116,
+    "n": 32060
    },
    "spread_mae": {
     "model": 8.722,
-    "line": 8.726
+    "line": 8.725
    },
-   "games_with_total": 32348,
+   "games_with_total": 32383,
    "total": [
     {
      "lo": 0,
      "hi": 1,
      "gap": "0-1 pts",
-     "won": 8734,
-     "lost": 8501,
-     "n": 17235,
+     "won": 8744,
+     "lost": 8512,
+     "n": 17256,
      "pct": 0.507
     },
     {
      "lo": 1,
      "hi": 2,
      "gap": "1-2 pts",
-     "won": 5175,
-     "lost": 4866,
-     "n": 10041,
-     "pct": 0.515
+     "won": 5185,
+     "lost": 4868,
+     "n": 10053,
+     "pct": 0.516
     },
     {
      "lo": 2,
      "hi": 3,
      "gap": "2-3 pts",
-     "won": 2026,
-     "lost": 1705,
-     "n": 3731,
+     "won": 2027,
+     "lost": 1706,
+     "n": 3733,
      "pct": 0.543
     },
     {
@@ -690,12 +690,12 @@
     }
    ],
    "total_cal": {
-    "b": 0.2846,
-    "n": 32179
+    "b": 0.2863,
+    "n": 32214
    },
    "total_mae": {
-    "model": 12.887,
-    "line": 12.898
+    "model": 12.888,
+    "line": 12.899
    }
   },
   "by_season": {
@@ -734,9 +734,9 @@
      "lo": 0,
      "hi": 1,
      "gap": "0-1 pts",
-     "won": 12290,
-     "lost": 11943,
-     "n": 24233,
+     "won": 12310,
+     "lost": 11952,
+     "n": 24262,
      "pct": 0.507,
      "lower": 0.499,
      "flag": null,
@@ -746,11 +746,11 @@
      "lo": 1,
      "hi": 1.5,
      "gap": "1-1.5 pts",
-     "won": 2534,
-     "lost": 2291,
-     "n": 4825,
+     "won": 2533,
+     "lost": 2293,
+     "n": 4826,
      "pct": 0.525,
-     "lower": 0.507,
+     "lower": 0.506,
      "flag": null,
      "hit": null
     },
@@ -758,11 +758,11 @@
      "lo": 1.5,
      "hi": 2,
      "gap": "1.5-2 pts",
-     "won": 1059,
-     "lost": 903,
-     "n": 1962,
-     "pct": 0.54,
-     "lower": 0.511,
+     "won": 1060,
+     "lost": 905,
+     "n": 1965,
+     "pct": 0.539,
+     "lower": 0.51,
      "flag": null,
      "hit": null
     },
@@ -771,8 +771,8 @@
      "hi": 3,
      "gap": "2-3 pts",
      "won": 486,
-     "lost": 407,
-     "n": 893,
+     "lost": 408,
+     "n": 894,
      "pct": 0.544,
      "lower": 0.501,
      "flag": null,
@@ -795,16 +795,16 @@
   },
   "leans": {
    "spread": {
-    "won": 38,
-    "lost": 43,
-    "units": -9.3,
-    "fade_units": 1.2
+    "won": 39,
+    "lost": 46,
+    "units": -11.6,
+    "fade_units": 3.1
    },
    "total": {
-    "won": 138,
-    "lost": 166,
-    "units": -44.6,
-    "fade_units": 14.2
+    "won": 146,
+    "lost": 168,
+    "units": -38.8,
+    "fade_units": 7.4
    }
   }
  }
