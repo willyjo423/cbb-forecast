@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:08:33.739563-08:00",
+ "generated_at": "2026-12-19T14:36:32.217395-08:00",
  "games": [
   {
    "game_id": "401909793",
@@ -9,19 +9,19 @@
    "tv": "CBS",
    "venue": "Madison Square Garden",
    "neutral": true,
-   "state": "in",
-   "status": "2:18 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Ohio State",
    "away": "Kansas",
    "home_full": "Ohio State Buckeyes",
    "away_full": "Kansas Jayhawks",
    "home_rank": null,
    "away_rank": 12.0,
-   "home_record": "7-5",
-   "away_record": "9-2",
+   "home_record": "7-6",
+   "away_record": "10-2",
    "model": {
     "margin": -5.7,
-    "fair_margin": -3.7,
+    "fair_margin": -4.2,
     "total": 156.5,
     "home_points": 75.4,
     "away_points": 81.1,
@@ -29,54 +29,23 @@
     "possessions": 72.7
    },
    "line": {
-    "margin": -6.5,
-    "total": 158.5,
-    "source": "consensus",
-    "first_margin": -7.5,
-    "first_total": 158.5,
-    "books": 8,
-    "steam": "3 books moved down on spreads (Ohio State Buckeyes); 3 books moved up on spreads (Kansas Jayhawks)"
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
    },
    "rest": {
     "home": 4.0,
     "away": 7.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 2.8,
-     "take": "Ohio State +6.5",
-     "cover": 0.5,
-     "model_cover": 0.612
-    },
-    "total": {
-     "gap": -2.0,
-     "take": "Under 158.5",
-     "cover": 0.509,
-     "model_cover": 0.558
-    },
-    "line_spread": {
-     "gap": 1.0,
-     "margin": -5.5,
-     "home_win_prob": 0.2939,
-     "take": "Ohio State +6.5",
-     "hist": {
-      "pct": 0.524,
-      "n": 4659,
-      "gap": "1-1.5 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.8,
-     "total": 157.7,
-     "take": "Under 158.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 82.0,
+    "away": 90.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -87,19 +56,19 @@
    "tv": "truTV",
    "venue": "Capital One Arena",
    "neutral": false,
-   "state": "in",
-   "status": "1:07 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Georgetown",
    "away": "Seton Hall",
    "home_full": "Georgetown Hoyas",
    "away_full": "Seton Hall Pirates",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "9-3",
-   "away_record": "11-1",
+   "home_record": "9-4",
+   "away_record": "12-1",
    "model": {
     "margin": -0.2,
-    "fair_margin": 1.9,
+    "fair_margin": 2.0,
     "total": 145.8,
     "home_points": 72.8,
     "away_points": 73.0,
@@ -107,132 +76,23 @@
     "possessions": 68.5
    },
    "line": {
-    "margin": 2.5,
-    "total": 143.5,
-    "source": "consensus",
-    "first_margin": 2.5,
-    "first_total": 143.5,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -0.6,
-     "take": "Seton Hall +2.5",
-     "cover": 0.5,
-     "model_cover": 0.526
-    },
-    "total": {
-     "gap": 2.3,
-     "take": "Over 143.5",
-     "cover": 0.51,
-     "model_cover": 0.566
-    },
-    "line_spread": {
-     "gap": -0.3,
-     "margin": 2.2,
-     "home_win_prob": 0.5871,
-     "take": "Seton Hall +2.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.5,
-     "total": 144.0,
-     "take": "Over 143.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 66.0,
+    "away": 69.0
    },
-   "flags": []
-  },
-  {
-   "game_id": "401909540",
-   "date_pt": "2026-12-19",
-   "ts": 1797699600,
-   "when": "9:00 AM PT",
-   "tv": "Fox",
-   "venue": "TD Garden",
-   "neutral": true,
-   "state": "in",
-   "status": "3:46 - 2nd",
-   "home": "Syracuse",
-   "away": "Providence",
-   "home_full": "Syracuse Orange",
-   "away_full": "Providence Friars",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "8-4",
-   "model": {
-    "margin": -0.3,
-    "fair_margin": -1.0,
-    "total": 145.7,
-    "home_points": 72.7,
-    "away_points": 73.0,
-    "home_win_prob": 0.4871,
-    "possessions": 70.4
-   },
-   "line": {
-    "margin": -2.75,
-    "total": 143.25,
-    "source": "consensus",
-    "first_margin": -2.5,
-    "first_total": 143.0,
-    "books": 8,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 1.7,
-     "take": "Syracuse +2.75",
-     "cover": 0.5,
-     "model_cover": 0.568
-    },
-    "total": {
-     "gap": 2.5,
-     "take": "Over 143.25",
-     "cover": 0.511,
-     "model_cover": 0.57
-    },
-    "line_spread": {
-     "gap": 0.0,
-     "margin": -2.7,
-     "home_win_prob": 0.3923,
-     "take": "Syracuse +2.75",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.3,
-     "total": 143.6,
-     "take": "Over 143.25",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
-   },
+   "edge": {},
    "flags": []
   },
   {
@@ -263,12 +123,12 @@
     "possessions": 67.9
    },
    "line": {
-    "margin": 8.5,
-    "total": 138.5,
-    "source": "consensus",
-    "first_margin": 8.5,
-    "first_total": 138.5,
-    "books": 3,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
@@ -279,41 +139,7 @@
     "home": 71.0,
     "away": 53.0
    },
-   "edge": {
-    "spread": {
-     "gap": 0.7,
-     "take": "South Dakota -8.5",
-     "cover": 0.5,
-     "model_cover": 0.527
-    },
-    "total": {
-     "gap": 4.6,
-     "take": "Over 138.5",
-     "cover": 0.52,
-     "model_cover": 0.628
-    },
-    "line_spread": {
-     "gap": 0.4,
-     "margin": 8.9,
-     "home_win_prob": 0.8062,
-     "take": "South Dakota -8.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.4,
-     "total": 138.9,
-     "take": "Over 138.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
-   },
+   "edge": {},
    "flags": []
   },
   {
@@ -344,12 +170,12 @@
     "possessions": 67.7
    },
    "line": {
-    "margin": 15.5,
-    "total": 135.0,
-    "source": "consensus",
-    "first_margin": 15.5,
-    "first_total": 135.5,
-    "books": 7,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
@@ -360,41 +186,54 @@
     "home": 64.0,
     "away": 67.0
    },
-   "edge": {
-    "spread": {
-     "gap": 0.6,
-     "take": "St Bonaventure -15.5",
-     "cover": 0.5,
-     "model_cover": 0.524
-    },
-    "total": {
-     "gap": 5.4,
-     "take": "Over 135",
-     "cover": 0.524,
-     "model_cover": 0.65
-    },
-    "line_spread": {
-     "gap": -0.0,
-     "margin": 15.5,
-     "home_win_prob": 0.9241,
-     "take": "Mercyhurst +15.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 1.0,
-     "total": 136.0,
-     "take": "Over 135",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401909540",
+   "date_pt": "2026-12-19",
+   "ts": 1797699600,
+   "when": "9:00 AM PT",
+   "tv": "Fox",
+   "venue": "TD Garden",
+   "neutral": true,
+   "state": "post",
+   "status": "Final",
+   "home": "Syracuse",
+   "away": "Providence",
+   "home_full": "Syracuse Orange",
+   "away_full": "Providence Friars",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "10-2",
+   "away_record": "8-5",
+   "model": {
+    "margin": -0.3,
+    "fair_margin": -1.4,
+    "total": 145.7,
+    "home_points": 72.7,
+    "away_points": 73.0,
+    "home_win_prob": 0.4871,
+    "possessions": 70.4
    },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 3.0,
+    "away": 7.0
+   },
+   "result": {
+    "home": 80.0,
+    "away": 60.0
+   },
+   "edge": {},
    "flags": []
   },
   {
@@ -405,20 +244,20 @@
    "tv": "MEAC Network",
    "venue": "Memorial Hall (DE)",
    "neutral": false,
-   "state": "in",
-   "status": "14:59 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Delaware St",
    "away": "Frnklin Pierce",
    "home_full": "Delaware State Hornets",
    "away_full": "Franklin Pierce Ravens",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-8",
+   "home_record": "6-8",
    "away_record": null,
    "model": {
     "margin": 33.4,
     "fair_margin": 31.4,
-    "total": 153.1,
+    "total": 153.2,
     "home_points": 93.3,
     "away_points": 59.9,
     "home_win_prob": 0.9943,
@@ -437,7 +276,10 @@
     "home": 4.0,
     "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 77.0,
+    "away": 68.0
+   },
    "edge": {},
    "flags": []
   },
@@ -449,19 +291,19 @@
    "tv": "ESPN+",
    "venue": "Hulman Center",
    "neutral": false,
-   "state": "in",
-   "status": "Halftime",
+   "state": "post",
+   "status": "Final",
    "home": "Indiana St",
    "away": "Murray St",
    "home_full": "Indiana State Sycamores",
    "away_full": "Murray State Racers",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "12-1",
+   "home_record": "5-8",
+   "away_record": "13-1",
    "model": {
     "margin": -15.2,
-    "fair_margin": -16.9,
+    "fair_margin": -16.7,
     "total": 152.6,
     "home_points": 68.7,
     "away_points": 83.9,
@@ -469,54 +311,23 @@
     "possessions": 73.5
    },
    "line": {
-    "margin": -15.5,
-    "total": 154.5,
-    "source": "consensus",
-    "first_margin": -15.5,
-    "first_total": 154.5,
-    "books": 8,
-    "steam": "3 books moved down on totals (Under); 3 books moved down on totals (Over)"
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
    },
    "rest": {
     "home": 4.0,
     "away": 2.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -1.4,
-     "take": "Murray St -15.5",
-     "cover": 0.5,
-     "model_cover": 0.557
-    },
-    "total": {
-     "gap": -1.9,
-     "take": "Under 154.5",
-     "cover": 0.509,
-     "model_cover": 0.555
-    },
-    "line_spread": {
-     "gap": -0.7,
-     "margin": -16.2,
-     "home_win_prob": 0.0683,
-     "take": "Murray St -15.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.7,
-     "total": 153.8,
-     "take": "Under 154.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 72.0,
+    "away": 99.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -527,74 +338,43 @@
    "tv": "ESPN+",
    "venue": "The Palestra",
    "neutral": false,
-   "state": "in",
-   "status": "17:45 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Penn",
    "away": "Monmouth",
    "home_full": "Pennsylvania Quakers",
    "away_full": "Monmouth Hawks",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "1-11",
+   "home_record": "9-4",
+   "away_record": "1-12",
    "model": {
     "margin": 7.4,
-    "fair_margin": 9.5,
-    "total": 150.9,
+    "fair_margin": 9.4,
+    "total": 151.0,
     "home_points": 79.2,
     "away_points": 71.8,
     "home_win_prob": 0.7577,
     "possessions": 72.2
    },
    "line": {
-    "margin": 9.0,
-    "total": 152.5,
-    "source": "consensus",
-    "first_margin": 8.5,
-    "first_total": 152.5,
-    "books": 8,
-    "steam": "3 books moved up on totals (Under); 3 books moved up on totals (Over)"
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
    },
    "rest": {
     "home": 7.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 0.5,
-     "take": "Penn -9",
-     "cover": 0.5,
-     "model_cover": 0.522
-    },
-    "total": {
-     "gap": -1.6,
-     "take": "Under 152.5",
-     "cover": 0.507,
-     "model_cover": 0.544
-    },
-    "line_spread": {
-     "gap": -0.7,
-     "margin": 8.3,
-     "home_win_prob": 0.7917,
-     "take": "Monmouth +9",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 2.4,
-     "total": 154.9,
-     "take": "Over 152.5",
-     "hist": {
-      "pct": 0.545,
-      "n": 3603,
-      "gap": "2-3 pts"
-     }
-    }
+   "result": {
+    "home": 73.0,
+    "away": 59.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -605,19 +385,19 @@
    "tv": "FloSports",
    "venue": "Cabot Center",
    "neutral": false,
-   "state": "in",
-   "status": "19:25 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Northeastern",
    "away": "Rhode Island",
    "home_full": "Northeastern Huskies",
    "away_full": "Rhode Island Rams",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "9-2",
+   "home_record": "5-8",
+   "away_record": "10-2",
    "model": {
     "margin": 0.4,
-    "fair_margin": -1.3,
+    "fair_margin": -1.4,
     "total": 151.6,
     "home_points": 76.0,
     "away_points": 75.6,
@@ -625,54 +405,23 @@
     "possessions": 69.8
    },
    "line": {
-    "margin": -4.0,
-    "total": 148.5,
-    "source": "consensus",
-    "first_margin": -3.75,
-    "first_total": 148.5,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 6.0,
     "away": 7.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 2.7,
-     "take": "Northeastern +4",
-     "cover": 0.5,
-     "model_cover": 0.607
-    },
-    "total": {
-     "gap": 3.1,
-     "take": "Over 148.5",
-     "cover": 0.514,
-     "model_cover": 0.587
-    },
-    "line_spread": {
-     "gap": 0.4,
-     "margin": -3.6,
-     "home_win_prob": 0.3589,
-     "take": "Northeastern +4",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 2.1,
-     "total": 150.6,
-     "take": "Over 148.5",
-     "hist": {
-      "pct": 0.545,
-      "n": 3603,
-      "gap": "2-3 pts"
-     }
-    }
+   "result": {
+    "home": 76.0,
+    "away": 87.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -683,74 +432,43 @@
    "tv": "FS1",
    "venue": "CFG Bank Arena",
    "neutral": true,
-   "state": "in",
-   "status": "17:45 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Maryland",
    "away": "South Carolina",
    "home_full": "Maryland Terrapins",
    "away_full": "South Carolina Gamecocks",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "9-2",
+   "home_record": "6-7",
+   "away_record": "10-2",
    "model": {
     "margin": 4.3,
-    "fair_margin": 6.9,
+    "fair_margin": 6.5,
     "total": 140.2,
     "home_points": 72.3,
     "away_points": 68.0,
-    "home_win_prob": 0.6603,
+    "home_win_prob": 0.6602,
     "possessions": 67.7
    },
    "line": {
-    "margin": 5.5,
-    "total": 139.5,
-    "source": "consensus",
-    "first_margin": 5.5,
-    "first_total": 139.5,
-    "books": 8,
-    "steam": "5 books moved down on spreads (Maryland Terrapins); 5 books moved up on spreads (South Carolina Gamecocks)"
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
    },
    "rest": {
     "home": 4.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 1.4,
-     "take": "Maryland -5.5",
-     "cover": 0.5,
-     "model_cover": 0.554
-    },
-    "total": {
-     "gap": 0.7,
-     "take": "Over 139.5",
-     "cover": 0.503,
-     "model_cover": 0.521
-    },
-    "line_spread": {
-     "gap": 0.7,
-     "margin": 6.2,
-     "home_win_prob": 0.7308,
-     "take": "Maryland -5.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.7,
-     "total": 138.8,
-     "take": "Under 139.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 66.0,
+    "away": 75.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -761,19 +479,19 @@
    "tv": "ESPN+",
    "venue": "McAlister Field House",
    "neutral": false,
-   "state": "in",
-   "status": "Halftime",
+   "state": "post",
+   "status": "Final",
    "home": "The Citadel",
    "away": "Tennessee Tech",
    "home_full": "The Citadel Bulldogs",
    "away_full": "Tennessee Tech Golden Eagles",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "10-3",
+   "home_record": "6-7",
+   "away_record": "11-3",
    "model": {
     "margin": -6.7,
-    "fair_margin": -9.1,
+    "fair_margin": -9.8,
     "total": 165.3,
     "home_points": 79.3,
     "away_points": 86.0,
@@ -781,54 +499,23 @@
     "possessions": 74.7
    },
    "line": {
-    "margin": -11.5,
-    "total": 162.5,
-    "source": "consensus",
-    "first_margin": -11.5,
-    "first_total": 162.5,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 7.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 2.4,
-     "take": "The Citadel +11.5",
-     "cover": 0.5,
-     "model_cover": 0.595
-    },
-    "total": {
-     "gap": 2.8,
-     "take": "Over 162.5",
-     "cover": 0.513,
-     "model_cover": 0.58
-    },
-    "line_spread": {
-     "gap": 0.2,
-     "margin": -11.3,
-     "home_win_prob": 0.1402,
-     "take": "The Citadel +11.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.2,
-     "total": 162.3,
-     "take": "Under 162.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 57.0,
+    "away": 109.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -839,16 +526,16 @@
    "tv": "ESPN+",
    "venue": "Mullins Center",
    "neutral": false,
-   "state": "in",
-   "status": "16:55 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "UMass",
    "away": "Stonehill",
    "home_full": "Massachusetts Minutemen",
    "away_full": "Stonehill Skyhawks",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-5",
-   "away_record": "6-6",
+   "home_record": "6-5",
+   "away_record": "6-7",
    "model": {
     "margin": 10.0,
     "fair_margin": 12.6,
@@ -859,54 +546,23 @@
     "possessions": 71.8
    },
    "line": {
-    "margin": 13.0,
-    "total": 142.0,
-    "source": "consensus",
-    "first_margin": 13.0,
-    "first_total": 142.0,
-    "books": 3,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 7.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -0.4,
-     "take": "Stonehill +13",
-     "cover": 0.5,
-     "model_cover": 0.516
-    },
-    "total": {
-     "gap": 1.8,
-     "take": "Over 142",
-     "cover": 0.508,
-     "model_cover": 0.552
-    },
-    "line_spread": {
-     "gap": -0.5,
-     "margin": 12.5,
-     "home_win_prob": 0.882,
-     "take": "Stonehill +13",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 2.2,
-     "total": 144.2,
-     "take": "Over 142",
-     "hist": {
-      "pct": 0.545,
-      "n": 3603,
-      "gap": "2-3 pts"
-     }
-    }
+   "result": {
+    "home": 69.0,
+    "away": 57.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -917,19 +573,19 @@
    "tv": "ESPN+",
    "venue": "Millett Hall",
    "neutral": false,
-   "state": "in",
-   "status": "19:13 - 2nd",
+   "state": "post",
+   "status": "Final",
    "home": "Miami OH",
    "away": "Ball State",
    "home_full": "Miami (OH) RedHawks",
    "away_full": "Ball State Cardinals",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-2",
-   "away_record": "4-7",
+   "home_record": "9-2",
+   "away_record": "4-8",
    "model": {
     "margin": 10.8,
-    "fair_margin": 12.3,
+    "fair_margin": 12.2,
     "total": 150.1,
     "home_points": 80.5,
     "away_points": 69.6,
@@ -937,54 +593,23 @@
     "possessions": 70.2
    },
    "line": {
-    "margin": 12.0,
-    "total": 150.25,
-    "source": "consensus",
-    "first_margin": 12.0,
-    "first_total": 150.25,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 0.3,
-     "take": "Miami OH -12",
-     "cover": 0.5,
-     "model_cover": 0.512
-    },
-    "total": {
-     "gap": -0.1,
-     "take": "Under 150.25",
-     "cover": 0.501,
-     "model_cover": 0.504
-    },
-    "line_spread": {
-     "gap": -0.4,
-     "margin": 11.6,
-     "home_win_prob": 0.8652,
-     "take": "Ball State +12",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.6,
-     "total": 150.8,
-     "take": "Over 150.25",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 85.0,
+    "away": 54.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -995,19 +620,19 @@
    "tv": "CW",
    "venue": "KFC Yum! Center",
    "neutral": false,
-   "state": "in",
-   "status": "7:19 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Louisville",
    "away": "E Michigan",
    "home_full": "Louisville Cardinals",
    "away_full": "Eastern Michigan Eagles",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "7-4",
+   "home_record": "9-4",
+   "away_record": "7-5",
    "model": {
     "margin": 21.1,
-    "fair_margin": 23.3,
+    "fair_margin": 23.4,
     "total": 144.2,
     "home_points": 82.7,
     "away_points": 61.6,
@@ -1015,54 +640,23 @@
     "possessions": 68.2
    },
    "line": {
-    "margin": 23.75,
-    "total": 140.25,
-    "source": "consensus",
-    "first_margin": 23.5,
-    "first_total": 140.25,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 7.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -0.4,
-     "take": "E Michigan +23.75",
-     "cover": 0.5,
-     "model_cover": 0.518
-    },
-    "total": {
-     "gap": 4.0,
-     "take": "Over 140.25",
-     "cover": 0.518,
-     "model_cover": 0.611
-    },
-    "line_spread": {
-     "gap": 0.4,
-     "margin": 24.1,
-     "home_win_prob": 0.9797,
-     "take": "Louisville -23.75",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.5,
-     "total": 140.8,
-     "take": "Over 140.25",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 61.0,
+    "away": 55.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1073,19 +667,19 @@
    "tv": "ESPN+",
    "venue": "Hilliard Gates Sports Center",
    "neutral": false,
-   "state": "in",
-   "status": "15:35 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Purdue FW",
    "away": "Kuyper",
    "home_full": "Purdue Fort Wayne Mastodons",
    "away_full": "Kuyper Cougars",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "6-6",
+   "home_record": "7-6",
    "away_record": null,
    "model": {
     "margin": 36.6,
-    "fair_margin": 36.6,
+    "fair_margin": 36.5,
     "total": 155.0,
     "home_points": 95.8,
     "away_points": 59.2,
@@ -1105,7 +699,10 @@
     "home": 7.0,
     "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 96.0,
+    "away": 44.0
+   },
    "edge": {},
    "flags": []
   },
@@ -1117,19 +714,19 @@
    "tv": "ESPN+",
    "venue": "Liacouras Center",
    "neutral": false,
-   "state": "in",
-   "status": "14:58 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Temple",
    "away": "Wright St",
    "home_full": "Temple Owls",
    "away_full": "Wright State Raiders",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "6-6",
-   "away_record": "9-3",
+   "home_record": "7-6",
+   "away_record": "9-4",
    "model": {
     "margin": -0.8,
-    "fair_margin": -0.3,
+    "fair_margin": -0.4,
     "total": 151.4,
     "home_points": 75.3,
     "away_points": 76.1,
@@ -1137,54 +734,23 @@
     "possessions": 67.9
    },
    "line": {
-    "margin": -0.75,
-    "total": 149.5,
-    "source": "consensus",
-    "first_margin": -0.75,
-    "first_total": 149.0,
-    "books": 8,
-    "steam": "4 books moved up on totals (Over); 4 books moved up on totals (Under)"
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 0.5,
-     "take": "Temple +0.75",
-     "cover": 0.5,
-     "model_cover": 0.519
-    },
-    "total": {
-     "gap": 1.9,
-     "take": "Over 149.5",
-     "cover": 0.508,
-     "model_cover": 0.553
-    },
-    "line_spread": {
-     "gap": 1.1,
-     "margin": 0.4,
-     "home_win_prob": 0.5144,
-     "take": "Temple +0.75",
-     "hist": {
-      "pct": 0.524,
-      "n": 4659,
-      "gap": "1-1.5 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.4,
-     "total": 149.9,
-     "take": "Over 149.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 85.0,
+    "away": 78.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1195,74 +761,43 @@
    "tv": "FloSports",
    "venue": "Convocation Center (VA)",
    "neutral": false,
-   "state": "in",
-   "status": "15:50 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Hampton",
    "away": "MD Eastern",
    "home_full": "Hampton Pirates",
    "away_full": "Maryland Eastern Shore Hawks",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "3-9",
-   "away_record": "2-13",
+   "home_record": "4-9",
+   "away_record": "2-14",
    "model": {
     "margin": 12.2,
-    "fair_margin": 16.1,
+    "fair_margin": 15.6,
     "total": 129.5,
-    "home_points": 70.8,
+    "home_points": 70.9,
     "away_points": 58.6,
-    "home_win_prob": 0.8683,
+    "home_win_prob": 0.8684,
     "possessions": 64.2
    },
    "line": {
-    "margin": 14.0,
-    "total": 126.5,
-    "source": "consensus",
-    "first_margin": 14.0,
-    "first_total": 126.5,
-    "books": 3,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 2.1,
-     "take": "Hampton -14",
-     "cover": 0.5,
-     "model_cover": 0.584
-    },
-    "total": {
-     "gap": 3.0,
-     "take": "Over 126.5",
-     "cover": 0.513,
-     "model_cover": 0.584
-    },
-    "line_spread": {
-     "gap": -0.0,
-     "margin": 14.0,
-     "home_win_prob": 0.9052,
-     "take": "MD Eastern +14",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 2.5,
-     "total": 129.0,
-     "take": "Over 126.5",
-     "hist": {
-      "pct": 0.545,
-      "n": 3603,
-      "gap": "2-3 pts"
-     }
-    }
+   "result": {
+    "home": 58.0,
+    "away": 49.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1273,19 +808,19 @@
    "tv": "ESPN+",
    "venue": "Alico Arena",
    "neutral": false,
-   "state": "in",
-   "status": "16:47 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "FGCU",
    "away": "Tarleton St",
    "home_full": "Florida Gulf Coast Eagles",
    "away_full": "Tarleton State Texans",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-7",
-   "away_record": "8-4",
+   "home_record": "6-7",
+   "away_record": "8-5",
    "model": {
     "margin": 6.0,
-    "fair_margin": 4.6,
+    "fair_margin": 3.7,
     "total": 145.9,
     "home_points": 75.9,
     "away_points": 69.9,
@@ -1293,54 +828,23 @@
     "possessions": 70.1
    },
    "line": {
-    "margin": 1.5,
-    "total": 143.5,
-    "source": "consensus",
-    "first_margin": 1.5,
-    "first_total": 143.5,
-    "books": 3,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 6.0,
     "away": 7.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 3.1,
-     "take": "FGCU -1.5",
-     "cover": 0.5,
-     "model_cover": 0.622
-    },
-    "total": {
-     "gap": 2.4,
-     "take": "Over 143.5",
-     "cover": 0.51,
-     "model_cover": 0.567
-    },
-    "line_spread": {
-     "gap": 1.8,
-     "margin": 3.3,
-     "home_win_prob": 0.6284,
-     "take": "FGCU -1.5",
-     "hist": {
-      "pct": 0.543,
-      "n": 1899,
-      "gap": "1.5-2 pts"
-     }
-    },
-    "line_total": {
-     "gap": 1.4,
-     "total": 144.9,
-     "take": "Over 143.5",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
+   "result": {
+    "home": 99.0,
+    "away": 68.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1351,23 +855,23 @@
    "tv": "FloSports",
    "venue": "Trask Coliseum",
    "neutral": false,
-   "state": "in",
-   "status": "19:58 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "UNC Wilmington",
    "away": "Radford",
    "home_full": "UNC Wilmington Seahawks",
    "away_full": "Radford Highlanders",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "11-1",
-   "away_record": "6-7",
+   "home_record": "12-1",
+   "away_record": "6-8",
    "model": {
     "margin": 7.4,
-    "fair_margin": 12.2,
+    "fair_margin": 11.8,
     "total": 151.4,
     "home_points": 79.4,
     "away_points": 72.0,
-    "home_win_prob": 0.7568,
+    "home_win_prob": 0.7567,
     "possessions": 70.2
    },
    "line": {
@@ -1383,13 +887,16 @@
     "home": 7.0,
     "away": 4.0
    },
-   "result": null,
+   "result": {
+    "home": 92.0,
+    "away": 64.0
+   },
    "edge": {
     "spread": {
-     "gap": 1.7,
+     "gap": 1.3,
      "take": "UNC Wilmington -10.5",
-     "cover": 0.5,
-     "model_cover": 0.568
+     "cover": 0.501,
+     "model_cover": 0.551
     },
     "total": {
      "gap": 6.4,
@@ -1400,7 +907,7 @@
     "line_spread": {
      "gap": -0.6,
      "margin": 9.9,
-     "home_win_prob": 0.8307,
+     "home_win_prob": 0.8306,
      "take": "Radford +10.5",
      "hist": {
       "pct": 0.507,
@@ -1429,19 +936,19 @@
    "tv": "ESPN+, Patriot League TV",
    "venue": "Alumni Hall (Navy)",
    "neutral": false,
-   "state": "in",
-   "status": "15:24 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Navy",
    "away": "Presbyterian",
    "home_full": "Navy Midshipmen",
    "away_full": "Presbyterian Blue Hose",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "7-6",
-   "away_record": "5-7",
+   "home_record": "7-7",
+   "away_record": "6-7",
    "model": {
     "margin": 0.2,
-    "fair_margin": -3.4,
+    "fair_margin": -3.7,
     "total": 138.2,
     "home_points": 69.2,
     "away_points": 69.0,
@@ -1461,24 +968,27 @@
     "home": 6.0,
     "away": 4.0
    },
-   "result": null,
+   "result": {
+    "home": 60.0,
+    "away": 71.0
+   },
    "edge": {
     "spread": {
-     "gap": 1.1,
+     "gap": 0.8,
      "take": "Navy +4.5",
      "cover": 0.5,
-     "model_cover": 0.543
+     "model_cover": 0.531
     },
     "total": {
      "gap": 4.2,
      "take": "Over 134",
-     "cover": 0.519,
+     "cover": 0.518,
      "model_cover": 0.618
     },
     "line_spread": {
      "gap": 1.3,
      "margin": -3.2,
-     "home_win_prob": 0.3764,
+     "home_win_prob": 0.3761,
      "take": "Navy +4.5",
      "hist": {
       "pct": 0.524,
@@ -1507,19 +1017,19 @@
    "tv": "ESPN+",
    "venue": "Michael J. Hagan '85 Arena",
    "neutral": false,
-   "state": "in",
-   "status": "17:47 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Saint Joseph's",
    "away": "Coppin St",
    "home_full": "Saint Joseph's Hawks",
    "away_full": "Coppin State Eagles",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "3-11",
+   "home_record": "10-2",
+   "away_record": "3-12",
    "model": {
     "margin": 21.7,
-    "fair_margin": 22.8,
+    "fair_margin": 22.9,
     "total": 141.7,
     "home_points": 81.7,
     "away_points": 60.0,
@@ -1539,13 +1049,16 @@
     "home": 3.0,
     "away": 2.0
    },
-   "result": null,
+   "result": {
+    "home": 72.0,
+    "away": 56.0
+   },
    "edge": {
     "spread": {
-     "gap": -0.7,
+     "gap": -0.6,
      "take": "Coppin St +23.5",
      "cover": 0.5,
-     "model_cover": 0.527
+     "model_cover": 0.523
     },
     "total": {
      "gap": 4.7,
@@ -1556,7 +1069,7 @@
     "line_spread": {
      "gap": -0.0,
      "margin": 23.5,
-     "home_win_prob": 0.9775,
+     "home_win_prob": 0.9774,
      "take": "Coppin St +23.5",
      "hist": {
       "pct": 0.507,
@@ -1585,19 +1098,19 @@
    "tv": "ESPN+",
    "venue": "Yuengling Center",
    "neutral": false,
-   "state": "in",
-   "status": "15:53 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "South Florida",
    "away": "Kennesaw St",
    "home_full": "South Florida Bulls",
    "away_full": "Kennesaw State Owls",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "8-3",
+   "home_record": "8-5",
+   "away_record": "9-3",
    "model": {
     "margin": 12.2,
-    "fair_margin": 11.8,
+    "fair_margin": 11.3,
     "total": 161.4,
     "home_points": 86.8,
     "away_points": 74.6,
@@ -1617,13 +1130,16 @@
     "home": 3.0,
     "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 82.0,
+    "away": 90.0
+   },
    "edge": {
     "spread": {
-     "gap": 2.3,
+     "gap": 1.8,
      "take": "South Florida -9.5",
-     "cover": 0.5,
-     "model_cover": 0.592
+     "cover": 0.501,
+     "model_cover": 0.57
     },
     "total": {
      "gap": -1.3,
@@ -1634,7 +1150,7 @@
     "line_spread": {
      "gap": 0.0,
      "margin": 9.5,
-     "home_win_prob": 0.8224,
+     "home_win_prob": 0.8222,
      "take": "South Florida -9.5",
      "hist": {
       "pct": 0.507,
@@ -1643,7 +1159,7 @@
      }
     },
     "line_total": {
-     "gap": -0.5,
+     "gap": -0.4,
      "total": 162.3,
      "take": "Under 162.75",
      "hist": {
@@ -1663,19 +1179,19 @@
    "tv": "ESPN+",
    "venue": "Insight Credit Union Arena at Edmunds Center",
    "neutral": false,
-   "state": "in",
-   "status": "15:44 - 1st",
+   "state": "post",
+   "status": "Final/OT",
    "home": "Stetson",
    "away": "Abilene Chrstn",
    "home_full": "Stetson Hatters",
    "away_full": "Abilene Christian Wildcats",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "3-9",
-   "away_record": "7-5",
+   "home_record": "4-9",
+   "away_record": "7-6",
    "model": {
     "margin": 1.8,
-    "fair_margin": 2.2,
+    "fair_margin": 2.1,
     "total": 150.1,
     "home_points": 75.9,
     "away_points": 74.1,
@@ -1695,24 +1211,27 @@
     "home": 3.0,
     "away": 6.0
    },
-   "result": null,
+   "result": {
+    "home": 87.0,
+    "away": 84.0
+   },
    "edge": {
     "spread": {
-     "gap": 5.2,
+     "gap": 5.1,
      "take": "Stetson +3",
-     "cover": 0.499,
-     "model_cover": 0.696
+     "cover": 0.503,
+     "model_cover": 0.695
     },
     "total": {
      "gap": 0.6,
      "take": "Over 149.5",
      "cover": 0.503,
-     "model_cover": 0.516
+     "model_cover": 0.517
     },
     "line_spread": {
      "gap": 0.1,
      "margin": -2.9,
-     "home_win_prob": 0.3866,
+     "home_win_prob": 0.3863,
      "take": "Stetson +3",
      "hist": {
       "pct": 0.507,
@@ -1741,74 +1260,43 @@
    "tv": "ESPN+",
    "venue": "The Coliseum",
    "neutral": false,
-   "state": "in",
-   "status": "16:09 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "West Georgia",
    "away": "West Florida",
    "home_full": "West Georgia Wolves",
    "away_full": "West Florida Argonauts",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "4-8",
-   "away_record": "4-9",
+   "home_record": "5-8",
+   "away_record": "4-10",
    "model": {
     "margin": 3.0,
-    "fair_margin": 3.6,
+    "fair_margin": 3.1,
     "total": 151.1,
     "home_points": 77.1,
-    "away_points": 74.0,
+    "away_points": 74.1,
     "home_win_prob": 0.6136,
     "possessions": 71.7
    },
    "line": {
-    "margin": 1.5,
-    "total": 148.0,
-    "source": "consensus",
-    "first_margin": 1.5,
-    "first_total": 148.0,
-    "books": 3,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 2.1,
-     "take": "West Georgia -1.5",
-     "cover": 0.5,
-     "model_cover": 0.583
-    },
-    "total": {
-     "gap": 3.1,
-     "take": "Over 148",
-     "cover": 0.514,
-     "model_cover": 0.588
-    },
-    "line_spread": {
-     "gap": 0.7,
-     "margin": 2.2,
-     "home_win_prob": 0.5856,
-     "take": "West Georgia -1.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.3,
-     "total": 147.7,
-     "take": "Under 148",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 74.0,
+    "away": 66.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1819,19 +1307,19 @@
    "tv": "ESPN+",
    "venue": "McKenzie Arena",
    "neutral": false,
-   "state": "in",
-   "status": "16:08 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Chattanooga",
    "away": "Mercer",
    "home_full": "Chattanooga Mocs",
    "away_full": "Mercer Bears",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "6-7",
+   "home_record": "8-5",
+   "away_record": "7-7",
    "model": {
     "margin": 2.6,
-    "fair_margin": 3.8,
+    "fair_margin": 3.7,
     "total": 157.9,
     "home_points": 80.3,
     "away_points": 77.7,
@@ -1839,54 +1327,23 @@
     "possessions": 71.6
    },
    "line": {
-    "margin": 3.5,
-    "total": 158.75,
-    "source": "consensus",
-    "first_margin": 3.75,
-    "first_total": 158.75,
-    "books": 8,
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
     "steam": null
    },
    "rest": {
     "home": 3.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 0.3,
-     "take": "Chattanooga -3.5",
-     "cover": 0.5,
-     "model_cover": 0.512
-    },
-    "total": {
-     "gap": -0.8,
-     "take": "Under 158.75",
-     "cover": 0.504,
-     "model_cover": 0.523
-    },
-    "line_spread": {
-     "gap": 0.2,
-     "margin": 3.7,
-     "home_win_prob": 0.6447,
-     "take": "Chattanooga -3.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 0.3,
-     "total": 159.1,
-     "take": "Over 158.75",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 73.0,
+    "away": 79.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -1897,20 +1354,20 @@
    "tv": "ESPN+",
    "venue": "Convocation Center (OH)",
    "neutral": false,
-   "state": "in",
-   "status": "17:46 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Ohio",
    "away": "Buffalo",
    "home_full": "Ohio Bobcats",
    "away_full": "Buffalo Bulls",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "7-3",
-   "away_record": "5-6",
+   "home_record": "8-3",
+   "away_record": "5-7",
    "model": {
     "margin": 4.1,
-    "fair_margin": 4.9,
-    "total": 155.0,
+    "fair_margin": 5.1,
+    "total": 155.1,
     "home_points": 79.6,
     "away_points": 75.5,
     "home_win_prob": 0.6534,
@@ -1929,16 +1386,19 @@
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 79.0,
+    "away": 73.0
+   },
    "edge": {
     "spread": {
-     "gap": -0.6,
+     "gap": -0.4,
      "take": "Buffalo +5.5",
      "cover": 0.5,
-     "model_cover": 0.522
+     "model_cover": 0.517
     },
     "total": {
-     "gap": 0.0,
+     "gap": 0.1,
      "take": "Over 155",
      "cover": 0.5,
      "model_cover": 0.501
@@ -1946,7 +1406,7 @@
     "line_spread": {
      "gap": -0.8,
      "margin": 4.7,
-     "home_win_prob": 0.6805,
+     "home_win_prob": 0.6803,
      "take": "Buffalo +5.5",
      "hist": {
       "pct": 0.507,
@@ -1975,20 +1435,20 @@
    "tv": "ESPN+",
    "venue": "James A. Rhodes Arena",
    "neutral": false,
-   "state": "in",
-   "status": "16:19 - 1st",
+   "state": "post",
+   "status": "Final",
    "home": "Akron",
    "away": "Bowling Green",
    "home_full": "Akron Zips",
    "away_full": "Bowling Green Falcons",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "5-5",
+   "home_record": "9-3",
+   "away_record": "5-6",
    "model": {
     "margin": 11.7,
-    "fair_margin": 11.6,
-    "total": 151.0,
+    "fair_margin": 10.8,
+    "total": 151.1,
     "home_points": 81.4,
     "away_points": 69.7,
     "home_win_prob": 0.8584,
@@ -2007,24 +1467,27 @@
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 91.0,
+    "away": 77.0
+   },
    "edge": {
     "spread": {
-     "gap": 2.8,
+     "gap": 2.0,
      "take": "Akron -8.75",
-     "cover": 0.5,
-     "model_cover": 0.612
+     "cover": 0.501,
+     "model_cover": 0.581
     },
     "total": {
-     "gap": 1.5,
+     "gap": 1.6,
      "take": "Over 149.5",
      "cover": 0.507,
      "model_cover": 0.544
     },
     "line_spread": {
      "gap": 1.1,
-     "margin": 9.9,
-     "home_win_prob": 0.8298,
+     "margin": 9.8,
+     "home_win_prob": 0.8296,
      "take": "Akron -8.75",
      "hist": {
       "pct": 0.524,
@@ -2053,19 +1516,19 @@
    "tv": "USA Net",
    "venue": "Strahan Arena at the University Events Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 2:30 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Texas St",
    "away": "Texas Southern",
    "home_full": "Texas State Bobcats",
    "away_full": "Texas Southern Tigers",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "13-2",
-   "away_record": "1-10",
+   "home_record": "14-2",
+   "away_record": "1-11",
    "model": {
     "margin": 21.3,
-    "fair_margin": 21.9,
+    "fair_margin": 21.7,
     "total": 150.6,
     "home_points": 85.9,
     "away_points": 64.7,
@@ -2085,13 +1548,16 @@
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 102.0,
+    "away": 55.0
+   },
    "edge": {
     "spread": {
-     "gap": 0.9,
+     "gap": 0.7,
      "take": "Texas St -21",
      "cover": 0.5,
-     "model_cover": 0.536
+     "model_cover": 0.527
     },
     "total": {
      "gap": 7.1,
@@ -2131,23 +1597,23 @@
    "tv": "Peacock",
    "venue": "Rec Hall",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 2:30 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Penn State",
    "away": "Lafayette",
    "home_full": "Penn State Nittany Lions",
    "away_full": "Lafayette Leopards",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "5-7",
+   "home_record": "9-4",
+   "away_record": "5-8",
    "model": {
     "margin": 14.4,
-    "fair_margin": 14.4,
+    "fair_margin": 14.6,
     "total": 148.7,
     "home_points": 81.6,
     "away_points": 67.1,
-    "home_win_prob": 0.9031,
+    "home_win_prob": 0.903,
     "possessions": 69.5
    },
    "line": {
@@ -2163,13 +1629,16 @@
     "home": 3.0,
     "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 68.0,
+    "away": 45.0
+   },
    "edge": {
     "spread": {
-     "gap": -1.1,
+     "gap": -0.9,
      "take": "Lafayette +15.5",
-     "cover": 0.5,
-     "model_cover": 0.542
+     "cover": 0.501,
+     "model_cover": 0.534
     },
     "total": {
      "gap": -2.3,
@@ -2180,7 +1649,7 @@
     "line_spread": {
      "gap": -0.8,
      "margin": 14.7,
-     "home_win_prob": 0.9142,
+     "home_win_prob": 0.9141,
      "take": "Lafayette +15.5",
      "hist": {
       "pct": 0.507,
@@ -2204,28 +1673,28 @@
   {
    "game_id": "401912714",
    "date_pt": "2026-12-19",
-   "ts": 1797708600,
-   "when": "11:30 AM PT",
+   "ts": 1797709500,
+   "when": "11:45 AM PT",
    "tv": "CBS",
    "venue": "Madison Square Garden",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 2:30 PM EST",
-   "home": "Kentucky",
-   "away": "North Carolina",
-   "home_full": "Kentucky Wildcats",
-   "away_full": "North Carolina Tar Heels",
+   "state": "post",
+   "status": "Final",
+   "home": "North Carolina",
+   "away": "Kentucky",
+   "home_full": "North Carolina Tar Heels",
+   "away_full": "Kentucky Wildcats",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-3",
-   "away_record": "8-3",
+   "home_record": "8-4",
+   "away_record": "9-3",
    "model": {
-    "margin": 0.2,
-    "fair_margin": 2.1,
+    "margin": 1.3,
+    "fair_margin": -0.5,
     "total": 149.8,
-    "home_points": 75.0,
-    "away_points": 74.8,
-    "home_win_prob": 0.5052,
+    "home_points": 75.5,
+    "away_points": 74.3,
+    "home_win_prob": 0.5478,
     "possessions": 71.0
    },
    "line": {
@@ -2238,16 +1707,19 @@
     "steam": null
    },
    "rest": {
-    "home": 7.0,
-    "away": 4.0
+    "home": 4.0,
+    "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 74.0,
+    "away": 105.0
+   },
    "edge": {
     "spread": {
-     "gap": 2.1,
+     "gap": -0.5,
      "take": "Kentucky PK",
      "cover": 0.5,
-     "model_cover": 0.582
+     "model_cover": 0.521
     },
     "total": {
      "gap": -0.7,
@@ -2256,9 +1728,9 @@
      "model_cover": 0.519
     },
     "line_spread": {
-     "gap": -0.0,
-     "margin": -0.0,
-     "home_win_prob": 0.4982,
+     "gap": 0.3,
+     "margin": 0.3,
+     "home_win_prob": 0.5107,
      "take": "North Carolina PK",
      "hist": {
       "pct": 0.507,
@@ -2267,8 +1739,8 @@
      }
     },
     "line_total": {
-     "gap": 1.0,
-     "total": 151.5,
+     "gap": 1.1,
+     "total": 151.6,
      "take": "Over 150.5",
      "hist": {
       "pct": 0.517,
@@ -2280,50 +1752,6 @@
    "flags": []
   },
   {
-   "game_id": "401926738",
-   "date_pt": "2026-12-19",
-   "ts": 1797710400,
-   "when": "12:00 PM PT",
-   "tv": "ESPN+",
-   "venue": "Kathleen and Tom Elam Center",
-   "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
-   "home": "UT Martin",
-   "away": "Champ Chrstn",
-   "home_full": "UT Martin Skyhawks",
-   "away_full": "Champion Christian Tigers",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "8-6",
-   "away_record": null,
-   "model": {
-    "margin": 44.4,
-    "fair_margin": 44.0,
-    "total": 155.1,
-    "home_points": 99.7,
-    "away_points": 55.3,
-    "home_win_prob": 0.999,
-    "possessions": 75.1
-   },
-   "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
-    "first_margin": null,
-    "first_total": null,
-    "books": null,
-    "steam": null
-   },
-   "rest": {
-    "home": 3.0,
-    "away": 7.0
-   },
-   "result": null,
-   "edge": {},
-   "flags": []
-  },
-  {
    "game_id": "401922052",
    "date_pt": "2026-12-19",
    "ts": 1797710400,
@@ -2331,19 +1759,19 @@
    "tv": "ESPN+",
    "venue": "Joan Perry Brock Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Longwood",
    "away": "Morgan St",
    "home_full": "Longwood Lancers",
    "away_full": "Morgan State Bears",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "7-6",
-   "away_record": "4-8",
+   "home_record": "8-6",
+   "away_record": "4-9",
    "model": {
     "margin": 14.5,
-    "fair_margin": 14.5,
+    "fair_margin": 14.2,
     "total": 159.5,
     "home_points": 87.0,
     "away_points": 72.5,
@@ -2363,19 +1791,22 @@
     "home": 3.0,
     "away": 4.0
    },
-   "result": null,
+   "result": {
+    "home": 90.0,
+    "away": 68.0
+   },
    "edge": {
     "spread": {
-     "gap": 1.0,
+     "gap": 0.7,
      "take": "Longwood -13.5",
      "cover": 0.5,
-     "model_cover": 0.539
+     "model_cover": 0.53
     },
     "total": {
      "gap": -2.5,
      "take": "Under 162",
      "cover": 0.511,
-     "model_cover": 0.572
+     "model_cover": 0.571
     },
     "line_spread": {
      "gap": 0.7,
@@ -2409,19 +1840,19 @@
    "tv": "ESPN+",
    "venue": "Hamilton Gymnasium",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Denver",
    "away": "Rice",
    "home_full": "Denver Pioneers",
    "away_full": "Rice Owls",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "5-9",
-   "away_record": "9-3",
+   "home_record": "6-9",
+   "away_record": "9-4",
    "model": {
     "margin": 0.7,
-    "fair_margin": 1.7,
+    "fair_margin": 0.7,
     "total": 143.8,
     "home_points": 72.2,
     "away_points": 71.5,
@@ -2441,13 +1872,16 @@
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 83.0,
+    "away": 81.0
+   },
    "edge": {
     "spread": {
-     "gap": 3.2,
+     "gap": 2.2,
      "take": "Denver +1.5",
-     "cover": 0.5,
-     "model_cover": 0.625
+     "cover": 0.501,
+     "model_cover": 0.588
     },
     "total": {
      "gap": -3.5,
@@ -2458,7 +1892,7 @@
     "line_spread": {
      "gap": -0.3,
      "margin": -1.8,
-     "home_win_prob": 0.4288,
+     "home_win_prob": 0.4285,
      "take": "Rice -1.5",
      "hist": {
       "pct": 0.507,
@@ -2487,19 +1921,19 @@
    "tv": "Summit League Network, Midco Sports Plus",
    "venue": "Swinney Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final/OT",
    "home": "Kansas City",
    "away": "Lindenwood",
    "home_full": "Kansas City Roos",
    "away_full": "Lindenwood Lions",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "7-7",
-   "away_record": "6-7",
+   "home_record": "8-7",
+   "away_record": "6-8",
    "model": {
     "margin": -1.2,
-    "fair_margin": 3.9,
+    "fair_margin": 4.5,
     "total": 146.5,
     "home_points": 72.7,
     "away_points": 73.8,
@@ -2507,9 +1941,9 @@
     "possessions": 70.5
    },
    "line": {
-    "margin": 5.5,
-    "total": 148.5,
-    "source": "DraftKings",
+    "margin": null,
+    "total": null,
+    "source": "",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -2519,42 +1953,11 @@
     "home": 7.0,
     "away": 4.0
    },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": -1.6,
-     "take": "Lindenwood +5.5",
-     "cover": 0.5,
-     "model_cover": 0.563
-    },
-    "total": {
-     "gap": -2.0,
-     "take": "Under 148.5",
-     "cover": 0.509,
-     "model_cover": 0.556
-    },
-    "line_spread": {
-     "gap": -2.0,
-     "margin": 3.5,
-     "home_win_prob": 0.6375,
-     "take": "Lindenwood +5.5",
-     "hist": {
-      "pct": 0.543,
-      "n": 1899,
-      "gap": "1.5-2 pts"
-     }
-    },
-    "line_total": {
-     "gap": -0.5,
-     "total": 148.0,
-     "take": "Under 148.5",
-     "hist": {
-      "pct": 0.506,
-      "n": 16716,
-      "gap": "0-1 pts"
-     }
-    }
+   "result": {
+    "home": 80.0,
+    "away": 75.0
    },
+   "edge": {},
    "flags": []
   },
   {
@@ -2565,19 +1968,19 @@
    "tv": "ESPN+",
    "venue": "NIU Convocation Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "N Illinois",
    "away": "E Illinois",
    "home_full": "Northern Illinois Huskies",
    "away_full": "Eastern Illinois Panthers",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "3-10",
+   "home_record": "9-4",
+   "away_record": "3-11",
    "model": {
     "margin": 12.4,
-    "fair_margin": 16.3,
+    "fair_margin": 15.8,
     "total": 137.7,
     "home_points": 75.1,
     "away_points": 62.6,
@@ -2597,13 +2000,16 @@
     "home": 7.0,
     "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 73.0,
+    "away": 54.0
+   },
    "edge": {
     "spread": {
-     "gap": 1.8,
+     "gap": 1.3,
      "take": "N Illinois -14.5",
-     "cover": 0.5,
-     "model_cover": 0.571
+     "cover": 0.501,
+     "model_cover": 0.553
     },
     "total": {
      "gap": 0.2,
@@ -2623,8 +2029,8 @@
      }
     },
     "line_total": {
-     "gap": -0.3,
-     "total": 137.2,
+     "gap": -0.2,
+     "total": 137.3,
      "take": "Under 137.5",
      "hist": {
       "pct": 0.506,
@@ -2643,19 +2049,19 @@
    "tv": "SECN+",
    "venue": "Propst Arena",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Mississippi St",
    "away": "VCU",
    "home_full": "Mississippi State Bulldogs",
    "away_full": "VCU Rams",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "8-4",
-   "away_record": "9-2",
+   "home_record": "9-4",
+   "away_record": "9-3",
    "model": {
     "margin": 0.6,
-    "fair_margin": -1.2,
+    "fair_margin": -1.3,
     "total": 144.4,
     "home_points": 72.5,
     "away_points": 71.9,
@@ -2675,13 +2081,16 @@
     "home": 4.0,
     "away": 4.0
    },
-   "result": null,
+   "result": {
+    "home": 90.0,
+    "away": 86.0
+   },
    "edge": {
     "spread": {
-     "gap": 0.3,
+     "gap": 0.2,
      "take": "Mississippi St +1.5",
      "cover": 0.5,
-     "model_cover": 0.511
+     "model_cover": 0.509
     },
     "total": {
      "gap": -1.1,
@@ -2692,7 +2101,7 @@
     "line_spread": {
      "gap": 0.3,
      "margin": -1.2,
-     "home_win_prob": 0.4537,
+     "home_win_prob": 0.4534,
      "take": "Mississippi St +1.5",
      "hist": {
       "pct": 0.507,
@@ -2721,19 +2130,19 @@
    "tv": "ESPN+",
    "venue": "F&M Bank Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Austin Peay",
    "away": "Bellarmine",
    "home_full": "Austin Peay Governors",
    "away_full": "Bellarmine Knights",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "4-7",
-   "away_record": "7-7",
+   "home_record": "4-8",
+   "away_record": "8-7",
    "model": {
     "margin": 3.6,
-    "fair_margin": 6.1,
+    "fair_margin": 6.3,
     "total": 145.2,
     "home_points": 74.4,
     "away_points": 70.8,
@@ -2753,13 +2162,16 @@
     "home": 4.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 65.0,
+    "away": 72.0
+   },
    "edge": {
     "spread": {
-     "gap": -0.4,
+     "gap": -0.2,
      "take": "Bellarmine +6.5",
      "cover": 0.5,
-     "model_cover": 0.515
+     "model_cover": 0.509
     },
     "total": {
      "gap": 0.2,
@@ -2770,7 +2182,7 @@
     "line_spread": {
      "gap": -0.6,
      "margin": 5.9,
-     "home_win_prob": 0.7199,
+     "home_win_prob": 0.7197,
      "take": "Bellarmine +6.5",
      "hist": {
       "pct": 0.507,
@@ -2799,19 +2211,19 @@
    "tv": "ESPN+",
    "venue": "Reed Green Coliseum",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Southern Miss",
    "away": "James Madison",
    "home_full": "Southern Miss Golden Eagles",
    "away_full": "James Madison Dukes",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "6-7",
-   "away_record": "8-4",
+   "home_record": "6-8",
+   "away_record": "9-4",
    "model": {
     "margin": -3.8,
-    "fair_margin": -5.1,
+    "fair_margin": -5.0,
     "total": 154.3,
     "home_points": 75.2,
     "away_points": 79.1,
@@ -2831,24 +2243,27 @@
     "home": 5.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 55.0,
+    "away": 83.0
+   },
    "edge": {
     "spread": {
-     "gap": -0.6,
+     "gap": -0.5,
      "take": "James Madison -4.5",
      "cover": 0.5,
-     "model_cover": 0.522
+     "model_cover": 0.518
     },
     "total": {
      "gap": 1.8,
      "take": "Over 152.5",
      "cover": 0.508,
-     "model_cover": 0.551
+     "model_cover": 0.552
     },
     "line_spread": {
      "gap": 0.2,
      "margin": -4.3,
-     "home_win_prob": 0.3331,
+     "home_win_prob": 0.3329,
      "take": "Southern Miss +4.5",
      "hist": {
       "pct": 0.507,
@@ -2877,20 +2292,20 @@
    "tv": "ESPN+",
    "venue": "First National Bank Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "home": "Arkansas St",
    "away": "GA Southern",
    "home_full": "Arkansas State Red Wolves",
    "away_full": "Georgia Southern Eagles",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "10-3",
-   "away_record": "5-9",
+   "home_record": "11-3",
+   "away_record": "5-10",
    "model": {
     "margin": 12.5,
     "fair_margin": 13.9,
-    "total": 171.7,
+    "total": 171.8,
     "home_points": 92.1,
     "away_points": 79.6,
     "home_win_prob": 0.8739,
@@ -2909,16 +2324,19 @@
     "home": 3.0,
     "away": 3.0
    },
-   "result": null,
+   "result": {
+    "home": 93.0,
+    "away": 69.0
+   },
    "edge": {
     "spread": {
      "gap": 0.4,
      "take": "Arkansas St -13.5",
      "cover": 0.5,
-     "model_cover": 0.517
+     "model_cover": 0.514
     },
     "total": {
-     "gap": -4.8,
+     "gap": -4.7,
      "take": "Under 176.5",
      "cover": 0.521,
      "model_cover": 0.632
@@ -2926,7 +2344,7 @@
     "line_spread": {
      "gap": -0.2,
      "margin": 13.3,
-     "home_win_prob": 0.8953,
+     "home_win_prob": 0.8952,
      "take": "GA Southern +13.5",
      "hist": {
       "pct": 0.507,
@@ -2955,45 +2373,48 @@
    "tv": "FS1",
    "venue": "Gainbridge Fieldhouse",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 3:00 PM EST",
-   "home": "Georgia Tech",
-   "away": "Butler",
-   "home_full": "Georgia Tech Yellow Jackets",
-   "away_full": "Butler Bulldogs",
+   "state": "post",
+   "status": "Final",
+   "home": "Butler",
+   "away": "Georgia Tech",
+   "home_full": "Butler Bulldogs",
+   "away_full": "Georgia Tech Yellow Jackets",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "7-5",
-   "away_record": "7-5",
+   "home_record": "8-5",
+   "away_record": "7-6",
    "model": {
-    "margin": -8.4,
-    "fair_margin": -6.2,
+    "margin": 9.8,
+    "fair_margin": 8.1,
     "total": 158.6,
-    "home_points": 75.1,
-    "away_points": 83.5,
-    "home_win_prob": 0.2146,
+    "home_points": 84.2,
+    "away_points": 74.4,
+    "home_win_prob": 0.819,
     "possessions": 75.6
    },
    "line": {
-    "margin": -9.5,
+    "margin": 9.5,
     "total": 164.5,
     "source": "consensus",
-    "first_margin": -9.5,
+    "first_margin": 9.5,
     "first_total": 164.5,
     "books": 8,
     "steam": null
    },
    "rest": {
-    "home": 7.0,
-    "away": 3.0
+    "home": 3.0,
+    "away": 7.0
    },
-   "result": null,
+   "result": {
+    "home": 76.0,
+    "away": 68.0
+   },
    "edge": {
     "spread": {
-     "gap": 3.3,
+     "gap": -1.4,
      "take": "Georgia Tech +9.5",
-     "cover": 0.5,
-     "model_cover": 0.629
+     "cover": 0.501,
+     "model_cover": 0.556
     },
     "total": {
      "gap": -5.9,
@@ -3002,9 +2423,9 @@
      "model_cover": 0.663
     },
     "line_spread": {
-     "gap": -1.2,
-     "margin": -10.7,
-     "home_win_prob": 0.1519,
+     "gap": 1.4,
+     "margin": 10.9,
+     "home_win_prob": 0.8527,
      "take": "Butler -9.5",
      "hist": {
       "pct": 0.524,
@@ -3026,84 +2447,6 @@
    "flags": []
   },
   {
-   "game_id": "401920768",
-   "date_pt": "2026-12-19",
-   "ts": 1797712200,
-   "when": "12:30 PM PT",
-   "tv": "ESPN+",
-   "venue": "Gentry Center",
-   "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 3:30 PM EST",
-   "home": "Tennessee St",
-   "away": "Alabama A&M",
-   "home_full": "Tennessee State Tigers",
-   "away_full": "Alabama A&M Bulldogs",
-   "home_rank": null,
-   "away_rank": null,
-   "home_record": "6-4",
-   "away_record": "6-5",
-   "model": {
-    "margin": 15.5,
-    "fair_margin": 14.0,
-    "total": 155.7,
-    "home_points": 85.6,
-    "away_points": 70.1,
-    "home_win_prob": 0.9163,
-    "possessions": 75.5
-   },
-   "line": {
-    "margin": 14.0,
-    "total": 148.0,
-    "source": "consensus",
-    "first_margin": 14.0,
-    "first_total": 148.0,
-    "books": 3,
-    "steam": null
-   },
-   "rest": {
-    "home": 7.0,
-    "away": 6.0
-   },
-   "result": null,
-   "edge": {
-    "spread": {
-     "gap": 0.0,
-     "take": "Tennessee St -14",
-     "cover": 0.5,
-     "model_cover": 0.501
-    },
-    "total": {
-     "gap": 7.7,
-     "take": "Over 148",
-     "cover": 0.534,
-     "model_cover": 0.707
-    },
-    "line_spread": {
-     "gap": 1.0,
-     "margin": 15.0,
-     "home_win_prob": 0.9184,
-     "take": "Tennessee St -14",
-     "hist": {
-      "pct": 0.524,
-      "n": 4659,
-      "gap": "1-1.5 pts"
-     }
-    },
-    "line_total": {
-     "gap": 1.9,
-     "total": 149.9,
-     "take": "Over 148",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
-   },
-   "flags": []
-  },
-  {
    "game_id": "401920081",
    "date_pt": "2026-12-19",
    "ts": 1797712200,
@@ -3111,45 +2454,45 @@
    "tv": "",
    "venue": "CFG Bank Arena",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 3:30 PM EST",
-   "home": "George Mason",
-   "away": "Towson",
-   "home_full": "George Mason Patriots",
-   "away_full": "Towson Tigers",
+   "state": "in",
+   "status": "4:25 - 2nd",
+   "home": "Towson",
+   "away": "George Mason",
+   "home_full": "Towson Tigers",
+   "away_full": "George Mason Patriots",
    "home_rank": null,
    "away_rank": null,
-   "home_record": "9-2",
-   "away_record": "7-4",
+   "home_record": "7-4",
+   "away_record": "9-2",
    "model": {
-    "margin": 7.3,
-    "fair_margin": 7.4,
+    "margin": -5.9,
+    "fair_margin": -6.0,
     "total": 130.0,
-    "home_points": 68.7,
-    "away_points": 61.4,
-    "home_win_prob": 0.7553,
+    "home_points": 62.1,
+    "away_points": 68.0,
+    "home_win_prob": 0.2861,
     "possessions": 65.4
    },
    "line": {
-    "margin": 6.75,
+    "margin": -6.75,
     "total": 129.5,
     "source": "consensus",
-    "first_margin": 6.0,
+    "first_margin": -6.0,
     "first_total": 129.5,
     "books": 8,
     "steam": null
    },
    "rest": {
-    "home": 7.0,
-    "away": 5.0
+    "home": 5.0,
+    "away": 7.0
    },
    "result": null,
    "edge": {
     "spread": {
      "gap": 0.7,
-     "take": "George Mason -6.75",
+     "take": "Towson +6.75",
      "cover": 0.5,
-     "model_cover": 0.527
+     "model_cover": 0.529
     },
     "total": {
      "gap": 0.5,
@@ -3158,9 +2501,9 @@
      "model_cover": 0.515
     },
     "line_spread": {
-     "gap": 0.3,
-     "margin": 7.0,
-     "home_win_prob": 0.7551,
+     "gap": -0.0,
+     "margin": -6.8,
+     "home_win_prob": 0.2516,
      "take": "George Mason -6.75",
      "hist": {
       "pct": 0.507,
@@ -3189,8 +2532,8 @@
    "tv": "CW",
    "venue": "Mortgage Matchup Center",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 3:30 PM EST",
+   "state": "in",
+   "status": "3:46 - 2nd",
    "home": "UNLV",
    "away": "SMU",
    "home_full": "UNLV Rebels",
@@ -3227,7 +2570,7 @@
      "gap": 0.6,
      "take": "UNLV +7.5",
      "cover": 0.5,
-     "model_cover": 0.524
+     "model_cover": 0.525
     },
     "total": {
      "gap": 0.2,
@@ -3238,7 +2581,7 @@
     "line_spread": {
      "gap": -0.5,
      "margin": -8.0,
-     "home_win_prob": 0.2181,
+     "home_win_prob": 0.2179,
      "take": "SMU -7.5",
      "hist": {
       "pct": 0.507,
@@ -3267,8 +2610,8 @@
    "tv": "ESPN2",
    "venue": "First Horizon Coliseum",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 3:45 PM EST",
+   "state": "in",
+   "status": "3:38 - 2nd",
    "home": "Wake Forest",
    "away": "West Virginia",
    "home_full": "Wake Forest Demon Deacons",
@@ -3304,19 +2647,19 @@
     "spread": {
      "gap": 1.4,
      "take": "Wake Forest +6.5",
-     "cover": 0.5,
+     "cover": 0.501,
      "model_cover": 0.557
     },
     "total": {
      "gap": -2.0,
      "take": "Under 142.5",
      "cover": 0.509,
-     "model_cover": 0.558
+     "model_cover": 0.557
     },
     "line_spread": {
      "gap": -0.8,
      "margin": -7.3,
-     "home_win_prob": 0.2363,
+     "home_win_prob": 0.2361,
      "take": "West Virginia -6.5",
      "hist": {
       "pct": 0.507,
@@ -3345,8 +2688,8 @@
    "tv": "ESPN+",
    "venue": "John J. Lee Amphitheater",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "3:42 - 2nd",
    "home": "Yale",
    "away": "St Joseph BKN",
    "home_full": "Yale Bulldogs",
@@ -3389,8 +2732,8 @@
    "tv": "FloSports",
    "venue": "Daskalakis Athletic Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "14:17 - 2nd",
    "home": "Drexel",
    "away": "UAlbany",
    "home_full": "Drexel Dragons",
@@ -3427,18 +2770,18 @@
      "gap": 0.5,
      "take": "Drexel -9",
      "cover": 0.5,
-     "model_cover": 0.521
+     "model_cover": 0.52
     },
     "total": {
      "gap": 5.9,
      "take": "Over 137.5",
-     "cover": 0.526,
+     "cover": 0.525,
      "model_cover": 0.661
     },
     "line_spread": {
      "gap": 0.1,
      "margin": 9.1,
-     "home_win_prob": 0.8125,
+     "home_win_prob": 0.8123,
      "take": "Drexel -9",
      "hist": {
       "pct": 0.507,
@@ -3467,8 +2810,8 @@
    "tv": "ESPN+",
    "venue": "CB&S Bank Arena at Flowers Hall",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "11:55 - 2nd",
    "home": "North Alabama",
    "away": "Queens",
    "home_full": "North Alabama Lions",
@@ -3504,19 +2847,19 @@
     "spread": {
      "gap": 1.4,
      "take": "North Alabama +6.5",
-     "cover": 0.5,
-     "model_cover": 0.558
+     "cover": 0.501,
+     "model_cover": 0.556
     },
     "total": {
      "gap": -1.5,
      "take": "Under 164.5",
      "cover": 0.507,
-     "model_cover": 0.544
+     "model_cover": 0.543
     },
     "line_spread": {
      "gap": 0.0,
      "margin": -6.5,
-     "home_win_prob": 0.261,
+     "home_win_prob": 0.2608,
      "take": "North Alabama +6.5",
      "hist": {
       "pct": 0.507,
@@ -3545,8 +2888,8 @@
    "tv": "ESPN",
    "venue": "Bridgestone Arena",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "11:30 - 2nd",
    "home": "Auburn",
    "away": "Wisconsin",
    "home_full": "Auburn Tigers",
@@ -3582,19 +2925,19 @@
     "spread": {
      "gap": 1.7,
      "take": "Auburn -6.5",
-     "cover": 0.5,
-     "model_cover": 0.567
+     "cover": 0.501,
+     "model_cover": 0.569
     },
     "total": {
      "gap": 0.5,
      "take": "Over 144.5",
      "cover": 0.502,
-     "model_cover": 0.514
+     "model_cover": 0.515
     },
     "line_spread": {
-     "gap": -0.0,
-     "margin": 6.5,
-     "home_win_prob": 0.7379,
+     "gap": -0.1,
+     "margin": 6.4,
+     "home_win_prob": 0.7376,
      "take": "Wisconsin +6.5",
      "hist": {
       "pct": 0.507,
@@ -3623,8 +2966,8 @@
    "tv": "ESPN+",
    "venue": "Cajundome",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "11:38 - 2nd",
    "home": "Louisiana",
    "away": "Marshall",
    "home_full": "Louisiana Ragin' Cajuns",
@@ -3635,7 +2978,7 @@
    "away_record": "7-5",
    "model": {
     "margin": -6.9,
-    "fair_margin": -3.2,
+    "fair_margin": -3.3,
     "total": 140.7,
     "home_points": 66.9,
     "away_points": 73.8,
@@ -3658,22 +3001,22 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.3,
+     "gap": 0.2,
      "take": "Louisiana +3.5",
      "cover": 0.5,
-     "model_cover": 0.51
+     "model_cover": 0.509
     },
     "total": {
      "gap": 6.2,
      "take": "Over 134.5",
-     "cover": 0.528,
+     "cover": 0.527,
      "model_cover": 0.671
     },
     "line_spread": {
-     "gap": 0.0,
+     "gap": -0.0,
      "margin": -3.5,
-     "home_win_prob": 0.3638,
-     "take": "Louisiana +3.5",
+     "home_win_prob": 0.3635,
+     "take": "Marshall -3.5",
      "hist": {
       "pct": 0.507,
       "n": 23467,
@@ -3701,8 +3044,8 @@
    "tv": "ESPN+",
    "venue": "Thomas Assembly Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "7:37 - 2nd",
    "home": "Louisiana Tech",
    "away": "App State",
    "home_full": "Louisiana Tech Bulldogs",
@@ -3717,13 +3060,13 @@
     "total": 132.3,
     "home_points": 65.0,
     "away_points": 67.3,
-    "home_win_prob": 0.4125,
+    "home_win_prob": 0.4124,
     "possessions": 63.8
    },
    "line": {
-    "margin": 2.5,
-    "total": 130.5,
-    "source": "DraftKings",
+    "margin": null,
+    "total": null,
+    "source": "",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -3734,41 +3077,7 @@
     "away": 6.0
    },
    "result": null,
-   "edge": {
-    "spread": {
-     "gap": -5.1,
-     "take": "App State +2.5",
-     "cover": 0.499,
-     "model_cover": 0.693
-    },
-    "total": {
-     "gap": 1.8,
-     "take": "Over 130.5",
-     "cover": 0.508,
-     "model_cover": 0.551
-    },
-    "line_spread": {
-     "gap": 0.2,
-     "margin": 2.7,
-     "home_win_prob": 0.6067,
-     "take": "Louisiana Tech -2.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": 2.4,
-     "total": 132.9,
-     "take": "Over 130.5",
-     "hist": {
-      "pct": 0.545,
-      "n": 3603,
-      "gap": "2-3 pts"
-     }
-    }
-   },
+   "edge": {},
    "flags": []
   },
   {
@@ -3779,8 +3088,8 @@
    "tv": "ESPN+",
    "venue": "Timmons Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "10:45 - 2nd",
    "home": "Furman",
    "away": "W Carolina",
    "home_full": "Furman Paladins",
@@ -3791,11 +3100,11 @@
    "away_record": "6-6",
    "model": {
     "margin": 3.5,
-    "fair_margin": 2.8,
+    "fair_margin": 2.9,
     "total": 151.1,
     "home_points": 77.3,
     "away_points": 73.8,
-    "home_win_prob": 0.6318,
+    "home_win_prob": 0.6319,
     "possessions": 69.3
    },
    "line": {
@@ -3814,10 +3123,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -3.7,
+     "gap": -3.6,
      "take": "W Carolina +6.5",
-     "cover": 0.499,
-     "model_cover": 0.643
+     "cover": 0.502,
+     "model_cover": 0.641
     },
     "total": {
      "gap": 1.6,
@@ -3828,7 +3137,7 @@
     "line_spread": {
      "gap": -0.8,
      "margin": 5.7,
-     "home_win_prob": 0.7127,
+     "home_win_prob": 0.7125,
      "take": "W Carolina +6.5",
      "hist": {
       "pct": 0.507,
@@ -3857,8 +3166,8 @@
    "tv": "ESPN+",
    "venue": "Freedom Hall (TN)",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:00 PM EST",
+   "state": "in",
+   "status": "8:45 - 2nd",
    "home": "ETSU",
    "away": "UNC Greensboro",
    "home_full": "East Tennessee State Buccaneers",
@@ -3869,7 +3178,7 @@
    "away_record": "4-8",
    "model": {
     "margin": 9.8,
-    "fair_margin": 8.8,
+    "fair_margin": 8.7,
     "total": 145.5,
     "home_points": 77.6,
     "away_points": 67.9,
@@ -3892,10 +3201,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.7,
+     "gap": -0.8,
      "take": "UNC Greensboro +9.5",
      "cover": 0.5,
-     "model_cover": 0.529
+     "model_cover": 0.53
     },
     "total": {
      "gap": 3.0,
@@ -3906,7 +3215,7 @@
     "line_spread": {
      "gap": 0.4,
      "margin": 9.9,
-     "home_win_prob": 0.8308,
+     "home_win_prob": 0.8306,
      "take": "ETSU -9.5",
      "hist": {
       "pct": 0.507,
@@ -3935,8 +3244,8 @@
    "tv": "NBCSN",
    "venue": "Pauley Pavilion",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "UCLA",
    "away": "Quinnipiac",
    "home_full": "UCLA Bruins",
@@ -3972,14 +3281,14 @@
     "spread": {
      "gap": -1.3,
      "take": "Quinnipiac +33.5",
-     "cover": 0.5,
-     "model_cover": 0.551
+     "cover": 0.501,
+     "model_cover": 0.552
     },
     "total": {
      "gap": 1.3,
      "take": "Over 147",
      "cover": 0.506,
-     "model_cover": 0.537
+     "model_cover": 0.538
     },
     "line_spread": {
      "gap": -0.4,
@@ -4013,8 +3322,8 @@
    "tv": "Peacock",
    "venue": "Galen Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "USC",
    "away": "Jacksonville",
    "home_full": "USC Trojans",
@@ -4025,7 +3334,7 @@
    "away_record": "4-9",
    "model": {
     "margin": 25.5,
-    "fair_margin": 26.6,
+    "fair_margin": 26.7,
     "total": 149.7,
     "home_points": 87.6,
     "away_points": 62.1,
@@ -4048,10 +3357,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.9,
+     "gap": -0.8,
      "take": "Jacksonville +27.5",
-     "cover": 0.5,
-     "model_cover": 0.535
+     "cover": 0.501,
+     "model_cover": 0.533
     },
     "total": {
      "gap": 1.2,
@@ -4091,8 +3400,8 @@
    "tv": "ESPN+",
    "venue": "Prather Coliseum",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "N'Western St",
    "away": "McNeese",
    "home_full": "Northwestern State Demons",
@@ -4103,7 +3412,7 @@
    "away_record": "9-2",
    "model": {
     "margin": -1.9,
-    "fair_margin": -5.1,
+    "fair_margin": -5.2,
     "total": 142.3,
     "home_points": 70.2,
     "away_points": 72.1,
@@ -4126,21 +3435,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 3.4,
+     "gap": 3.3,
      "take": "N'Western St +8.5",
-     "cover": 0.499,
-     "model_cover": 0.634
+     "cover": 0.502,
+     "model_cover": 0.631
     },
     "total": {
      "gap": 6.8,
      "take": "Over 135.5",
-     "cover": 0.53,
+     "cover": 0.529,
      "model_cover": 0.684
     },
     "line_spread": {
      "gap": 1.4,
      "margin": -7.1,
-     "home_win_prob": 0.2421,
+     "home_win_prob": 0.2419,
      "take": "N'Western St +8.5",
      "hist": {
       "pct": 0.524,
@@ -4169,8 +3478,8 @@
    "tv": "ESPN+",
    "venue": "Hilliard Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "Texas A&M-CC",
    "away": "Lamar",
    "home_full": "Texas A&M-Corpus Christi Islanders",
@@ -4185,13 +3494,13 @@
     "total": 154.5,
     "home_points": 77.1,
     "away_points": 77.4,
-    "home_win_prob": 0.4846,
+    "home_win_prob": 0.4845,
     "possessions": 73.1
    },
    "line": {
-    "margin": 1.5,
-    "total": 158.5,
-    "source": "DraftKings",
+    "margin": null,
+    "total": null,
+    "source": "",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -4202,41 +3511,7 @@
     "away": 7.0
    },
    "result": null,
-   "edge": {
-    "spread": {
-     "gap": -2.2,
-     "take": "Lamar +1.5",
-     "cover": 0.5,
-     "model_cover": 0.586
-    },
-    "total": {
-     "gap": -4.0,
-     "take": "Under 158.5",
-     "cover": 0.518,
-     "model_cover": 0.612
-    },
-    "line_spread": {
-     "gap": -0.1,
-     "margin": 1.4,
-     "home_win_prob": 0.5555,
-     "take": "Lamar +1.5",
-     "hist": {
-      "pct": 0.507,
-      "n": 23467,
-      "gap": "0-1 pts"
-     }
-    },
-    "line_total": {
-     "gap": -1.3,
-     "total": 157.2,
-     "take": "Under 158.5",
-     "hist": {
-      "pct": 0.517,
-      "n": 9712,
-      "gap": "1-2 pts"
-     }
-    }
-   },
+   "edge": {},
    "flags": []
   },
   {
@@ -4247,8 +3522,8 @@
    "tv": "ESPN+",
    "venue": "Sharp Gymnasium",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "18:26 - 2nd",
    "home": "Hou Christian",
    "away": "LSU N Orleans",
    "home_full": "Houston Christian Huskies",
@@ -4259,7 +3534,7 @@
    "away_record": "3-8",
    "model": {
     "margin": 9.6,
-    "fair_margin": 6.0,
+    "fair_margin": 5.9,
     "total": 155.7,
     "home_points": 82.7,
     "away_points": 73.0,
@@ -4282,21 +3557,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -2.5,
+     "gap": -2.6,
      "take": "LSU N Orleans +8.5",
-     "cover": 0.5,
-     "model_cover": 0.6
+     "cover": 0.502,
+     "model_cover": 0.602
     },
     "total": {
      "gap": 4.2,
      "take": "Over 151.5",
-     "cover": 0.519,
+     "cover": 0.518,
      "model_cover": 0.617
     },
     "line_spread": {
      "gap": -0.4,
      "margin": 8.1,
-     "home_win_prob": 0.7855,
+     "home_win_prob": 0.7853,
      "take": "LSU N Orleans +8.5",
      "hist": {
       "pct": 0.507,
@@ -4325,8 +3600,8 @@
    "tv": "ESPN+",
    "venue": "Kimmel Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "UNC Asheville",
    "away": "Morehead St",
    "home_full": "UNC Asheville Bulldogs",
@@ -4337,11 +3612,11 @@
    "away_record": "5-8",
    "model": {
     "margin": 5.4,
-    "fair_margin": 7.3,
+    "fair_margin": 7.2,
     "total": 145.2,
     "home_points": 75.3,
     "away_points": 69.9,
-    "home_win_prob": 0.6984,
+    "home_win_prob": 0.6985,
     "possessions": 66.5
    },
    "line": {
@@ -4360,21 +3635,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.3,
+     "gap": 1.2,
      "take": "UNC Asheville -6",
-     "cover": 0.5,
-     "model_cover": 0.552
+     "cover": 0.501,
+     "model_cover": 0.547
     },
     "total": {
      "gap": 1.2,
      "take": "Over 144",
-     "cover": 0.506,
+     "cover": 0.505,
      "model_cover": 0.535
     },
     "line_spread": {
      "gap": 0.0,
      "margin": 6.0,
-     "home_win_prob": 0.725,
+     "home_win_prob": 0.7248,
      "take": "UNC Asheville -6",
      "hist": {
       "pct": 0.507,
@@ -4396,6 +3671,84 @@
    "flags": []
   },
   {
+   "game_id": "401920768",
+   "date_pt": "2026-12-19",
+   "ts": 1797715800,
+   "when": "1:30 PM PT",
+   "tv": "ESPN+",
+   "venue": "Gentry Center",
+   "neutral": false,
+   "state": "in",
+   "status": "Halftime",
+   "home": "Tennessee St",
+   "away": "Alabama A&M",
+   "home_full": "Tennessee State Tigers",
+   "away_full": "Alabama A&M Bulldogs",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "6-4",
+   "away_record": "6-5",
+   "model": {
+    "margin": 15.5,
+    "fair_margin": 13.9,
+    "total": 155.7,
+    "home_points": 85.6,
+    "away_points": 70.1,
+    "home_win_prob": 0.9163,
+    "possessions": 75.5
+   },
+   "line": {
+    "margin": 14.0,
+    "total": 148.0,
+    "source": "consensus",
+    "first_margin": 14.0,
+    "first_total": 148.0,
+    "books": 3,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 6.0
+   },
+   "result": null,
+   "edge": {
+    "spread": {
+     "gap": -0.1,
+     "take": "Alabama A&M +14",
+     "cover": 0.5,
+     "model_cover": 0.503
+    },
+    "total": {
+     "gap": 7.7,
+     "take": "Over 148",
+     "cover": 0.534,
+     "model_cover": 0.707
+    },
+    "line_spread": {
+     "gap": 1.0,
+     "margin": 15.0,
+     "home_win_prob": 0.9183,
+     "take": "Tennessee St -14",
+     "hist": {
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
+     }
+    },
+    "line_total": {
+     "gap": 1.9,
+     "total": 149.9,
+     "take": "Over 148",
+     "hist": {
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
+     }
+    }
+   },
+   "flags": []
+  },
+  {
    "game_id": "401920407",
    "date_pt": "2026-12-19",
    "ts": 1797715800,
@@ -4403,8 +3756,8 @@
    "tv": "ESPN+",
    "venue": "Don Taft University Center",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "18:20 - 2nd",
    "home": "UCF",
    "away": "Virginia Tech",
    "home_full": "UCF Knights",
@@ -4415,11 +3768,11 @@
    "away_record": "9-3",
    "model": {
     "margin": -4.5,
-    "fair_margin": -4.2,
+    "fair_margin": -4.3,
     "total": 155.0,
     "home_points": 75.2,
     "away_points": 79.8,
-    "home_win_prob": 0.3303,
+    "home_win_prob": 0.3302,
     "possessions": 71.2
    },
    "line": {
@@ -4438,10 +3791,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -2.5,
+     "gap": -2.6,
      "take": "Virginia Tech -1.75",
-     "cover": 0.5,
-     "model_cover": 0.597
+     "cover": 0.502,
+     "model_cover": 0.601
     },
     "total": {
      "gap": 0.5,
@@ -4451,8 +3804,8 @@
     },
     "line_spread": {
      "gap": -1.4,
-     "margin": -3.1,
-     "home_win_prob": 0.3769,
+     "margin": -3.2,
+     "home_win_prob": 0.3766,
      "take": "Virginia Tech -1.75",
      "hist": {
       "pct": 0.524,
@@ -4481,8 +3834,8 @@
    "tv": "USA Net",
    "venue": "Save Mart Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "20:00 - 2nd",
    "home": "Fresno St",
    "away": "Sacramento St",
    "home_full": "Fresno State Bulldogs",
@@ -4518,7 +3871,7 @@
     "spread": {
      "gap": 1.9,
      "take": "Fresno St -7.25",
-     "cover": 0.5,
+     "cover": 0.501,
      "model_cover": 0.575
     },
     "total": {
@@ -4528,9 +3881,9 @@
      "model_cover": 0.595
     },
     "line_spread": {
-     "gap": -0.9,
+     "gap": -1.0,
      "margin": 6.3,
-     "home_win_prob": 0.7331,
+     "home_win_prob": 0.7329,
      "take": "Sacramento St +7.25",
      "hist": {
       "pct": 0.507,
@@ -4559,8 +3912,8 @@
    "tv": "ESPN+",
    "venue": "Trojan Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 4:30 PM EST",
+   "state": "in",
+   "status": "Halftime",
    "home": "Troy",
    "away": "Coastal",
    "home_full": "Troy Trojans",
@@ -4575,7 +3928,7 @@
     "total": 141.5,
     "home_points": 70.9,
     "away_points": 70.6,
-    "home_win_prob": 0.5119,
+    "home_win_prob": 0.5118,
     "possessions": 67.5
    },
    "line": {
@@ -4596,7 +3949,7 @@
     "spread": {
      "gap": -3.2,
      "take": "Coastal +1.5",
-     "cover": 0.5,
+     "cover": 0.502,
      "model_cover": 0.626
     },
     "total": {
@@ -4608,7 +3961,7 @@
     "line_spread": {
      "gap": -1.0,
      "margin": 0.5,
-     "home_win_prob": 0.5189,
+     "home_win_prob": 0.5186,
      "take": "Coastal +1.5",
      "hist": {
       "pct": 0.524,
@@ -4637,8 +3990,8 @@
    "tv": "CBS",
    "venue": "Acrisure Arena",
    "neutral": true,
-   "state": "pre",
-   "status": "12/19 - 5:00 PM EST",
+   "state": "in",
+   "status": "11:18 - 1st",
    "home": "Michigan St",
    "away": "Gonzaga",
    "home_full": "Michigan State Spartans",
@@ -4650,7 +4003,7 @@
    "model": {
     "margin": 0.1,
     "fair_margin": 2.8,
-    "total": 151.5,
+    "total": 151.6,
     "home_points": 75.8,
     "away_points": 75.7,
     "home_win_prob": 0.5015,
@@ -4674,19 +4027,19 @@
     "spread": {
      "gap": 1.3,
      "take": "Michigan St -1.5",
-     "cover": 0.5,
+     "cover": 0.501,
      "model_cover": 0.552
     },
     "total": {
-     "gap": 3.0,
+     "gap": 3.1,
      "take": "Over 148.5",
-     "cover": 0.514,
+     "cover": 0.513,
      "model_cover": 0.586
     },
     "line_spread": {
      "gap": -0.1,
      "margin": 1.4,
-     "home_win_prob": 0.5564,
+     "home_win_prob": 0.5561,
      "take": "Gonzaga +1.5",
      "hist": {
       "pct": 0.507,
@@ -4715,8 +4068,8 @@
    "tv": "ESPN+",
    "venue": "McDermott Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 5:00 PM EST",
+   "state": "in",
+   "status": "5:42 - 1st",
    "home": "Incarnate Word",
    "away": "Nicholls",
    "home_full": "Incarnate Word Cardinals",
@@ -4752,19 +4105,19 @@
     "spread": {
      "gap": -3.2,
      "take": "Nicholls +5",
-     "cover": 0.5,
-     "model_cover": 0.624
+     "cover": 0.502,
+     "model_cover": 0.625
     },
     "total": {
      "gap": 7.9,
      "take": "Over 138",
-     "cover": 0.535,
+     "cover": 0.534,
      "model_cover": 0.711
     },
     "line_spread": {
      "gap": -0.4,
      "margin": 4.6,
-     "home_win_prob": 0.675,
+     "home_win_prob": 0.6747,
      "take": "Nicholls +5",
      "hist": {
       "pct": 0.507,
@@ -4793,8 +4146,8 @@
    "tv": "ESPN+",
    "venue": "Allen Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 5:00 PM EST",
+   "state": "in",
+   "status": "10:18 - 1st",
    "home": "Lipscomb",
    "away": "SE Missouri",
    "home_full": "Lipscomb Bisons",
@@ -4805,7 +4158,7 @@
    "away_record": "5-8",
    "model": {
     "margin": 5.8,
-    "fair_margin": 4.8,
+    "fair_margin": 4.6,
     "total": 158.4,
     "home_points": 82.1,
     "away_points": 76.3,
@@ -4828,10 +4181,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.2,
+     "gap": -0.4,
      "take": "SE Missouri +5",
      "cover": 0.5,
-     "model_cover": 0.508
+     "model_cover": 0.515
     },
     "total": {
      "gap": 2.9,
@@ -4842,7 +4195,7 @@
     "line_spread": {
      "gap": -0.3,
      "margin": 4.7,
-     "home_win_prob": 0.6805,
+     "home_win_prob": 0.6803,
      "take": "SE Missouri +5",
      "hist": {
       "pct": 0.507,
@@ -4871,8 +4224,8 @@
    "tv": "ESPN+",
    "venue": "Schollmaier Arena",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 5:00 PM EST",
+   "state": "in",
+   "status": "5:11 - 1st",
    "home": "TCU",
    "away": "Holy Cross",
    "home_full": "TCU Horned Frogs",
@@ -4883,7 +4236,7 @@
    "away_record": "3-10",
    "model": {
     "margin": 34.3,
-    "fair_margin": 35.1,
+    "fair_margin": 35.0,
     "total": 148.6,
     "home_points": 91.4,
     "away_points": 57.1,
@@ -4906,10 +4259,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.9,
+     "gap": -1.0,
      "take": "Holy Cross +36",
-     "cover": 0.5,
-     "model_cover": 0.537
+     "cover": 0.501,
+     "model_cover": 0.539
     },
     "total": {
      "gap": -1.4,
@@ -4949,8 +4302,8 @@
    "tv": "ESPN+",
    "venue": "Pete Hanna Center",
    "neutral": false,
-   "state": "pre",
-   "status": "12/19 - 5:00 PM EST",
+   "state": "in",
+   "status": "3:53 - 1st",
    "home": "Samford",
    "away": "Wofford",
    "home_full": "Samford Bulldogs",
@@ -4961,7 +4314,7 @@
    "away_record": "6-7",
    "model": {
     "margin": 5.1,
-    "fair_margin": 4.7,
+    "fair_margin": 4.8,
     "total": 157.7,
     "home_points": 81.4,
     "away_points": 76.3,
@@ -4984,7 +4337,7 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.2,
+     "gap": 0.3,
      "take": "Samford -4.5",
      "cover": 0.5,
      "model_cover": 0.51
@@ -4993,12 +4346,12 @@
      "gap": 1.2,
      "take": "Over 156.5",
      "cover": 0.505,
-     "model_cover": 0.533
+     "model_cover": 0.534
     },
     "line_spread": {
      "gap": -0.7,
      "margin": 3.8,
-     "home_win_prob": 0.6487,
+     "home_win_prob": 0.6485,
      "take": "Wofford +4.5",
      "hist": {
       "pct": 0.507,
@@ -5039,8 +4392,8 @@
    "away_record": "8-3",
    "model": {
     "margin": -2.4,
-    "fair_margin": -1.1,
-    "total": 146.1,
+    "fair_margin": -1.2,
+    "total": 146.2,
     "home_points": 71.9,
     "away_points": 74.3,
     "home_win_prob": 0.4071,
@@ -5062,21 +4415,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.9,
+     "gap": 1.8,
      "take": "UT Rio Grande +3",
-     "cover": 0.5,
-     "model_cover": 0.575
+     "cover": 0.501,
+     "model_cover": 0.572
     },
     "total": {
-     "gap": 4.6,
+     "gap": 4.7,
      "take": "Over 141.5",
-     "cover": 0.521,
-     "model_cover": 0.629
+     "cover": 0.52,
+     "model_cover": 0.63
     },
     "line_spread": {
      "gap": -0.2,
      "margin": -3.2,
-     "home_win_prob": 0.3746,
+     "home_win_prob": 0.3743,
      "take": "SF Austin -3",
      "hist": {
       "pct": 0.507,
@@ -5142,19 +4495,19 @@
     "spread": {
      "gap": 0.8,
      "take": "South Alabama +1.5",
-     "cover": 0.5,
+     "cover": 0.501,
      "model_cover": 0.533
     },
     "total": {
      "gap": 9.9,
      "take": "Over 128.5",
-     "cover": 0.544,
+     "cover": 0.543,
      "model_cover": 0.756
     },
     "line_spread": {
      "gap": -1.0,
      "margin": -2.5,
-     "home_win_prob": 0.4022,
+     "home_win_prob": 0.4019,
      "take": "Old Dominion -1.5",
      "hist": {
       "pct": 0.507,
@@ -5195,8 +4548,8 @@
    "away_record": "6-5",
    "model": {
     "margin": 6.5,
-    "fair_margin": 7.8,
-    "total": 139.2,
+    "fair_margin": 7.7,
+    "total": 139.3,
     "home_points": 72.9,
     "away_points": 66.4,
     "home_win_prob": 0.7316,
@@ -5218,21 +4571,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.3,
+     "gap": 1.2,
      "take": "Purdue -6.5",
-     "cover": 0.5,
-     "model_cover": 0.55
+     "cover": 0.501,
+     "model_cover": 0.549
     },
     "total": {
-     "gap": -0.0,
-     "take": "Under 139.25",
+     "gap": 0.0,
+     "take": "Over 139.25",
      "cover": 0.5,
      "model_cover": 0.5
     },
     "line_spread": {
-     "gap": 0.2,
-     "margin": 6.7,
-     "home_win_prob": 0.7439,
+     "gap": 0.1,
+     "margin": 6.6,
+     "home_win_prob": 0.7437,
      "take": "Purdue -6.5",
      "hist": {
       "pct": 0.507,
@@ -5298,8 +4651,8 @@
     "spread": {
      "gap": 1.9,
      "take": "UT Arlington -8.5",
-     "cover": 0.5,
-     "model_cover": 0.577
+     "cover": 0.501,
+     "model_cover": 0.576
     },
     "total": {
      "gap": -2.0,
@@ -5310,7 +4663,7 @@
     "line_spread": {
      "gap": 0.0,
      "margin": 8.5,
-     "home_win_prob": 0.7978,
+     "home_win_prob": 0.7976,
      "take": "UT Arlington -8.5",
      "hist": {
       "pct": 0.507,
@@ -5376,19 +4729,19 @@
     "spread": {
      "gap": 2.8,
      "take": "East Texas A&M -1.5",
-     "cover": 0.5,
-     "model_cover": 0.61
+     "cover": 0.502,
+     "model_cover": 0.612
     },
     "total": {
      "gap": 4.5,
      "take": "Over 139",
      "cover": 0.52,
-     "model_cover": 0.626
+     "model_cover": 0.627
     },
     "line_spread": {
      "gap": 0.3,
      "margin": 1.8,
-     "home_win_prob": 0.5707,
+     "home_win_prob": 0.5705,
      "take": "East Texas A&M -1.5",
      "hist": {
       "pct": 0.507,
@@ -5454,8 +4807,8 @@
     "spread": {
      "gap": -0.9,
      "take": "San Francisco +6.5",
-     "cover": 0.5,
-     "model_cover": 0.536
+     "cover": 0.501,
+     "model_cover": 0.537
     },
     "total": {
      "gap": -0.5,
@@ -5466,7 +4819,7 @@
     "line_spread": {
      "gap": -0.6,
      "margin": 5.9,
-     "home_win_prob": 0.7215,
+     "home_win_prob": 0.7213,
      "take": "San Francisco +6.5",
      "hist": {
       "pct": 0.507,
@@ -5544,7 +4897,7 @@
     "line_spread": {
      "gap": 0.5,
      "margin": 1.2,
-     "home_win_prob": 0.5497,
+     "home_win_prob": 0.5494,
      "take": "Liberty -0.75",
      "hist": {
       "pct": 0.507,
@@ -5585,11 +4938,11 @@
    "away_record": "8-3",
    "model": {
     "margin": 6.8,
-    "fair_margin": 4.9,
+    "fair_margin": 5.0,
     "total": 157.8,
     "home_points": 82.3,
     "away_points": 75.5,
-    "home_win_prob": 0.7406,
+    "home_win_prob": 0.7405,
     "possessions": 72.4
    },
    "line": {
@@ -5610,8 +4963,8 @@
     "spread": {
      "gap": -2.3,
      "take": "Arkansas +7.25",
-     "cover": 0.5,
-     "model_cover": 0.591
+     "cover": 0.501,
+     "model_cover": 0.59
     },
     "total": {
      "gap": -1.9,
@@ -5622,7 +4975,7 @@
     "line_spread": {
      "gap": -1.0,
      "margin": 6.2,
-     "home_win_prob": 0.7303,
+     "home_win_prob": 0.7301,
      "take": "Arkansas +7.25",
      "hist": {
       "pct": 0.524,
@@ -5688,8 +5041,8 @@
     "spread": {
      "gap": 2.1,
      "take": "Marquette -7.5",
-     "cover": 0.5,
-     "model_cover": 0.583
+     "cover": 0.501,
+     "model_cover": 0.581
     },
     "total": {
      "gap": -1.5,
@@ -5700,7 +5053,7 @@
     "line_spread": {
      "gap": -0.3,
      "margin": 7.2,
-     "home_win_prob": 0.7608,
+     "home_win_prob": 0.7606,
      "take": "Xavier +7.5",
      "hist": {
       "pct": 0.507,
@@ -5709,8 +5062,8 @@
      }
     },
     "line_total": {
-     "gap": 2.2,
-     "total": 152.7,
+     "gap": 2.3,
+     "total": 152.8,
      "take": "Over 150.5",
      "hist": {
       "pct": 0.545,
@@ -5764,10 +5117,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.8,
+     "gap": -1.9,
      "take": "NC State +5.75",
-     "cover": 0.5,
-     "model_cover": 0.572
+     "cover": 0.501,
+     "model_cover": 0.574
     },
     "total": {
      "gap": -2.0,
@@ -5778,7 +5131,7 @@
     "line_spread": {
      "gap": -0.5,
      "margin": 5.2,
-     "home_win_prob": 0.6979,
+     "home_win_prob": 0.6977,
      "take": "NC State +5.75",
      "hist": {
       "pct": 0.507,
@@ -5856,7 +5209,7 @@
     "line_spread": {
      "gap": 0.5,
      "margin": 5.2,
-     "home_win_prob": 0.6982,
+     "home_win_prob": 0.6979,
      "take": "Utah -4.75",
      "hist": {
       "pct": 0.507,
@@ -5897,7 +5250,7 @@
    "away_record": null,
    "model": {
     "margin": 41.0,
-    "fair_margin": 41.3,
+    "fair_margin": 41.2,
     "total": 157.4,
     "home_points": 99.2,
     "away_points": 58.2,
@@ -5966,8 +5319,8 @@
     "spread": {
      "gap": -2.4,
      "take": "Washington St +5.5",
-     "cover": 0.5,
-     "model_cover": 0.596
+     "cover": 0.501,
+     "model_cover": 0.593
     },
     "total": {
      "gap": 0.6,
@@ -5978,7 +5331,7 @@
     "line_spread": {
      "gap": 0.0,
      "margin": 5.5,
-     "home_win_prob": 0.708,
+     "home_win_prob": 0.7078,
      "take": "Seattle U -5.5",
      "hist": {
       "pct": 0.507,
@@ -6019,7 +5372,7 @@
    "away_record": "8-3",
    "model": {
     "margin": 6.6,
-    "fair_margin": 5.2,
+    "fair_margin": 5.1,
     "total": 147.6,
     "home_points": 77.1,
     "away_points": 70.5,
@@ -6042,21 +5395,21 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.3,
+     "gap": -0.4,
      "take": "Villanova +5.5",
      "cover": 0.5,
-     "model_cover": 0.514
+     "model_cover": 0.515
     },
     "total": {
      "gap": -1.1,
      "take": "Under 148.75",
      "cover": 0.505,
-     "model_cover": 0.533
+     "model_cover": 0.532
     },
     "line_spread": {
      "gap": 0.3,
      "margin": 5.8,
-     "home_win_prob": 0.7175,
+     "home_win_prob": 0.7173,
      "take": "Creighton -5.5",
      "hist": {
       "pct": 0.507,
@@ -6066,7 +5419,7 @@
     },
     "line_total": {
      "gap": 1.7,
-     "total": 150.4,
+     "total": 150.5,
      "take": "Over 148.75",
      "hist": {
       "pct": 0.517,
@@ -6120,10 +5473,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -0.9,
+     "gap": -1.0,
      "take": "C Arkansas -1.75",
-     "cover": 0.5,
-     "model_cover": 0.537
+     "cover": 0.501,
+     "model_cover": 0.539
     },
     "total": {
      "gap": 1.8,
@@ -6134,7 +5487,7 @@
     "line_spread": {
      "gap": -0.5,
      "margin": -2.3,
-     "home_win_prob": 0.4106,
+     "home_win_prob": 0.4103,
      "take": "C Arkansas -1.75",
      "hist": {
       "pct": 0.507,
@@ -6175,11 +5528,11 @@
    "away_record": "9-3",
    "model": {
     "margin": -8.4,
-    "fair_margin": -9.4,
+    "fair_margin": -9.5,
     "total": 156.0,
     "home_points": 73.8,
     "away_points": 82.2,
-    "home_win_prob": 0.2143,
+    "home_win_prob": 0.2142,
     "possessions": 73.0
    },
    "line": {
@@ -6198,10 +5551,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 0.1,
+     "gap": 0.0,
      "take": "Portland +9.5",
      "cover": 0.5,
-     "model_cover": 0.504
+     "model_cover": 0.501
     },
     "total": {
      "gap": 5.5,
@@ -6212,7 +5565,7 @@
     "line_spread": {
      "gap": -1.4,
      "margin": -10.9,
-     "home_win_prob": 0.1477,
+     "home_win_prob": 0.1475,
      "take": "Wyoming -9.5",
      "hist": {
       "pct": 0.524,
@@ -6279,7 +5632,7 @@
      "gap": -0.5,
      "take": "DePaul +11.5",
      "cover": 0.5,
-     "model_cover": 0.52
+     "model_cover": 0.519
     },
     "total": {
      "gap": 0.7,
@@ -6290,7 +5643,7 @@
     "line_spread": {
      "gap": -0.6,
      "margin": 10.9,
-     "home_win_prob": 0.8529,
+     "home_win_prob": 0.8528,
      "take": "DePaul +11.5",
      "hist": {
       "pct": 0.507,
@@ -6299,7 +5652,7 @@
      }
     },
     "line_total": {
-     "gap": 1.6,
+     "gap": 1.7,
      "total": 146.4,
      "take": "Over 144.75",
      "hist": {
@@ -6356,19 +5709,19 @@
     "spread": {
      "gap": -1.9,
      "take": "Utah State -12.25",
-     "cover": 0.5,
+     "cover": 0.501,
      "model_cover": 0.577
     },
     "total": {
      "gap": -2.6,
      "take": "Under 154.75",
-     "cover": 0.512,
+     "cover": 0.511,
      "model_cover": 0.574
     },
     "line_spread": {
-     "gap": 1.2,
+     "gap": 1.1,
      "margin": -11.1,
-     "home_win_prob": 0.1437,
+     "home_win_prob": 0.1435,
      "take": "Tulsa +12.25",
      "hist": {
       "pct": 0.524,
@@ -6377,7 +5730,7 @@
      }
     },
     "line_total": {
-     "gap": -0.6,
+     "gap": -0.5,
      "total": 154.2,
      "take": "Under 154.75",
      "hist": {
@@ -6440,13 +5793,13 @@
     "total": {
      "gap": -5.1,
      "take": "Under 139.75",
-     "cover": 0.523,
+     "cover": 0.522,
      "model_cover": 0.641
     },
     "line_spread": {
      "gap": 0.3,
      "margin": 7.8,
-     "home_win_prob": 0.7775,
+     "home_win_prob": 0.7773,
      "take": "Cincinnati -7.5",
      "hist": {
       "pct": 0.507,
@@ -6456,7 +5809,7 @@
     },
     "line_total": {
      "gap": -0.7,
-     "total": 139.0,
+     "total": 139.1,
      "take": "Under 139.75",
      "hist": {
       "pct": 0.506,
@@ -6487,10 +5840,10 @@
    "away_record": "6-4",
    "model": {
     "margin": 8.2,
-    "fair_margin": 7.7,
+    "fair_margin": 7.6,
     "total": 151.1,
     "home_points": 79.6,
-    "away_points": 71.4,
+    "away_points": 71.5,
     "home_win_prob": 0.7789,
     "possessions": 73.0
    },
@@ -6510,10 +5863,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": 1.2,
+     "gap": 1.1,
      "take": "LMU -6.5",
-     "cover": 0.5,
-     "model_cover": 0.548
+     "cover": 0.501,
+     "model_cover": 0.545
     },
     "total": {
      "gap": 0.1,
@@ -6524,7 +5877,7 @@
     "line_spread": {
      "gap": 0.7,
      "margin": 7.2,
-     "home_win_prob": 0.76,
+     "home_win_prob": 0.7598,
      "take": "LMU -6.5",
      "hist": {
       "pct": 0.507,
@@ -6565,7 +5918,7 @@
    "away_record": "10-2",
    "model": {
     "margin": -6.9,
-    "fair_margin": -5.7,
+    "fair_margin": -5.6,
     "total": 154.3,
     "home_points": 73.7,
     "away_points": 80.6,
@@ -6588,10 +5941,10 @@
    "result": null,
    "edge": {
     "spread": {
-     "gap": -1.2,
+     "gap": -1.1,
      "take": "BYU -4.5",
-     "cover": 0.5,
-     "model_cover": 0.546
+     "cover": 0.501,
+     "model_cover": 0.544
     },
     "total": {
      "gap": -3.4,
@@ -6602,7 +5955,7 @@
     "line_spread": {
      "gap": -1.8,
      "margin": -6.3,
-     "home_win_prob": 0.2676,
+     "home_win_prob": 0.2674,
      "take": "BYU -4.5",
      "hist": {
       "pct": 0.543,
@@ -6712,19 +6065,19 @@
     "spread": {
      "gap": -1.5,
      "take": "Baylor -8",
-     "cover": 0.5,
-     "model_cover": 0.559
+     "cover": 0.501,
+     "model_cover": 0.56
     },
     "total": {
      "gap": 1.1,
      "take": "Over 146.75",
      "cover": 0.505,
-     "model_cover": 0.531
+     "model_cover": 0.532
     },
     "line_spread": {
      "gap": 0.2,
      "margin": -7.8,
-     "home_win_prob": 0.2231,
+     "home_win_prob": 0.2229,
      "take": "Washington +8",
      "hist": {
       "pct": 0.507,
@@ -6765,7 +6118,7 @@
    "away_record": null,
    "model": {
     "margin": 32.0,
-    "fair_margin": 31.9,
+    "fair_margin": 31.8,
     "total": 149.8,
     "home_points": 90.9,
     "away_points": 58.9,
@@ -6808,12 +6161,12 @@
    "home_record": "6-6",
    "away_record": "10-3",
    "model": {
-    "margin": -0.1,
+    "margin": 0.0,
     "fair_margin": 0.1,
-    "total": 158.2,
+    "total": 158.3,
     "home_points": 79.1,
     "away_points": 79.1,
-    "home_win_prob": 0.4969,
+    "home_win_prob": 0.4993,
     "possessions": 71.8
    },
    "line": {
@@ -6857,7 +6210,7 @@
     "total": 151.0,
     "home_points": 86.1,
     "away_points": 64.9,
-    "home_win_prob": 0.964,
+    "home_win_prob": 0.9641,
     "possessions": 70.3
    },
    "line": {
@@ -6896,12 +6249,12 @@
    "home_record": "9-3",
    "away_record": "6-7",
    "model": {
-    "margin": 19.8,
-    "fair_margin": 24.3,
-    "total": 128.5,
-    "home_points": 74.1,
+    "margin": 19.9,
+    "fair_margin": 24.4,
+    "total": 128.6,
+    "home_points": 74.2,
     "away_points": 54.3,
-    "home_win_prob": 0.9553,
+    "home_win_prob": 0.9557,
     "possessions": 63.3
    },
    "line": {
@@ -6940,18 +6293,18 @@
    "home_record": "9-3",
    "away_record": "11-1",
    "model": {
-    "margin": -12.1,
-    "fair_margin": -12.4,
+    "margin": -12.2,
+    "fair_margin": -12.6,
     "total": 147.2,
-    "home_points": 67.6,
-    "away_points": 79.6,
-    "home_win_prob": 0.1333,
+    "home_points": 67.5,
+    "away_points": 79.7,
+    "home_win_prob": 0.1301,
     "possessions": 69.3
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -12.5,
+    "total": 150.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -6962,7 +6315,41 @@
     "away": 7.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": -0.1,
+     "take": "Houston -12.5",
+     "cover": 0.5,
+     "model_cover": 0.505
+    },
+    "total": {
+     "gap": -3.3,
+     "take": "Under 150.5",
+     "cover": 0.514,
+     "model_cover": 0.592
+    },
+    "line_spread": {
+     "gap": 0.5,
+     "margin": -12.0,
+     "home_win_prob": 0.1259,
+     "take": "Florida St +12.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -2.2,
+     "total": 148.3,
+     "take": "Under 150.5",
+     "hist": {
+      "pct": 0.545,
+      "n": 3603,
+      "gap": "2-3 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -6984,12 +6371,12 @@
    "home_record": "8-6",
    "away_record": "8-4",
    "model": {
-    "margin": 4.2,
-    "fair_margin": 1.5,
-    "total": 146.0,
+    "margin": 4.1,
+    "fair_margin": 1.4,
+    "total": 146.1,
     "home_points": 75.1,
-    "away_points": 70.9,
-    "home_win_prob": 0.6564,
+    "away_points": 71.0,
+    "home_win_prob": 0.6531,
     "possessions": 67.6
    },
    "line": {
@@ -7028,12 +6415,12 @@
    "home_record": "6-7",
    "away_record": "6-7",
    "model": {
-    "margin": 5.1,
-    "fair_margin": 4.0,
-    "total": 146.4,
+    "margin": 5.0,
+    "fair_margin": 3.9,
+    "total": 146.3,
     "home_points": 75.7,
-    "away_points": 70.6,
-    "home_win_prob": 0.687,
+    "away_points": 70.7,
+    "home_win_prob": 0.6844,
     "possessions": 69.9
    },
    "line": {
@@ -7072,12 +6459,12 @@
    "home_record": "5-8",
    "away_record": "8-4",
    "model": {
-    "margin": -2.8,
+    "margin": -2.9,
     "fair_margin": -0.4,
     "total": 136.4,
     "home_points": 66.8,
     "away_points": 69.6,
-    "home_win_prob": 0.3918,
+    "home_win_prob": 0.3904,
     "possessions": 66.3
    },
    "line": {
@@ -7122,12 +6509,12 @@
     "home_points": 79.5,
     "away_points": 65.8,
     "home_win_prob": 0.8925,
-    "possessions": 69.5
+    "possessions": 69.4
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": 13.5,
+    "total": 148.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -7138,7 +6525,41 @@
     "away": 4.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 1.8,
+     "take": "Oklahoma St -13.5",
+     "cover": 0.501,
+     "model_cover": 0.572
+    },
+    "total": {
+     "gap": -3.2,
+     "take": "Under 148.5",
+     "cover": 0.514,
+     "model_cover": 0.591
+    },
+    "line_spread": {
+     "gap": 1.0,
+     "margin": 14.5,
+     "home_win_prob": 0.9126,
+     "take": "Oklahoma St -13.5",
+     "hist": {
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
+     }
+    },
+    "line_total": {
+     "gap": -0.4,
+     "total": 148.1,
+     "take": "Under 148.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -7160,12 +6581,12 @@
    "home_record": "7-4",
    "away_record": "6-5",
    "model": {
-    "margin": 5.8,
+    "margin": 6.0,
     "fair_margin": 8.5,
-    "total": 156.0,
-    "home_points": 80.9,
+    "total": 156.1,
+    "home_points": 81.0,
     "away_points": 75.1,
-    "home_win_prob": 0.7105,
+    "home_win_prob": 0.7151,
     "possessions": 74.8
    },
    "line": {
@@ -7204,12 +6625,12 @@
    "home_record": "8-4",
    "away_record": "5-7",
    "model": {
-    "margin": 15.6,
-    "fair_margin": 17.9,
-    "total": 144.3,
-    "home_points": 80.0,
+    "margin": 15.9,
+    "fair_margin": 18.0,
+    "total": 144.4,
+    "home_points": 80.1,
     "away_points": 64.3,
-    "home_win_prob": 0.9182,
+    "home_win_prob": 0.921,
     "possessions": 68.5
    },
    "line": {
@@ -7253,8 +6674,8 @@
     "total": 152.4,
     "home_points": 79.9,
     "away_points": 72.5,
-    "home_win_prob": 0.7588,
-    "possessions": 67.6
+    "home_win_prob": 0.7592,
+    "possessions": 67.5
    },
    "line": {
     "margin": null,
@@ -7292,10 +6713,10 @@
    "home_record": "7-6",
    "away_record": null,
    "model": {
-    "margin": 42.3,
+    "margin": 42.4,
     "fair_margin": 40.5,
     "total": 158.6,
-    "home_points": 100.4,
+    "home_points": 100.5,
     "away_points": 58.1,
     "home_win_prob": 0.9986,
     "possessions": 76.6
@@ -7336,12 +6757,12 @@
    "home_record": "3-9",
    "away_record": "4-10",
    "model": {
-    "margin": 0.9,
-    "fair_margin": 0.4,
+    "margin": 0.8,
+    "fair_margin": 0.3,
     "total": 136.3,
     "home_points": 68.6,
     "away_points": 67.7,
-    "home_win_prob": 0.532,
+    "home_win_prob": 0.5316,
     "possessions": 63.4
    },
    "line": {
@@ -7380,12 +6801,12 @@
    "home_record": "6-6",
    "away_record": "4-8",
    "model": {
-    "margin": 6.1,
-    "fair_margin": 5.6,
-    "total": 158.8,
+    "margin": 6.2,
+    "fair_margin": 5.7,
+    "total": 158.9,
     "home_points": 82.5,
-    "away_points": 76.4,
-    "home_win_prob": 0.7187,
+    "away_points": 76.3,
+    "home_win_prob": 0.7231,
     "possessions": 71.8
    },
    "line": {
@@ -7424,13 +6845,13 @@
    "home_record": "8-4",
    "away_record": "0-12",
    "model": {
-    "margin": 32.0,
+    "margin": 31.9,
     "fair_margin": 35.1,
-    "total": 147.6,
+    "total": 147.7,
     "home_points": 89.8,
-    "away_points": 57.8,
-    "home_win_prob": 0.993,
-    "possessions": 69.8
+    "away_points": 57.9,
+    "home_win_prob": 0.9929,
+    "possessions": 69.9
    },
    "line": {
     "margin": null,
@@ -7469,12 +6890,12 @@
    "away_record": "6-6",
    "model": {
     "margin": 13.8,
-    "fair_margin": 15.6,
-    "total": 134.1,
-    "home_points": 74.0,
+    "fair_margin": 15.7,
+    "total": 134.0,
+    "home_points": 73.9,
     "away_points": 60.1,
-    "home_win_prob": 0.8946,
-    "possessions": 65.8
+    "home_win_prob": 0.8945,
+    "possessions": 65.7
    },
    "line": {
     "margin": null,
@@ -7518,7 +6939,7 @@
     "home_points": 90.2,
     "away_points": 61.6,
     "home_win_prob": 0.9882,
-    "possessions": 69.2
+    "possessions": 69.3
    },
    "line": {
     "margin": null,
@@ -7556,18 +6977,18 @@
    "home_record": "11-1",
    "away_record": "8-3",
    "model": {
-    "margin": -3.2,
-    "fair_margin": -0.4,
-    "total": 142.1,
-    "home_points": 69.4,
-    "away_points": 72.7,
-    "home_win_prob": 0.376,
+    "margin": -3.1,
+    "fair_margin": -0.3,
+    "total": 142.0,
+    "home_points": 69.5,
+    "away_points": 72.6,
+    "home_win_prob": 0.3816,
     "possessions": 67.3
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -1.5,
+    "total": 143.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -7578,7 +6999,41 @@
     "away": 5.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 1.2,
+     "take": "Virginia +1.5",
+     "cover": 0.501,
+     "model_cover": 0.547
+    },
+    "total": {
+     "gap": -1.5,
+     "take": "Under 143.5",
+     "cover": 0.506,
+     "model_cover": 0.542
+    },
+    "line_spread": {
+     "gap": -1.0,
+     "margin": -2.5,
+     "home_win_prob": 0.4027,
+     "take": "UConn -1.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -0.8,
+     "total": 142.7,
+     "take": "Under 143.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -7600,11 +7055,11 @@
    "home_record": "8-5",
    "away_record": null,
    "model": {
-    "margin": 41.9,
-    "fair_margin": 41.8,
-    "total": 154.2,
-    "home_points": 98.0,
-    "away_points": 56.1,
+    "margin": 42.1,
+    "fair_margin": 42.0,
+    "total": 154.1,
+    "home_points": 98.1,
+    "away_points": 56.0,
     "home_win_prob": 0.9985,
     "possessions": 73.7
    },
@@ -7647,9 +7102,9 @@
     "margin": 17.6,
     "fair_margin": 21.0,
     "total": 155.5,
-    "home_points": 86.6,
-    "away_points": 68.9,
-    "home_win_prob": 0.9384,
+    "home_points": 86.5,
+    "away_points": 69.0,
+    "home_win_prob": 0.9381,
     "possessions": 71.2
    },
    "line": {
@@ -7690,7 +7145,7 @@
    "model": {
     "margin": 28.0,
     "fair_margin": 31.3,
-    "total": 157.4,
+    "total": 157.3,
     "home_points": 92.7,
     "away_points": 64.7,
     "home_win_prob": 0.987,
@@ -7734,9 +7189,9 @@
    "model": {
     "margin": 31.5,
     "fair_margin": 33.3,
-    "total": 145.4,
-    "home_points": 88.5,
-    "away_points": 57.0,
+    "total": 145.7,
+    "home_points": 88.6,
+    "away_points": 57.1,
     "home_win_prob": 0.9924,
     "possessions": 68.4
    },
@@ -7776,12 +7231,12 @@
    "home_record": "9-3",
    "away_record": "4-6",
    "model": {
-    "margin": 25.8,
-    "fair_margin": 25.6,
-    "total": 128.6,
+    "margin": 25.7,
+    "fair_margin": 25.4,
+    "total": 128.7,
     "home_points": 77.2,
-    "away_points": 51.4,
-    "home_win_prob": 0.982,
+    "away_points": 51.5,
+    "home_win_prob": 0.9815,
     "possessions": 64.4
    },
    "line": {
@@ -7821,12 +7276,12 @@
    "away_record": null,
    "model": {
     "margin": 38.6,
-    "fair_margin": 38.9,
-    "total": 160.3,
+    "fair_margin": 38.8,
+    "total": 160.2,
     "home_points": 99.4,
     "away_points": 60.8,
     "home_win_prob": 0.9975,
-    "possessions": 76.6
+    "possessions": 76.5
    },
    "line": {
     "margin": null,
@@ -7864,12 +7319,12 @@
    "home_record": "8-4",
    "away_record": "1-10",
    "model": {
-    "margin": 8.6,
-    "fair_margin": 7.1,
+    "margin": 8.7,
+    "fair_margin": 7.2,
     "total": 141.4,
     "home_points": 75.0,
     "away_points": 66.4,
-    "home_win_prob": 0.7894,
+    "home_win_prob": 0.7923,
     "possessions": 69.3
    },
    "line": {
@@ -7909,11 +7364,11 @@
    "away_record": "7-6",
    "model": {
     "margin": 5.8,
-    "fair_margin": 8.0,
+    "fair_margin": 7.9,
     "total": 140.8,
     "home_points": 73.3,
     "away_points": 67.5,
-    "home_win_prob": 0.71,
+    "home_win_prob": 0.7091,
     "possessions": 68.7
    },
    "line": {
@@ -7952,12 +7407,12 @@
    "home_record": "7-5",
    "away_record": "9-4",
    "model": {
-    "margin": 15.6,
-    "fair_margin": 13.9,
+    "margin": 15.5,
+    "fair_margin": 13.8,
     "total": 152.3,
-    "home_points": 84.0,
-    "away_points": 68.3,
-    "home_win_prob": 0.9183,
+    "home_points": 83.9,
+    "away_points": 68.4,
+    "home_win_prob": 0.917,
     "possessions": 70.4
    },
    "line": {
@@ -7997,11 +7452,11 @@
    "away_record": "7-6",
    "model": {
     "margin": 6.1,
-    "fair_margin": 8.4,
+    "fair_margin": 8.3,
     "total": 167.5,
     "home_points": 86.8,
     "away_points": 80.7,
-    "home_win_prob": 0.7207,
+    "home_win_prob": 0.7197,
     "possessions": 76.6
    },
    "line": {
@@ -8041,11 +7496,11 @@
    "away_record": "8-6",
    "model": {
     "margin": 12.1,
-    "fair_margin": 12.6,
+    "fair_margin": 12.5,
     "total": 150.2,
-    "home_points": 81.2,
+    "home_points": 81.1,
     "away_points": 69.1,
-    "home_win_prob": 0.8663,
+    "home_win_prob": 0.8657,
     "possessions": 69.6
    },
    "line": {
@@ -8084,18 +7539,18 @@
    "home_record": "7-5",
    "away_record": "8-5",
    "model": {
-    "margin": -6.2,
-    "fair_margin": -5.5,
-    "total": 153.8,
-    "home_points": 73.8,
-    "away_points": 80.0,
-    "home_win_prob": 0.2746,
-    "possessions": 71.0
+    "margin": -6.1,
+    "fair_margin": -5.4,
+    "total": 153.6,
+    "home_points": 73.7,
+    "away_points": 79.9,
+    "home_win_prob": 0.2785,
+    "possessions": 70.9
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -4.5,
+    "total": 157.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -8106,7 +7561,41 @@
     "away": 2.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": -0.9,
+     "take": "Colorado St -4.5",
+     "cover": 0.501,
+     "model_cover": 0.536
+    },
+    "total": {
+     "gap": -3.9,
+     "take": "Under 157.5",
+     "cover": 0.517,
+     "model_cover": 0.609
+    },
+    "line_spread": {
+     "gap": 0.3,
+     "margin": -4.2,
+     "home_win_prob": 0.3374,
+     "take": "FAU +4.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -1.0,
+     "total": 156.5,
+     "take": "Under 157.5",
+     "hist": {
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -8128,18 +7617,18 @@
    "home_record": "8-3",
    "away_record": "6-7",
    "model": {
-    "margin": 9.5,
-    "fair_margin": 9.4,
-    "total": 142.5,
+    "margin": 9.7,
+    "fair_margin": 9.7,
+    "total": 142.4,
     "home_points": 76.0,
-    "away_points": 66.5,
-    "home_win_prob": 0.8129,
-    "possessions": 68.5
+    "away_points": 66.4,
+    "home_win_prob": 0.8167,
+    "possessions": 68.4
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": 9.5,
+    "total": 145.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -8150,7 +7639,41 @@
     "away": 5.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 0.2,
+     "take": "Kent State -9.5",
+     "cover": 0.5,
+     "model_cover": 0.507
+    },
+    "total": {
+     "gap": -3.1,
+     "take": "Under 145.5",
+     "cover": 0.514,
+     "model_cover": 0.587
+    },
+    "line_spread": {
+     "gap": 0.0,
+     "margin": 9.5,
+     "home_win_prob": 0.8219,
+     "take": "Kent State -9.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": 0.3,
+     "total": 145.8,
+     "take": "Over 145.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -8172,12 +7695,12 @@
    "home_record": "8-3",
    "away_record": "9-3",
    "model": {
-    "margin": 14.7,
-    "fair_margin": 13.4,
+    "margin": 14.9,
+    "fair_margin": 13.5,
     "total": 145.4,
-    "home_points": 80.1,
-    "away_points": 65.4,
-    "home_win_prob": 0.9067,
+    "home_points": 80.2,
+    "away_points": 65.3,
+    "home_win_prob": 0.9092,
     "possessions": 68.5
    },
    "line": {
@@ -8217,17 +7740,17 @@
    "away_record": "10-1",
    "model": {
     "margin": -17.5,
-    "fair_margin": -20.2,
-    "total": 167.4,
+    "fair_margin": -20.1,
+    "total": 167.6,
     "home_points": 75.0,
     "away_points": 92.5,
-    "home_win_prob": 0.0621,
+    "home_win_prob": 0.0622,
     "possessions": 74.6
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -20.5,
+    "total": 167.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -8238,7 +7761,41 @@
     "away": 7.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 0.4,
+     "take": "Missouri +20.5",
+     "cover": 0.5,
+     "model_cover": 0.514
+    },
+    "total": {
+     "gap": 0.1,
+     "take": "Over 167.5",
+     "cover": 0.5,
+     "model_cover": 0.502
+    },
+    "line_spread": {
+     "gap": 0.5,
+     "margin": -20.0,
+     "home_win_prob": 0.0382,
+     "take": "Missouri +20.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -1.3,
+     "total": 166.2,
+     "take": "Under 167.5",
+     "hist": {
+      "pct": 0.517,
+      "n": 9712,
+      "gap": "1-2 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -8260,18 +7817,18 @@
    "home_record": "8-4",
    "away_record": "10-2",
    "model": {
-    "margin": -5.8,
-    "fair_margin": -6.7,
+    "margin": -5.9,
+    "fair_margin": -6.8,
     "total": 139.3,
     "home_points": 66.7,
-    "away_points": 72.5,
-    "home_win_prob": 0.2893,
+    "away_points": 72.6,
+    "home_win_prob": 0.2861,
     "possessions": 69.3
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -8.5,
+    "total": 142.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -8282,7 +7839,41 @@
     "away": 2.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": 1.7,
+     "take": "Loyola Chicago +8.5",
+     "cover": 0.501,
+     "model_cover": 0.569
+    },
+    "total": {
+     "gap": -3.2,
+     "take": "Under 142.5",
+     "cover": 0.514,
+     "model_cover": 0.589
+    },
+    "line_spread": {
+     "gap": 0.5,
+     "margin": -8.0,
+     "home_win_prob": 0.2165,
+     "take": "Loyola Chicago +8.5",
+     "hist": {
+      "pct": 0.507,
+      "n": 23467,
+      "gap": "0-1 pts"
+     }
+    },
+    "line_total": {
+     "gap": -0.9,
+     "total": 141.6,
+     "take": "Under 142.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   },
   {
@@ -8305,11 +7896,11 @@
    "away_record": "7-6",
    "model": {
     "margin": 4.7,
-    "fair_margin": 5.0,
-    "total": 141.2,
+    "fair_margin": 5.1,
+    "total": 141.3,
     "home_points": 73.0,
     "away_points": 68.3,
-    "home_win_prob": 0.6725,
+    "home_win_prob": 0.6749,
     "possessions": 68.9
    },
    "line": {
@@ -8353,13 +7944,13 @@
     "total": 144.3,
     "home_points": 72.2,
     "away_points": 72.1,
-    "home_win_prob": 0.5044,
+    "home_win_prob": 0.5046,
     "possessions": 71.4
    },
    "line": {
-    "margin": null,
-    "total": null,
-    "source": "",
+    "margin": -1.5,
+    "total": 140.5,
+    "source": "DraftKings",
     "first_margin": null,
     "first_total": null,
     "books": null,
@@ -8370,59 +7961,93 @@
     "away": 2.0
    },
    "result": null,
-   "edge": {},
+   "edge": {
+    "spread": {
+     "gap": -0.4,
+     "take": "UC Irvine -1.5",
+     "cover": 0.5,
+     "model_cover": 0.516
+    },
+    "total": {
+     "gap": 3.8,
+     "take": "Over 140.5",
+     "cover": 0.517,
+     "model_cover": 0.608
+    },
+    "line_spread": {
+     "gap": 1.5,
+     "margin": -0.0,
+     "home_win_prob": 0.4993,
+     "take": "Hawai'i +1.5",
+     "hist": {
+      "pct": 0.524,
+      "n": 4659,
+      "gap": "1-1.5 pts"
+     }
+    },
+    "line_total": {
+     "gap": 0.6,
+     "total": 141.1,
+     "take": "Over 140.5",
+     "hist": {
+      "pct": 0.506,
+      "n": 16716,
+      "gap": "0-1 pts"
+     }
+    }
+   },
    "flags": []
   }
  ],
  "metrics": {
-  "generated_at": "2026-12-19T11:08:33.739563-08:00",
+  "generated_at": "2026-12-19T14:36:32.217395-08:00",
   "season": 2027,
   "walk_forward": {
-   "games": 45151,
+   "games": 45184,
    "seasons": "2019-2027",
-   "margin_mae": 8.978,
+   "margin_mae": 8.98,
    "total_mae": 13.223,
    "winners": 0.7249
   },
   "vs_line": {
-   "games": 2413,
-   "games_with_line": 994,
+   "games": 2448,
+   "games_with_line": 1027,
    "spread": [
     {
      "lo": 0,
      "hi": 1.5,
      "gap": "0-1.5 pts",
-     "won": 190,
-     "lost": 208,
-     "n": 398,
-     "pct": 0.477
+     "won": 193,
+     "lost": 218,
+     "n": 411,
+     "pct": 0.47
     },
     {
      "lo": 1.5,
      "hi": 3,
      "gap": "1.5-3 pts",
-     "won": 123,
-     "lost": 130,
-     "n": 253,
-     "pct": 0.486
+     "won": 135,
+     "lost": 133,
+     "n": 268,
+     "pct": 0.504
     },
     {
      "lo": 3,
      "hi": 5,
      "gap": "3-5 pts",
-     "won": 113,
-     "lost": 102,
-     "n": 215,
-     "pct": 0.526
+     "won": 114,
+     "lost": 105,
+     "n": 219,
+     "pct": 0.521
     },
     {
      "lo": 5,
      "hi": 8,
      "gap": "5-8 pts",
-     "won": 34,
+     "won": 35,
      "lost": 54,
-     "n": 88,
-     "pct": 0.386
+     "n": 89,
+     "pct": 0.393
     },
     {
      "lo": 8,
@@ -8435,50 +8060,50 @@
     }
    ],
    "spread_cal": {
-    "b": -0.0872,
-    "n": 979
+    "b": -0.0734,
+    "n": 1012
    },
    "spread_mae": {
-    "model": 9.364,
-    "line": 8.884
+    "model": 9.444,
+    "line": 8.976
    },
-   "games_with_total": 994,
+   "games_with_total": 1027,
    "total": [
     {
      "lo": 0,
      "hi": 2,
      "gap": "0-2 pts",
-     "won": 182,
-     "lost": 217,
-     "n": 399,
-     "pct": 0.456
+     "won": 188,
+     "lost": 227,
+     "n": 415,
+     "pct": 0.453
     },
     {
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 143,
-     "lost": 144,
-     "n": 287,
-     "pct": 0.498
+     "won": 147,
+     "lost": 152,
+     "n": 299,
+     "pct": 0.492
     },
     {
      "lo": 4,
      "hi": 7,
      "gap": "4-7 pts",
-     "won": 119,
-     "lost": 104,
-     "n": 223,
-     "pct": 0.534
+     "won": 122,
+     "lost": 105,
+     "n": 227,
+     "pct": 0.537
     },
     {
      "lo": 7,
      "hi": 11,
      "gap": "7-11 pts",
-     "won": 35,
+     "won": 36,
      "lost": 30,
-     "n": 65,
-     "pct": 0.538
+     "n": 66,
+     "pct": 0.545
     },
     {
      "lo": 11,
@@ -8491,44 +8116,44 @@
     }
    ],
    "total_cal": {
-    "b": 0.0886,
-    "n": 986
+    "b": 0.0871,
+    "n": 1019
    },
    "total_mae": {
-    "model": 13.565,
-    "line": 13.139
+    "model": 13.566,
+    "line": 13.154
    }
   },
   "vs_line_fair": {
-   "games": 2413,
-   "games_with_line": 994,
+   "games": 2448,
+   "games_with_line": 1027,
    "spread": [
     {
      "lo": 0,
      "hi": 1.5,
      "gap": "0-1.5 pts",
-     "won": 210,
-     "lost": 199,
-     "n": 409,
-     "pct": 0.513
+     "won": 225,
+     "lost": 204,
+     "n": 429,
+     "pct": 0.524
     },
     {
      "lo": 1.5,
      "hi": 3,
      "gap": "1.5-3 pts",
-     "won": 137,
-     "lost": 148,
-     "n": 285,
-     "pct": 0.481
+     "won": 144,
+     "lost": 152,
+     "n": 296,
+     "pct": 0.486
     },
     {
      "lo": 3,
      "hi": 5,
      "gap": "3-5 pts",
-     "won": 98,
+     "won": 100,
      "lost": 98,
-     "n": 196,
-     "pct": 0.5
+     "n": 198,
+     "pct": 0.505
     },
     {
      "lo": 5,
@@ -8550,50 +8175,50 @@
     }
    ],
    "spread_cal": {
-    "b": -0.003,
-    "n": 979
+    "b": 0.0124,
+    "n": 1012
    },
    "spread_mae": {
-    "model": 9.216,
-    "line": 8.884
+    "model": 9.286,
+    "line": 8.976
    },
-   "games_with_total": 994,
+   "games_with_total": 1027,
    "total": [
     {
      "lo": 0,
      "hi": 2,
      "gap": "0-2 pts",
-     "won": 182,
-     "lost": 217,
-     "n": 399,
-     "pct": 0.456
+     "won": 188,
+     "lost": 227,
+     "n": 415,
+     "pct": 0.453
     },
     {
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 143,
-     "lost": 144,
-     "n": 287,
-     "pct": 0.498
+     "won": 147,
+     "lost": 152,
+     "n": 299,
+     "pct": 0.492
     },
     {
      "lo": 4,
      "hi": 7,
      "gap": "4-7 pts",
-     "won": 119,
-     "lost": 104,
-     "n": 223,
-     "pct": 0.534
+     "won": 122,
+     "lost": 105,
+     "n": 227,
+     "pct": 0.537
     },
     {
      "lo": 7,
      "hi": 11,
      "gap": "7-11 pts",
-     "won": 35,
+     "won": 36,
      "lost": 30,
-     "n": 65,
-     "pct": 0.538
+     "n": 66,
+     "pct": 0.545
     },
     {
      "lo": 11,
@@ -8606,12 +8231,12 @@
     }
    ],
    "total_cal": {
-    "b": 0.0886,
-    "n": 986
+    "b": 0.0871,
+    "n": 1019
    },
    "total_mae": {
-    "model": 13.565,
-    "line": 13.139
+    "model": 13.566,
+    "line": 13.154
    }
   },
   "flags": {
@@ -8620,11 +8245,11 @@
      "lo": 0,
      "hi": 1.5,
      "gap": "0-1.5 pts",
-     "won": 190,
-     "lost": 208,
-     "n": 398,
-     "pct": 0.477,
-     "lower": 0.453,
+     "won": 193,
+     "lost": 218,
+     "n": 411,
+     "pct": 0.47,
+     "lower": 0.461,
      "flag": null,
      "hit": null
     },
@@ -8632,11 +8257,11 @@
      "lo": 1.5,
      "hi": 3,
      "gap": "1.5-3 pts",
-     "won": 123,
-     "lost": 130,
-     "n": 253,
-     "pct": 0.486,
-     "lower": 0.427,
+     "won": 135,
+     "lost": 133,
+     "n": 268,
+     "pct": 0.504,
+     "lower": 0.419,
      "flag": null,
      "hit": null
     },
@@ -8644,11 +8269,11 @@
      "lo": 3,
      "hi": 5,
      "gap": "3-5 pts",
-     "won": 113,
-     "lost": 102,
-     "n": 215,
-     "pct": 0.526,
-     "lower": 0.431,
+     "won": 114,
+     "lost": 105,
+     "n": 219,
+     "pct": 0.521,
+     "lower": 0.427,
      "flag": null,
      "hit": null
     },
@@ -8656,11 +8281,11 @@
      "lo": 5,
      "hi": 8,
      "gap": "5-8 pts",
-     "won": 34,
+     "won": 35,
      "lost": 54,
-     "n": 88,
-     "pct": 0.386,
-     "lower": 0.464,
+     "n": 89,
+     "pct": 0.393,
+     "lower": 0.458,
      "flag": null,
      "hit": null
     },
@@ -8682,11 +8307,11 @@
      "lo": 0,
      "hi": 2,
      "gap": "0-2 pts",
-     "won": 182,
-     "lost": 217,
-     "n": 399,
-     "pct": 0.456,
-     "lower": 0.474,
+     "won": 188,
+     "lost": 227,
+     "n": 415,
+     "pct": 0.453,
+     "lower": 0.478,
      "flag": null,
      "hit": null
     },
@@ -8694,11 +8319,11 @@
      "lo": 2,
      "hi": 4,
      "gap": "2-4 pts",
-     "won": 143,
-     "lost": 144,
-     "n": 287,
-     "pct": 0.498,
-     "lower": 0.42,
+     "won": 147,
+     "lost": 152,
+     "n": 299,
+     "pct": 0.492,
+     "lower": 0.428,
      "flag": null,
      "hit": null
     },
@@ -8706,11 +8331,11 @@
      "lo": 4,
      "hi": 7,
      "gap": "4-7 pts",
-     "won": 119,
-     "lost": 104,
-     "n": 223,
-     "pct": 0.534,
-     "lower": 0.44,
+     "won": 122,
+     "lost": 105,
+     "n": 227,
+     "pct": 0.537,
+     "lower": 0.445,
      "flag": null,
      "hit": null
     },
@@ -8718,11 +8343,11 @@
      "lo": 7,
      "hi": 11,
      "gap": "7-11 pts",
-     "won": 35,
+     "won": 36,
      "lost": 30,
-     "n": 65,
-     "pct": 0.538,
-     "lower": 0.37,
+     "n": 66,
+     "pct": 0.545,
+     "lower": 0.378,
      "flag": null,
      "hit": null
     },
@@ -8742,16 +8367,16 @@
   },
   "leans": {
    "spread": {
-    "won": 424,
-    "lost": 423,
-    "units": -41.3,
-    "fade_units": -43.4
+    "won": 441,
+    "lost": 431,
+    "units": -33.1,
+    "fade_units": -54.1
    },
    "total": {
-    "won": 440,
-    "lost": 436,
-    "units": -39.6,
-    "fade_units": -48.0
+    "won": 453,
+    "lost": 452,
+    "units": -44.2,
+    "fade_units": -46.3
    }
   },
   "line_model": {
@@ -8863,35 +8488,35 @@
     }
    },
    "season": {
-    "games": 1969,
-    "games_with_line": 1108,
+    "games": 2002,
+    "games_with_line": 1141,
     "spread": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 417,
-      "lost": 415,
-      "n": 832,
-      "pct": 0.501
+      "won": 430,
+      "lost": 430,
+      "n": 860,
+      "pct": 0.5
      },
      {
       "lo": 1,
       "hi": 1.5,
       "gap": "1-1.5 pts",
       "won": 99,
-      "lost": 86,
-      "n": 185,
-      "pct": 0.535
+      "lost": 88,
+      "n": 187,
+      "pct": 0.529
      },
      {
       "lo": 1.5,
       "hi": 2,
       "gap": "1.5-2 pts",
-      "won": 27,
+      "won": 30,
       "lost": 40,
-      "n": 67,
-      "pct": 0.403
+      "n": 70,
+      "pct": 0.429
      },
      {
       "lo": 2,
@@ -8913,41 +8538,41 @@
      }
     ],
     "spread_cal": {
-     "b": 0.0253,
-     "n": 1102
+     "b": 0.0405,
+     "n": 1135
     },
     "spread_mae": {
-     "model": 9.166,
-     "line": 9.136
+     "model": 9.242,
+     "line": 9.212
     },
-    "games_with_total": 1109,
+    "games_with_total": 1142,
     "total": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 298,
-      "lost": 271,
-      "n": 569,
-      "pct": 0.524
+      "won": 305,
+      "lost": 286,
+      "n": 591,
+      "pct": 0.516
      },
      {
       "lo": 1,
       "hi": 2,
       "gap": "1-2 pts",
-      "won": 177,
-      "lost": 186,
-      "n": 363,
+      "won": 179,
+      "lost": 188,
+      "n": 367,
       "pct": 0.488
      },
      {
       "lo": 2,
       "hi": 3,
       "gap": "2-3 pts",
-      "won": 64,
-      "lost": 69,
-      "n": 133,
-      "pct": 0.481
+      "won": 66,
+      "lost": 74,
+      "n": 140,
+      "pct": 0.471
      },
      {
       "lo": 3,
@@ -8960,25 +8585,25 @@
      }
     ],
     "total_cal": {
-     "b": -0.0885,
-     "n": 1104
+     "b": -0.1408,
+     "n": 1137
     },
     "total_mae": {
-     "model": 13.205,
-     "line": 13.14
+     "model": 13.228,
+     "line": 13.154
     }
    },
    "all": {
-    "games": 39563,
-    "games_with_line": 32435,
+    "games": 39596,
+    "games_with_line": 32468,
     "spread": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 12324,
-      "lost": 11975,
-      "n": 24299,
+      "won": 12337,
+      "lost": 11990,
+      "n": 24327,
       "pct": 0.507
      },
      {
@@ -8986,17 +8611,17 @@
       "hi": 1.5,
       "gap": "1-1.5 pts",
       "won": 2541,
-      "lost": 2303,
-      "n": 4844,
-      "pct": 0.525
+      "lost": 2305,
+      "n": 4846,
+      "pct": 0.524
      },
      {
       "lo": 1.5,
       "hi": 2,
       "gap": "1.5-2 pts",
-      "won": 1059,
+      "won": 1062,
       "lost": 907,
-      "n": 1966,
+      "n": 1969,
       "pct": 0.539
      },
      {
@@ -9019,41 +8644,41 @@
      }
     ],
     "spread_cal": {
-     "b": 0.4057,
-     "n": 32115
+     "b": 0.4059,
+     "n": 32148
     },
     "spread_mae": {
-     "model": 8.727,
-     "line": 8.73
+     "model": 8.73,
+     "line": 8.733
     },
-    "games_with_total": 32438,
+    "games_with_total": 32471,
     "total": [
      {
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 8759,
-      "lost": 8526,
-      "n": 17285,
+      "won": 8766,
+      "lost": 8541,
+      "n": 17307,
       "pct": 0.507
      },
      {
       "lo": 1,
       "hi": 2,
       "gap": "1-2 pts",
-      "won": 5200,
-      "lost": 4875,
-      "n": 10075,
+      "won": 5202,
+      "lost": 4877,
+      "n": 10079,
       "pct": 0.516
      },
      {
       "lo": 2,
       "hi": 3,
       "gap": "2-3 pts",
-      "won": 2028,
-      "lost": 1708,
-      "n": 3736,
-      "pct": 0.543
+      "won": 2030,
+      "lost": 1713,
+      "n": 3743,
+      "pct": 0.542
      },
      {
       "lo": 3,
@@ -9066,12 +8691,12 @@
      }
     ],
     "total_cal": {
-     "b": 0.2879,
-     "n": 32269
+     "b": 0.2857,
+     "n": 32302
     },
     "total_mae": {
-     "model": 12.893,
-     "line": 12.904
+     "model": 12.894,
+     "line": 12.905
     }
    },
    "by_season": {
@@ -9110,9 +8735,9 @@
       "lo": 0,
       "hi": 1,
       "gap": "0-1 pts",
-      "won": 12324,
-      "lost": 11975,
-      "n": 24299,
+      "won": 12337,
+      "lost": 11990,
+      "n": 24327,
       "pct": 0.507,
       "lower": 0.499,
       "flag": null,
@@ -9123,9 +8748,9 @@
       "hi": 1.5,
       "gap": "1-1.5 pts",
       "won": 2541,
-      "lost": 2303,
-      "n": 4844,
-      "pct": 0.525,
+      "lost": 2305,
+      "n": 4846,
+      "pct": 0.524,
       "lower": 0.506,
       "flag": null,
       "hit": null
@@ -9134,9 +8759,9 @@
       "lo": 1.5,
       "hi": 2,
       "gap": "1.5-2 pts",
-      "won": 1059,
+      "won": 1062,
       "lost": 907,
-      "n": 1966,
+      "n": 1969,
       "pct": 0.539,
       "lower": 0.51,
       "flag": null,
@@ -9171,16 +8796,16 @@
    },
    "leans": {
     "spread": {
-     "won": 38,
+     "won": 41,
      "lost": 47,
-     "units": -13.7,
-     "fade_units": 5.2
+     "units": -10.7,
+     "fade_units": 1.9
     },
     "total": {
-     "won": 155,
-     "lost": 172,
-     "units": -34.2,
-     "fade_units": 1.5
+     "won": 156,
+     "lost": 177,
+     "units": -38.7,
+     "fade_units": 5.4
     }
    }
   }
