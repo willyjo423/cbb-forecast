@@ -1,8 +1,185 @@
 {
- "generated_at": "2026-12-25T19:20:49.722018-08:00",
- "games": [],
+ "generated_at": "2026-12-26T00:34:41.716484-08:00",
+ "games": [
+  {
+   "game_id": "401925784",
+   "date_pt": "2026-12-27",
+   "ts": 1798398000,
+   "when": "11:00 AM PT",
+   "tv": "ESPN+",
+   "venue": "UPMC Cooper Fieldhouse",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/27 - 2:00 PM EST",
+   "home": "Duquesne",
+   "away": "Cleary",
+   "home_full": "Duquesne Dukes",
+   "away_full": "Cleary University Cougars",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "8-5",
+   "away_record": null,
+   "model": {
+    "margin": 42.8,
+    "fair_margin": 43.5,
+    "total": 149.3,
+    "home_points": 96.0,
+    "away_points": 53.3,
+    "home_win_prob": 0.9987,
+    "possessions": 71.9
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401911260",
+   "date_pt": "2026-12-27",
+   "ts": 1798401600,
+   "when": "12:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "Chaifetz Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/27 - 3:00 PM EST",
+   "home": "Saint Louis",
+   "away": "Missouri Bapt",
+   "home_full": "Saint Louis Billikens",
+   "away_full": "Missouri Baptist Spartans",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "9-4",
+   "away_record": null,
+   "model": {
+    "margin": 59.9,
+    "fair_margin": 62.1,
+    "total": 164.2,
+    "home_points": 112.0,
+    "away_points": 52.2,
+    "home_win_prob": 0.9999,
+    "possessions": 77.4
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401928799",
+   "date_pt": "2026-12-27",
+   "ts": 1798403400,
+   "when": "12:30 PM PT",
+   "tv": "",
+   "venue": "Bernard G. Johnson Coliseum",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/27 - 3:30 PM EST",
+   "home": "Sam Houston",
+   "away": "Lady of Lake",
+   "home_full": "Sam Houston Bearkats",
+   "away_full": "Our Lady of the Lake Saints",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "7-6",
+   "away_record": null,
+   "model": {
+    "margin": 47.8,
+    "fair_margin": 48.2,
+    "total": 158.3,
+    "home_points": 103.0,
+    "away_points": 55.3,
+    "home_win_prob": 0.9994,
+    "possessions": 77.0
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 7.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  },
+  {
+   "game_id": "401920083",
+   "date_pt": "2026-12-27",
+   "ts": 1798405200,
+   "when": "1:00 PM PT",
+   "tv": "ESPN+",
+   "venue": "EagleBank Arena",
+   "neutral": false,
+   "state": "pre",
+   "status": "12/27 - 4:00 PM EST",
+   "home": "George Mason",
+   "away": "McDaniel",
+   "home_full": "George Mason Patriots",
+   "away_full": "McDaniel Green Terror",
+   "home_rank": null,
+   "away_rank": null,
+   "home_record": "11-2",
+   "away_record": null,
+   "model": {
+    "margin": 52.9,
+    "fair_margin": 54.0,
+    "total": 148.6,
+    "home_points": 100.8,
+    "away_points": 47.9,
+    "home_win_prob": 0.9997,
+    "possessions": 73.2
+   },
+   "line": {
+    "margin": null,
+    "total": null,
+    "source": "",
+    "first_margin": null,
+    "first_total": null,
+    "books": null,
+    "steam": null
+   },
+   "rest": {
+    "home": 5.0,
+    "away": 7.0
+   },
+   "result": null,
+   "edge": {},
+   "flags": []
+  }
+ ],
  "metrics": {
-  "generated_at": "2026-12-25T19:20:49.722018-08:00",
+  "generated_at": "2026-12-26T00:34:41.716484-08:00",
   "season": 2027,
   "walk_forward": {
    "games": 45397,
